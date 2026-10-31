@@ -22,7 +22,7 @@ EditorBuildSettings:
     guid: 3e4b6b4426e8e704783025dbc38982ef
   - enabled: 1
     path: Assets/Scenes/Arama.unity
-    guid: 842ed7a9600f3944180f72ef05b7356c
+    guid: 3754244be80955946b8c82dd885e98b7
   - enabled: 1
     path: Assets/Scenes/Batava.unity
     guid: d1cf6f6077693a34cbc036dc4bf6c120
