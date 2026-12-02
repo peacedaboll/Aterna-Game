@@ -1,0 +1,2 @@
+PASS Original profile restored after verification
+PASS No runtime exceptions during this scenario

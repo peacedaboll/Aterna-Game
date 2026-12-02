@@ -1,0 +1,5 @@
+PASS: Unity 2022.3.62f1
+18 coverage checks (16:9, 4:3, 21:9; start/middle/end, height, +/-1000 teleport).
+Sky covers viewport; all forest sections cover horizontal viewport; valid sprites and no colliders in background.
+Disable/enable cleanup passed. Five camera renders saved.
+Gameplay was not simulated; source scene was not saved by validator.

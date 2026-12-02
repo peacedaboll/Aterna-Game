@@ -1,0 +1,836 @@
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Menu immediate window toggle matches saved mode
+PASS Menu immediate window checkmark visible
+PASS Menu immediate language
+PASS Menu immediate volume
+PASS Menu immediate dropdown resolution
+PASS Menu immediate actual resolution 1280x720
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Menu Back closes immediately without confirmation
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning Settings button opens panel
+PASS Traning inherits previous scene window toggle matches saved mode
+PASS Traning inherits previous scene window checkmark visible
+PASS Traning inherits previous scene language
+PASS Traning inherits previous scene volume
+PASS Traning inherits previous scene dropdown resolution
+PASS Traning inherits previous scene actual resolution 1280x720
+PASS Traning immediate window toggle matches saved mode
+PASS Traning immediate window checkmark visible
+PASS Traning immediate language
+PASS Traning immediate volume
+PASS Traning immediate dropdown resolution
+PASS Traning immediate actual resolution 1024x768
+PASS Traning-Russian-1024x768-Settings fits Volume Value
+PASS Traning-Russian-1024x768-Settings bounds Volume Value
+PASS Traning-Russian-1024x768-Settings fits Resolution Label
+PASS Traning-Russian-1024x768-Settings bounds Resolution Label
+PASS Traning-Russian-1024x768-Settings fits Aterna Arrow
+PASS Traning-Russian-1024x768-Settings bounds Aterna Arrow
+PASS Traning-Russian-1024x768-Settings fits Language Label
+PASS Traning-Russian-1024x768-Settings bounds Language Label
+PASS Traning-Russian-1024x768-Settings fits Volume Label
+PASS Traning-Russian-1024x768-Settings bounds Volume Label
+PASS Traning-Russian-1024x768-Settings fits Aterna Arrow
+PASS Traning-Russian-1024x768-Settings bounds Aterna Arrow
+PASS Traning-Russian-1024x768-Settings fits Label
+PASS Traning-Russian-1024x768-Settings bounds Label
+PASS Traning-Russian-1024x768-Settings fits Label
+PASS Traning-Russian-1024x768-Settings bounds Label
+PASS Traning-Russian-1024x768-Settings fits Label
+PASS Traning-Russian-1024x768-Settings bounds Label
+PASS Traning-Russian-1024x768-Settings fits Window Label
+PASS Traning-Russian-1024x768-Settings bounds Window Label
+PASS Traning-Russian-1024x768-Settings fits SettingsText
+PASS Traning-Russian-1024x768-Settings bounds SettingsText
+PASS Traning-Russian-1024x768-Settings pointer reaches ResolutionDropdown
+PASS Traning-Russian-1024x768-Settings pointer reaches AudioSlider
+PASS Traning-Russian-1024x768-Settings pointer reaches WindowToggle
+PASS Traning-Russian-1024x768-Settings pointer reaches LaguageDropdown
+PASS Traning-Russian-1024x768-Settings pointer reaches ExitSettings
+PASS Traning-Russian-1024x768 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Traning-Russian-1024x768 Back returns to paused game
+PASS Traning-Russian-1024x768-Pause fits QuitButtonLabel
+PASS Traning-Russian-1024x768-Pause bounds QuitButtonLabel
+PASS Traning-Russian-1024x768-Pause fits TitleText
+PASS Traning-Russian-1024x768-Pause bounds TitleText
+PASS Traning-Russian-1024x768-Pause fits MainMenuButtonLabel
+PASS Traning-Russian-1024x768-Pause bounds MainMenuButtonLabel
+PASS Traning-Russian-1024x768-Pause fits ResumeButtonLabel
+PASS Traning-Russian-1024x768-Pause bounds ResumeButtonLabel
+PASS Traning-Russian-1024x768-Pause fits SettingsButtonLabel
+PASS Traning-Russian-1024x768-Pause bounds SettingsButtonLabel
+PASS Traning-Russian-1024x768-Pause pointer reaches MainMenuButton
+PASS Traning-Russian-1024x768-Pause pointer reaches SettingsButton
+PASS Traning-Russian-1024x768-Pause pointer reaches QuitButton
+PASS Traning-Russian-1024x768-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Traning-Russian-1024x768 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-Russian-1024x768 reopening window toggle matches saved mode
+PASS Traning-Russian-1024x768 reopening window checkmark visible
+PASS Traning-Russian-1024x768 reopening language
+PASS Traning-Russian-1024x768 reopening volume
+PASS Traning-Russian-1024x768 reopening dropdown resolution
+PASS Traning-Russian-1024x768 reopening actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Traning-Russian-1024x768 exit confirmation
+PASS Traning-Russian-1024x768-Exit fits QuestionText
+PASS Traning-Russian-1024x768-Exit bounds QuestionText
+PASS Traning-Russian-1024x768-Exit fits YesButtonLabel
+PASS Traning-Russian-1024x768-Exit bounds YesButtonLabel
+PASS Traning-Russian-1024x768-Exit fits NoButtonLabel
+PASS Traning-Russian-1024x768-Exit bounds NoButtonLabel
+PASS Traning-Russian-1024x768-Exit pointer reaches NoButton
+PASS Traning-Russian-1024x768-Exit pointer reaches YesButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Traning-Russian-1024x768 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Traning-Russian-1024x768 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-Russian-1024x768 persists to Menu window toggle matches saved mode
+PASS Traning-Russian-1024x768 persists to Menu window checkmark visible
+PASS Traning-Russian-1024x768 persists to Menu language
+PASS Traning-Russian-1024x768 persists to Menu volume
+PASS Traning-Russian-1024x768 persists to Menu dropdown resolution
+PASS Traning-Russian-1024x768 persists to Menu actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama Settings button opens panel
+PASS Arama inherits previous scene window toggle matches saved mode
+PASS Arama inherits previous scene window checkmark visible
+PASS Arama inherits previous scene language
+PASS Arama inherits previous scene volume
+PASS Arama inherits previous scene dropdown resolution
+PASS Arama inherits previous scene actual resolution 1024x768
+PASS Arama immediate window toggle matches saved mode
+PASS Arama immediate window checkmark visible
+PASS Arama immediate language
+PASS Arama immediate volume
+PASS Arama immediate dropdown resolution
+PASS Arama immediate actual resolution 1024x768
+PASS Arama-Russian-1024x768-Settings fits Volume Value
+PASS Arama-Russian-1024x768-Settings bounds Volume Value
+PASS Arama-Russian-1024x768-Settings fits Resolution Label
+PASS Arama-Russian-1024x768-Settings bounds Resolution Label
+PASS Arama-Russian-1024x768-Settings fits Aterna Arrow
+PASS Arama-Russian-1024x768-Settings bounds Aterna Arrow
+PASS Arama-Russian-1024x768-Settings fits Language Label
+PASS Arama-Russian-1024x768-Settings bounds Language Label
+PASS Arama-Russian-1024x768-Settings fits Volume Label
+PASS Arama-Russian-1024x768-Settings bounds Volume Label
+PASS Arama-Russian-1024x768-Settings fits Aterna Arrow
+PASS Arama-Russian-1024x768-Settings bounds Aterna Arrow
+PASS Arama-Russian-1024x768-Settings fits Label
+PASS Arama-Russian-1024x768-Settings bounds Label
+PASS Arama-Russian-1024x768-Settings fits Label
+PASS Arama-Russian-1024x768-Settings bounds Label
+PASS Arama-Russian-1024x768-Settings fits Label
+PASS Arama-Russian-1024x768-Settings bounds Label
+PASS Arama-Russian-1024x768-Settings fits Window Label
+PASS Arama-Russian-1024x768-Settings bounds Window Label
+PASS Arama-Russian-1024x768-Settings fits SettingsText
+PASS Arama-Russian-1024x768-Settings bounds SettingsText
+PASS Arama-Russian-1024x768-Settings pointer reaches ResolutionDropdown
+PASS Arama-Russian-1024x768-Settings pointer reaches AudioSlider
+PASS Arama-Russian-1024x768-Settings pointer reaches WindowToggle
+PASS Arama-Russian-1024x768-Settings pointer reaches LaguageDropdown
+PASS Arama-Russian-1024x768-Settings pointer reaches ExitSettings
+PASS Arama-Russian-1024x768 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Arama-Russian-1024x768 Back returns to paused game
+PASS Arama-Russian-1024x768-Pause fits QuitButtonLabel
+PASS Arama-Russian-1024x768-Pause bounds QuitButtonLabel
+PASS Arama-Russian-1024x768-Pause fits SettingsButtonLabel
+PASS Arama-Russian-1024x768-Pause bounds SettingsButtonLabel
+PASS Arama-Russian-1024x768-Pause fits TitleText
+PASS Arama-Russian-1024x768-Pause bounds TitleText
+PASS Arama-Russian-1024x768-Pause fits MainMenuButtonLabel
+PASS Arama-Russian-1024x768-Pause bounds MainMenuButtonLabel
+PASS Arama-Russian-1024x768-Pause fits ResumeButtonLabel
+PASS Arama-Russian-1024x768-Pause bounds ResumeButtonLabel
+PASS Arama-Russian-1024x768-Pause pointer reaches MainMenuButton
+PASS Arama-Russian-1024x768-Pause pointer reaches SettingsButton
+PASS Arama-Russian-1024x768-Pause pointer reaches QuitButton
+PASS Arama-Russian-1024x768-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Arama-Russian-1024x768 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-Russian-1024x768 reopening window toggle matches saved mode
+PASS Arama-Russian-1024x768 reopening window checkmark visible
+PASS Arama-Russian-1024x768 reopening language
+PASS Arama-Russian-1024x768 reopening volume
+PASS Arama-Russian-1024x768 reopening dropdown resolution
+PASS Arama-Russian-1024x768 reopening actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Arama-Russian-1024x768 exit confirmation
+PASS Arama-Russian-1024x768-Exit fits YesButtonLabel
+PASS Arama-Russian-1024x768-Exit bounds YesButtonLabel
+PASS Arama-Russian-1024x768-Exit fits NoButtonLabel
+PASS Arama-Russian-1024x768-Exit bounds NoButtonLabel
+PASS Arama-Russian-1024x768-Exit fits QuestionText
+PASS Arama-Russian-1024x768-Exit bounds QuestionText
+PASS Arama-Russian-1024x768-Exit pointer reaches YesButton
+PASS Arama-Russian-1024x768-Exit pointer reaches NoButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Arama-Russian-1024x768 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Arama-Russian-1024x768 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-Russian-1024x768 persists to Menu window toggle matches saved mode
+PASS Arama-Russian-1024x768 persists to Menu window checkmark visible
+PASS Arama-Russian-1024x768 persists to Menu language
+PASS Arama-Russian-1024x768 persists to Menu volume
+PASS Arama-Russian-1024x768 persists to Menu dropdown resolution
+PASS Arama-Russian-1024x768 persists to Menu actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning Settings button opens panel
+PASS Traning inherits previous scene window toggle matches saved mode
+PASS Traning inherits previous scene window checkmark visible
+PASS Traning inherits previous scene language
+PASS Traning inherits previous scene volume
+PASS Traning inherits previous scene dropdown resolution
+PASS Traning inherits previous scene actual resolution 1024x768
+PASS Traning immediate window toggle matches saved mode
+PASS Traning immediate window checkmark visible
+PASS Traning immediate language
+PASS Traning immediate volume
+PASS Traning immediate dropdown resolution
+PASS Traning immediate actual resolution 1920x1080
+PASS Traning-Russian-1920x1080-Settings fits Volume Value
+PASS Traning-Russian-1920x1080-Settings bounds Volume Value
+PASS Traning-Russian-1920x1080-Settings fits Resolution Label
+PASS Traning-Russian-1920x1080-Settings bounds Resolution Label
+PASS Traning-Russian-1920x1080-Settings fits Aterna Arrow
+PASS Traning-Russian-1920x1080-Settings bounds Aterna Arrow
+PASS Traning-Russian-1920x1080-Settings fits Language Label
+PASS Traning-Russian-1920x1080-Settings bounds Language Label
+PASS Traning-Russian-1920x1080-Settings fits Volume Label
+PASS Traning-Russian-1920x1080-Settings bounds Volume Label
+PASS Traning-Russian-1920x1080-Settings fits Aterna Arrow
+PASS Traning-Russian-1920x1080-Settings bounds Aterna Arrow
+PASS Traning-Russian-1920x1080-Settings fits Label
+PASS Traning-Russian-1920x1080-Settings bounds Label
+PASS Traning-Russian-1920x1080-Settings fits Label
+PASS Traning-Russian-1920x1080-Settings bounds Label
+PASS Traning-Russian-1920x1080-Settings fits Label
+PASS Traning-Russian-1920x1080-Settings bounds Label
+PASS Traning-Russian-1920x1080-Settings fits Window Label
+PASS Traning-Russian-1920x1080-Settings bounds Window Label
+PASS Traning-Russian-1920x1080-Settings fits SettingsText
+PASS Traning-Russian-1920x1080-Settings bounds SettingsText
+PASS Traning-Russian-1920x1080-Settings pointer reaches ResolutionDropdown
+PASS Traning-Russian-1920x1080-Settings pointer reaches AudioSlider
+PASS Traning-Russian-1920x1080-Settings pointer reaches WindowToggle
+PASS Traning-Russian-1920x1080-Settings pointer reaches LaguageDropdown
+PASS Traning-Russian-1920x1080-Settings pointer reaches ExitSettings
+PASS Traning-Russian-1920x1080 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Traning-Russian-1920x1080 Back returns to paused game
+PASS Traning-Russian-1920x1080-Pause fits QuitButtonLabel
+PASS Traning-Russian-1920x1080-Pause bounds QuitButtonLabel
+PASS Traning-Russian-1920x1080-Pause fits TitleText
+PASS Traning-Russian-1920x1080-Pause bounds TitleText
+PASS Traning-Russian-1920x1080-Pause fits MainMenuButtonLabel
+PASS Traning-Russian-1920x1080-Pause bounds MainMenuButtonLabel
+PASS Traning-Russian-1920x1080-Pause fits ResumeButtonLabel
+PASS Traning-Russian-1920x1080-Pause bounds ResumeButtonLabel
+PASS Traning-Russian-1920x1080-Pause fits SettingsButtonLabel
+PASS Traning-Russian-1920x1080-Pause bounds SettingsButtonLabel
+PASS Traning-Russian-1920x1080-Pause pointer reaches MainMenuButton
+PASS Traning-Russian-1920x1080-Pause pointer reaches SettingsButton
+PASS Traning-Russian-1920x1080-Pause pointer reaches QuitButton
+PASS Traning-Russian-1920x1080-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Traning-Russian-1920x1080 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-Russian-1920x1080 reopening window toggle matches saved mode
+PASS Traning-Russian-1920x1080 reopening window checkmark visible
+PASS Traning-Russian-1920x1080 reopening language
+PASS Traning-Russian-1920x1080 reopening volume
+PASS Traning-Russian-1920x1080 reopening dropdown resolution
+PASS Traning-Russian-1920x1080 reopening actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Traning-Russian-1920x1080 exit confirmation
+PASS Traning-Russian-1920x1080-Exit fits QuestionText
+PASS Traning-Russian-1920x1080-Exit bounds QuestionText
+PASS Traning-Russian-1920x1080-Exit fits YesButtonLabel
+PASS Traning-Russian-1920x1080-Exit bounds YesButtonLabel
+PASS Traning-Russian-1920x1080-Exit fits NoButtonLabel
+PASS Traning-Russian-1920x1080-Exit bounds NoButtonLabel
+PASS Traning-Russian-1920x1080-Exit pointer reaches NoButton
+PASS Traning-Russian-1920x1080-Exit pointer reaches YesButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Traning-Russian-1920x1080 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Traning-Russian-1920x1080 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-Russian-1920x1080 persists to Menu window toggle matches saved mode
+PASS Traning-Russian-1920x1080 persists to Menu window checkmark visible
+PASS Traning-Russian-1920x1080 persists to Menu language
+PASS Traning-Russian-1920x1080 persists to Menu volume
+PASS Traning-Russian-1920x1080 persists to Menu dropdown resolution
+PASS Traning-Russian-1920x1080 persists to Menu actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama Settings button opens panel
+PASS Arama inherits previous scene window toggle matches saved mode
+PASS Arama inherits previous scene window checkmark visible
+PASS Arama inherits previous scene language
+PASS Arama inherits previous scene volume
+PASS Arama inherits previous scene dropdown resolution
+PASS Arama inherits previous scene actual resolution 1920x1080
+PASS Arama immediate window toggle matches saved mode
+PASS Arama immediate window checkmark visible
+PASS Arama immediate language
+PASS Arama immediate volume
+PASS Arama immediate dropdown resolution
+PASS Arama immediate actual resolution 1920x1080
+PASS Arama-Russian-1920x1080-Settings fits Volume Value
+PASS Arama-Russian-1920x1080-Settings bounds Volume Value
+PASS Arama-Russian-1920x1080-Settings fits Resolution Label
+PASS Arama-Russian-1920x1080-Settings bounds Resolution Label
+PASS Arama-Russian-1920x1080-Settings fits Aterna Arrow
+PASS Arama-Russian-1920x1080-Settings bounds Aterna Arrow
+PASS Arama-Russian-1920x1080-Settings fits Language Label
+PASS Arama-Russian-1920x1080-Settings bounds Language Label
+PASS Arama-Russian-1920x1080-Settings fits Volume Label
+PASS Arama-Russian-1920x1080-Settings bounds Volume Label
+PASS Arama-Russian-1920x1080-Settings fits Aterna Arrow
+PASS Arama-Russian-1920x1080-Settings bounds Aterna Arrow
+PASS Arama-Russian-1920x1080-Settings fits Label
+PASS Arama-Russian-1920x1080-Settings bounds Label
+PASS Arama-Russian-1920x1080-Settings fits Label
+PASS Arama-Russian-1920x1080-Settings bounds Label
+PASS Arama-Russian-1920x1080-Settings fits Label
+PASS Arama-Russian-1920x1080-Settings bounds Label
+PASS Arama-Russian-1920x1080-Settings fits Window Label
+PASS Arama-Russian-1920x1080-Settings bounds Window Label
+PASS Arama-Russian-1920x1080-Settings fits SettingsText
+PASS Arama-Russian-1920x1080-Settings bounds SettingsText
+PASS Arama-Russian-1920x1080-Settings pointer reaches ResolutionDropdown
+PASS Arama-Russian-1920x1080-Settings pointer reaches AudioSlider
+PASS Arama-Russian-1920x1080-Settings pointer reaches WindowToggle
+PASS Arama-Russian-1920x1080-Settings pointer reaches LaguageDropdown
+PASS Arama-Russian-1920x1080-Settings pointer reaches ExitSettings
+PASS Arama-Russian-1920x1080 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Arama-Russian-1920x1080 Back returns to paused game
+PASS Arama-Russian-1920x1080-Pause fits QuitButtonLabel
+PASS Arama-Russian-1920x1080-Pause bounds QuitButtonLabel
+PASS Arama-Russian-1920x1080-Pause fits SettingsButtonLabel
+PASS Arama-Russian-1920x1080-Pause bounds SettingsButtonLabel
+PASS Arama-Russian-1920x1080-Pause fits TitleText
+PASS Arama-Russian-1920x1080-Pause bounds TitleText
+PASS Arama-Russian-1920x1080-Pause fits MainMenuButtonLabel
+PASS Arama-Russian-1920x1080-Pause bounds MainMenuButtonLabel
+PASS Arama-Russian-1920x1080-Pause fits ResumeButtonLabel
+PASS Arama-Russian-1920x1080-Pause bounds ResumeButtonLabel
+PASS Arama-Russian-1920x1080-Pause pointer reaches MainMenuButton
+PASS Arama-Russian-1920x1080-Pause pointer reaches SettingsButton
+PASS Arama-Russian-1920x1080-Pause pointer reaches QuitButton
+PASS Arama-Russian-1920x1080-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Arama-Russian-1920x1080 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-Russian-1920x1080 reopening window toggle matches saved mode
+PASS Arama-Russian-1920x1080 reopening window checkmark visible
+PASS Arama-Russian-1920x1080 reopening language
+PASS Arama-Russian-1920x1080 reopening volume
+PASS Arama-Russian-1920x1080 reopening dropdown resolution
+PASS Arama-Russian-1920x1080 reopening actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Arama-Russian-1920x1080 exit confirmation
+PASS Arama-Russian-1920x1080-Exit fits YesButtonLabel
+PASS Arama-Russian-1920x1080-Exit bounds YesButtonLabel
+PASS Arama-Russian-1920x1080-Exit fits NoButtonLabel
+PASS Arama-Russian-1920x1080-Exit bounds NoButtonLabel
+PASS Arama-Russian-1920x1080-Exit fits QuestionText
+PASS Arama-Russian-1920x1080-Exit bounds QuestionText
+PASS Arama-Russian-1920x1080-Exit pointer reaches YesButton
+PASS Arama-Russian-1920x1080-Exit pointer reaches NoButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Arama-Russian-1920x1080 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Arama-Russian-1920x1080 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-Russian-1920x1080 persists to Menu window toggle matches saved mode
+PASS Arama-Russian-1920x1080 persists to Menu window checkmark visible
+PASS Arama-Russian-1920x1080 persists to Menu language
+PASS Arama-Russian-1920x1080 persists to Menu volume
+PASS Arama-Russian-1920x1080 persists to Menu dropdown resolution
+PASS Arama-Russian-1920x1080 persists to Menu actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning Settings button opens panel
+PASS Traning inherits previous scene window toggle matches saved mode
+PASS Traning inherits previous scene window checkmark visible
+PASS Traning inherits previous scene language
+PASS Traning inherits previous scene volume
+PASS Traning inherits previous scene dropdown resolution
+PASS Traning inherits previous scene actual resolution 1920x1080
+PASS Traning immediate window toggle matches saved mode
+PASS Traning immediate window checkmark visible
+PASS Traning immediate language
+PASS Traning immediate volume
+PASS Traning immediate dropdown resolution
+PASS Traning immediate actual resolution 1024x768
+PASS Traning-English-1024x768-Settings fits Volume Value
+PASS Traning-English-1024x768-Settings bounds Volume Value
+PASS Traning-English-1024x768-Settings fits Resolution Label
+PASS Traning-English-1024x768-Settings bounds Resolution Label
+PASS Traning-English-1024x768-Settings fits Aterna Arrow
+PASS Traning-English-1024x768-Settings bounds Aterna Arrow
+PASS Traning-English-1024x768-Settings fits Language Label
+PASS Traning-English-1024x768-Settings bounds Language Label
+PASS Traning-English-1024x768-Settings fits Volume Label
+PASS Traning-English-1024x768-Settings bounds Volume Label
+PASS Traning-English-1024x768-Settings fits Aterna Arrow
+PASS Traning-English-1024x768-Settings bounds Aterna Arrow
+PASS Traning-English-1024x768-Settings fits Label
+PASS Traning-English-1024x768-Settings bounds Label
+PASS Traning-English-1024x768-Settings fits Label
+PASS Traning-English-1024x768-Settings bounds Label
+PASS Traning-English-1024x768-Settings fits Label
+PASS Traning-English-1024x768-Settings bounds Label
+PASS Traning-English-1024x768-Settings fits Window Label
+PASS Traning-English-1024x768-Settings bounds Window Label
+PASS Traning-English-1024x768-Settings fits SettingsText
+PASS Traning-English-1024x768-Settings bounds SettingsText
+PASS Traning-English-1024x768-Settings pointer reaches ResolutionDropdown
+PASS Traning-English-1024x768-Settings pointer reaches AudioSlider
+PASS Traning-English-1024x768-Settings pointer reaches WindowToggle
+PASS Traning-English-1024x768-Settings pointer reaches LaguageDropdown
+PASS Traning-English-1024x768-Settings pointer reaches ExitSettings
+PASS Traning-English-1024x768 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Traning-English-1024x768 Back returns to paused game
+PASS Traning-English-1024x768-Pause fits QuitButtonLabel
+PASS Traning-English-1024x768-Pause bounds QuitButtonLabel
+PASS Traning-English-1024x768-Pause fits TitleText
+PASS Traning-English-1024x768-Pause bounds TitleText
+PASS Traning-English-1024x768-Pause fits MainMenuButtonLabel
+PASS Traning-English-1024x768-Pause bounds MainMenuButtonLabel
+PASS Traning-English-1024x768-Pause fits ResumeButtonLabel
+PASS Traning-English-1024x768-Pause bounds ResumeButtonLabel
+PASS Traning-English-1024x768-Pause fits SettingsButtonLabel
+PASS Traning-English-1024x768-Pause bounds SettingsButtonLabel
+PASS Traning-English-1024x768-Pause pointer reaches MainMenuButton
+PASS Traning-English-1024x768-Pause pointer reaches SettingsButton
+PASS Traning-English-1024x768-Pause pointer reaches QuitButton
+PASS Traning-English-1024x768-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Traning-English-1024x768 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-English-1024x768 reopening window toggle matches saved mode
+PASS Traning-English-1024x768 reopening window checkmark visible
+PASS Traning-English-1024x768 reopening language
+PASS Traning-English-1024x768 reopening volume
+PASS Traning-English-1024x768 reopening dropdown resolution
+PASS Traning-English-1024x768 reopening actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Traning-English-1024x768 exit confirmation
+PASS Traning-English-1024x768-Exit fits QuestionText
+PASS Traning-English-1024x768-Exit bounds QuestionText
+PASS Traning-English-1024x768-Exit fits YesButtonLabel
+PASS Traning-English-1024x768-Exit bounds YesButtonLabel
+PASS Traning-English-1024x768-Exit fits NoButtonLabel
+PASS Traning-English-1024x768-Exit bounds NoButtonLabel
+PASS Traning-English-1024x768-Exit pointer reaches NoButton
+PASS Traning-English-1024x768-Exit pointer reaches YesButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Traning-English-1024x768 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Traning-English-1024x768 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-English-1024x768 persists to Menu window toggle matches saved mode
+PASS Traning-English-1024x768 persists to Menu window checkmark visible
+PASS Traning-English-1024x768 persists to Menu language
+PASS Traning-English-1024x768 persists to Menu volume
+PASS Traning-English-1024x768 persists to Menu dropdown resolution
+PASS Traning-English-1024x768 persists to Menu actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama Settings button opens panel
+PASS Arama inherits previous scene window toggle matches saved mode
+PASS Arama inherits previous scene window checkmark visible
+PASS Arama inherits previous scene language
+PASS Arama inherits previous scene volume
+PASS Arama inherits previous scene dropdown resolution
+PASS Arama inherits previous scene actual resolution 1024x768
+PASS Arama immediate window toggle matches saved mode
+PASS Arama immediate window checkmark visible
+PASS Arama immediate language
+PASS Arama immediate volume
+PASS Arama immediate dropdown resolution
+PASS Arama immediate actual resolution 1024x768
+PASS Arama-English-1024x768-Settings fits Volume Value
+PASS Arama-English-1024x768-Settings bounds Volume Value
+PASS Arama-English-1024x768-Settings fits Resolution Label
+PASS Arama-English-1024x768-Settings bounds Resolution Label
+PASS Arama-English-1024x768-Settings fits Aterna Arrow
+PASS Arama-English-1024x768-Settings bounds Aterna Arrow
+PASS Arama-English-1024x768-Settings fits Language Label
+PASS Arama-English-1024x768-Settings bounds Language Label
+PASS Arama-English-1024x768-Settings fits Volume Label
+PASS Arama-English-1024x768-Settings bounds Volume Label
+PASS Arama-English-1024x768-Settings fits Aterna Arrow
+PASS Arama-English-1024x768-Settings bounds Aterna Arrow
+PASS Arama-English-1024x768-Settings fits Label
+PASS Arama-English-1024x768-Settings bounds Label
+PASS Arama-English-1024x768-Settings fits Label
+PASS Arama-English-1024x768-Settings bounds Label
+PASS Arama-English-1024x768-Settings fits Label
+PASS Arama-English-1024x768-Settings bounds Label
+PASS Arama-English-1024x768-Settings fits Window Label
+PASS Arama-English-1024x768-Settings bounds Window Label
+PASS Arama-English-1024x768-Settings fits SettingsText
+PASS Arama-English-1024x768-Settings bounds SettingsText
+PASS Arama-English-1024x768-Settings pointer reaches ResolutionDropdown
+PASS Arama-English-1024x768-Settings pointer reaches AudioSlider
+PASS Arama-English-1024x768-Settings pointer reaches WindowToggle
+PASS Arama-English-1024x768-Settings pointer reaches LaguageDropdown
+PASS Arama-English-1024x768-Settings pointer reaches ExitSettings
+PASS Arama-English-1024x768 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Arama-English-1024x768 Back returns to paused game
+PASS Arama-English-1024x768-Pause fits QuitButtonLabel
+PASS Arama-English-1024x768-Pause bounds QuitButtonLabel
+PASS Arama-English-1024x768-Pause fits SettingsButtonLabel
+PASS Arama-English-1024x768-Pause bounds SettingsButtonLabel
+PASS Arama-English-1024x768-Pause fits TitleText
+PASS Arama-English-1024x768-Pause bounds TitleText
+PASS Arama-English-1024x768-Pause fits MainMenuButtonLabel
+PASS Arama-English-1024x768-Pause bounds MainMenuButtonLabel
+PASS Arama-English-1024x768-Pause fits ResumeButtonLabel
+PASS Arama-English-1024x768-Pause bounds ResumeButtonLabel
+PASS Arama-English-1024x768-Pause pointer reaches MainMenuButton
+PASS Arama-English-1024x768-Pause pointer reaches SettingsButton
+PASS Arama-English-1024x768-Pause pointer reaches QuitButton
+PASS Arama-English-1024x768-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Arama-English-1024x768 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-English-1024x768 reopening window toggle matches saved mode
+PASS Arama-English-1024x768 reopening window checkmark visible
+PASS Arama-English-1024x768 reopening language
+PASS Arama-English-1024x768 reopening volume
+PASS Arama-English-1024x768 reopening dropdown resolution
+PASS Arama-English-1024x768 reopening actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Arama-English-1024x768 exit confirmation
+PASS Arama-English-1024x768-Exit fits YesButtonLabel
+PASS Arama-English-1024x768-Exit bounds YesButtonLabel
+PASS Arama-English-1024x768-Exit fits NoButtonLabel
+PASS Arama-English-1024x768-Exit bounds NoButtonLabel
+PASS Arama-English-1024x768-Exit fits QuestionText
+PASS Arama-English-1024x768-Exit bounds QuestionText
+PASS Arama-English-1024x768-Exit pointer reaches YesButton
+PASS Arama-English-1024x768-Exit pointer reaches NoButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Arama-English-1024x768 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Arama-English-1024x768 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-English-1024x768 persists to Menu window toggle matches saved mode
+PASS Arama-English-1024x768 persists to Menu window checkmark visible
+PASS Arama-English-1024x768 persists to Menu language
+PASS Arama-English-1024x768 persists to Menu volume
+PASS Arama-English-1024x768 persists to Menu dropdown resolution
+PASS Arama-English-1024x768 persists to Menu actual resolution 1024x768
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning Settings button opens panel
+PASS Traning inherits previous scene window toggle matches saved mode
+PASS Traning inherits previous scene window checkmark visible
+PASS Traning inherits previous scene language
+PASS Traning inherits previous scene volume
+PASS Traning inherits previous scene dropdown resolution
+PASS Traning inherits previous scene actual resolution 1024x768
+PASS Traning immediate window toggle matches saved mode
+PASS Traning immediate window checkmark visible
+PASS Traning immediate language
+PASS Traning immediate volume
+PASS Traning immediate dropdown resolution
+PASS Traning immediate actual resolution 1920x1080
+PASS Traning-English-1920x1080-Settings fits Volume Value
+PASS Traning-English-1920x1080-Settings bounds Volume Value
+PASS Traning-English-1920x1080-Settings fits Resolution Label
+PASS Traning-English-1920x1080-Settings bounds Resolution Label
+PASS Traning-English-1920x1080-Settings fits Aterna Arrow
+PASS Traning-English-1920x1080-Settings bounds Aterna Arrow
+PASS Traning-English-1920x1080-Settings fits Language Label
+PASS Traning-English-1920x1080-Settings bounds Language Label
+PASS Traning-English-1920x1080-Settings fits Volume Label
+PASS Traning-English-1920x1080-Settings bounds Volume Label
+PASS Traning-English-1920x1080-Settings fits Aterna Arrow
+PASS Traning-English-1920x1080-Settings bounds Aterna Arrow
+PASS Traning-English-1920x1080-Settings fits Label
+PASS Traning-English-1920x1080-Settings bounds Label
+PASS Traning-English-1920x1080-Settings fits Label
+PASS Traning-English-1920x1080-Settings bounds Label
+PASS Traning-English-1920x1080-Settings fits Label
+PASS Traning-English-1920x1080-Settings bounds Label
+PASS Traning-English-1920x1080-Settings fits Window Label
+PASS Traning-English-1920x1080-Settings bounds Window Label
+PASS Traning-English-1920x1080-Settings fits SettingsText
+PASS Traning-English-1920x1080-Settings bounds SettingsText
+PASS Traning-English-1920x1080-Settings pointer reaches ResolutionDropdown
+PASS Traning-English-1920x1080-Settings pointer reaches AudioSlider
+PASS Traning-English-1920x1080-Settings pointer reaches WindowToggle
+PASS Traning-English-1920x1080-Settings pointer reaches LaguageDropdown
+PASS Traning-English-1920x1080-Settings pointer reaches ExitSettings
+PASS Traning-English-1920x1080 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Traning-English-1920x1080 Back returns to paused game
+PASS Traning-English-1920x1080-Pause fits QuitButtonLabel
+PASS Traning-English-1920x1080-Pause bounds QuitButtonLabel
+PASS Traning-English-1920x1080-Pause fits TitleText
+PASS Traning-English-1920x1080-Pause bounds TitleText
+PASS Traning-English-1920x1080-Pause fits MainMenuButtonLabel
+PASS Traning-English-1920x1080-Pause bounds MainMenuButtonLabel
+PASS Traning-English-1920x1080-Pause fits ResumeButtonLabel
+PASS Traning-English-1920x1080-Pause bounds ResumeButtonLabel
+PASS Traning-English-1920x1080-Pause fits SettingsButtonLabel
+PASS Traning-English-1920x1080-Pause bounds SettingsButtonLabel
+PASS Traning-English-1920x1080-Pause pointer reaches MainMenuButton
+PASS Traning-English-1920x1080-Pause pointer reaches SettingsButton
+PASS Traning-English-1920x1080-Pause pointer reaches QuitButton
+PASS Traning-English-1920x1080-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Traning-English-1920x1080 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-English-1920x1080 reopening window toggle matches saved mode
+PASS Traning-English-1920x1080 reopening window checkmark visible
+PASS Traning-English-1920x1080 reopening language
+PASS Traning-English-1920x1080 reopening volume
+PASS Traning-English-1920x1080 reopening dropdown resolution
+PASS Traning-English-1920x1080 reopening actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Traning-English-1920x1080 exit confirmation
+PASS Traning-English-1920x1080-Exit fits QuestionText
+PASS Traning-English-1920x1080-Exit bounds QuestionText
+PASS Traning-English-1920x1080-Exit fits YesButtonLabel
+PASS Traning-English-1920x1080-Exit bounds YesButtonLabel
+PASS Traning-English-1920x1080-Exit fits NoButtonLabel
+PASS Traning-English-1920x1080-Exit bounds NoButtonLabel
+PASS Traning-English-1920x1080-Exit pointer reaches NoButton
+PASS Traning-English-1920x1080-Exit pointer reaches YesButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Traning-English-1920x1080 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Traning-English-1920x1080 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Traning-English-1920x1080 persists to Menu window toggle matches saved mode
+PASS Traning-English-1920x1080 persists to Menu window checkmark visible
+PASS Traning-English-1920x1080 persists to Menu language
+PASS Traning-English-1920x1080 persists to Menu volume
+PASS Traning-English-1920x1080 persists to Menu dropdown resolution
+PASS Traning-English-1920x1080 persists to Menu actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama Settings button opens panel
+PASS Arama inherits previous scene window toggle matches saved mode
+PASS Arama inherits previous scene window checkmark visible
+PASS Arama inherits previous scene language
+PASS Arama inherits previous scene volume
+PASS Arama inherits previous scene dropdown resolution
+PASS Arama inherits previous scene actual resolution 1920x1080
+PASS Arama immediate window toggle matches saved mode
+PASS Arama immediate window checkmark visible
+PASS Arama immediate language
+PASS Arama immediate volume
+PASS Arama immediate dropdown resolution
+PASS Arama immediate actual resolution 1920x1080
+PASS Arama-English-1920x1080-Settings fits Volume Value
+PASS Arama-English-1920x1080-Settings bounds Volume Value
+PASS Arama-English-1920x1080-Settings fits Resolution Label
+PASS Arama-English-1920x1080-Settings bounds Resolution Label
+PASS Arama-English-1920x1080-Settings fits Aterna Arrow
+PASS Arama-English-1920x1080-Settings bounds Aterna Arrow
+PASS Arama-English-1920x1080-Settings fits Language Label
+PASS Arama-English-1920x1080-Settings bounds Language Label
+PASS Arama-English-1920x1080-Settings fits Volume Label
+PASS Arama-English-1920x1080-Settings bounds Volume Label
+PASS Arama-English-1920x1080-Settings fits Aterna Arrow
+PASS Arama-English-1920x1080-Settings bounds Aterna Arrow
+PASS Arama-English-1920x1080-Settings fits Label
+PASS Arama-English-1920x1080-Settings bounds Label
+PASS Arama-English-1920x1080-Settings fits Label
+PASS Arama-English-1920x1080-Settings bounds Label
+PASS Arama-English-1920x1080-Settings fits Label
+PASS Arama-English-1920x1080-Settings bounds Label
+PASS Arama-English-1920x1080-Settings fits Window Label
+PASS Arama-English-1920x1080-Settings bounds Window Label
+PASS Arama-English-1920x1080-Settings fits SettingsText
+PASS Arama-English-1920x1080-Settings bounds SettingsText
+PASS Arama-English-1920x1080-Settings pointer reaches ResolutionDropdown
+PASS Arama-English-1920x1080-Settings pointer reaches AudioSlider
+PASS Arama-English-1920x1080-Settings pointer reaches WindowToggle
+PASS Arama-English-1920x1080-Settings pointer reaches LaguageDropdown
+PASS Arama-English-1920x1080-Settings pointer reaches ExitSettings
+PASS Arama-English-1920x1080 dropdown retains settings
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS Arama-English-1920x1080 Back returns to paused game
+PASS Arama-English-1920x1080-Pause fits QuitButtonLabel
+PASS Arama-English-1920x1080-Pause bounds QuitButtonLabel
+PASS Arama-English-1920x1080-Pause fits SettingsButtonLabel
+PASS Arama-English-1920x1080-Pause bounds SettingsButtonLabel
+PASS Arama-English-1920x1080-Pause fits TitleText
+PASS Arama-English-1920x1080-Pause bounds TitleText
+PASS Arama-English-1920x1080-Pause fits MainMenuButtonLabel
+PASS Arama-English-1920x1080-Pause bounds MainMenuButtonLabel
+PASS Arama-English-1920x1080-Pause fits ResumeButtonLabel
+PASS Arama-English-1920x1080-Pause bounds ResumeButtonLabel
+PASS Arama-English-1920x1080-Pause pointer reaches MainMenuButton
+PASS Arama-English-1920x1080-Pause pointer reaches SettingsButton
+PASS Arama-English-1920x1080-Pause pointer reaches QuitButton
+PASS Arama-English-1920x1080-Pause pointer reaches ResumeButton
+PASS ResumeButton usable
+PASS ResumeButton callback assigned
+PASS Arama-English-1920x1080 Resume
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-English-1920x1080 reopening window toggle matches saved mode
+PASS Arama-English-1920x1080 reopening window checkmark visible
+PASS Arama-English-1920x1080 reopening language
+PASS Arama-English-1920x1080 reopening volume
+PASS Arama-English-1920x1080 reopening dropdown resolution
+PASS Arama-English-1920x1080 reopening actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS Arama-English-1920x1080 exit confirmation
+PASS Arama-English-1920x1080-Exit fits YesButtonLabel
+PASS Arama-English-1920x1080-Exit bounds YesButtonLabel
+PASS Arama-English-1920x1080-Exit fits NoButtonLabel
+PASS Arama-English-1920x1080-Exit bounds NoButtonLabel
+PASS Arama-English-1920x1080-Exit fits QuestionText
+PASS Arama-English-1920x1080-Exit bounds QuestionText
+PASS Arama-English-1920x1080-Exit pointer reaches YesButton
+PASS Arama-English-1920x1080-Exit pointer reaches NoButton
+PASS NoButton usable
+PASS NoButton callback assigned
+PASS Arama-English-1920x1080 cancel exit
+PASS MainMenuButton usable
+PASS MainMenuButton callback assigned
+PASS YesButton usable
+PASS YesButton callback assigned
+PASS Arama-English-1920x1080 Yes returns to Menu
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS Arama-English-1920x1080 persists to Menu window toggle matches saved mode
+PASS Arama-English-1920x1080 persists to Menu window checkmark visible
+PASS Arama-English-1920x1080 persists to Menu language
+PASS Arama-English-1920x1080 persists to Menu volume
+PASS Arama-English-1920x1080 persists to Menu dropdown resolution
+PASS Arama-English-1920x1080 persists to Menu actual resolution 1920x1080
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS fullscreen toggle applies immediately
+PASS windowed toggle applies immediately
+PASS ExitSettings usable
+PASS ExitSettings callback assigned
+PASS StartButton usable
+PASS StartButton callback assigned
+PASS Menu New Game button

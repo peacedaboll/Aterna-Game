@@ -1,0 +1,1499 @@
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Menu tiny volume is a preview, not saved
+PASS Menu preview does not overwrite saved preferences
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Menu even tiny volume requests confirmation
+PASS Menu-Tiny-Confirm known key settings.confirm
+PASS Menu-Tiny-Confirm translation settings.confirm
+PASS Menu-Tiny-Confirm known key cancel
+PASS Menu-Tiny-Confirm translation cancel
+PASS Menu-Tiny-Confirm known key menu.start
+PASS Menu-Tiny-Confirm known key menu.exit
+PASS Menu-Tiny-Confirm known key yes
+PASS Menu-Tiny-Confirm translation yes
+PASS Menu-Tiny-Confirm known key menu.settings
+PASS Menu-Tiny-Confirm known key no
+PASS Menu-Tiny-Confirm translation no
+PASS Menu-Tiny-Confirm known key settings.windowed
+PASS Menu-Tiny-Confirm translation settings.windowed
+PASS Menu-Tiny-Confirm known key settings.volume
+PASS Menu-Tiny-Confirm translation settings.volume
+PASS Menu-Tiny-Confirm known key settings.resolution
+PASS Menu-Tiny-Confirm translation settings.resolution
+PASS Menu-Tiny-Confirm known key settings.back
+PASS Menu-Tiny-Confirm translation settings.back
+PASS Menu-Tiny-Confirm known key settings.title
+PASS Menu-Tiny-Confirm translation settings.title
+PASS Menu-Tiny-Confirm known key settings.language
+PASS Menu-Tiny-Confirm translation settings.language
+PASS Menu-Tiny-Confirm known key settings.windowed
+PASS Menu-Tiny-Confirm known key settings.windowed
+PASS Menu-Tiny-Confirm visible font size ConfirmationPrompt
+PASS Menu-Tiny-Confirm text fits ConfirmationPrompt
+PASS Menu-Tiny-Confirm glyphs ConfirmationPrompt
+PASS Menu-Tiny-Confirm visible font size Label
+PASS Menu-Tiny-Confirm text fits Label
+PASS Menu-Tiny-Confirm glyphs Label
+PASS Menu-Tiny-Confirm visible font size YesButtonLabel
+PASS Menu-Tiny-Confirm text fits YesButtonLabel
+PASS Menu-Tiny-Confirm glyphs YesButtonLabel
+PASS Menu-Tiny-Confirm visible font size NoButtonLabel
+PASS Menu-Tiny-Confirm text fits NoButtonLabel
+PASS Menu-Tiny-Confirm glyphs NoButtonLabel
+PASS Menu-Tiny-Confirm visible font size SettingsText
+PASS Menu-Tiny-Confirm text fits SettingsText
+PASS Menu-Tiny-Confirm glyphs SettingsText
+PASS Menu-Tiny-Confirm visible font size Label
+PASS Menu-Tiny-Confirm text fits Label
+PASS Menu-Tiny-Confirm glyphs Label
+PASS Menu-Tiny-Confirm visible font size Window Label
+PASS Menu-Tiny-Confirm text fits Window Label
+PASS Menu-Tiny-Confirm glyphs Window Label
+PASS Menu-Tiny-Confirm visible font size Label
+PASS Menu-Tiny-Confirm text fits Label
+PASS Menu-Tiny-Confirm glyphs Label
+PASS Menu-Tiny-Confirm visible font size Label
+PASS Menu-Tiny-Confirm text fits Label
+PASS Menu-Tiny-Confirm glyphs Label
+PASS Menu-Tiny-Confirm visible font size Aterna Arrow
+PASS Menu-Tiny-Confirm text fits Aterna Arrow
+PASS Menu-Tiny-Confirm glyphs Aterna Arrow
+PASS Menu-Tiny-Confirm visible font size Language Label
+PASS Menu-Tiny-Confirm text fits Language Label
+PASS Menu-Tiny-Confirm glyphs Language Label
+PASS Menu-Tiny-Confirm visible font size Volume Label
+PASS Menu-Tiny-Confirm text fits Volume Label
+PASS Menu-Tiny-Confirm glyphs Volume Label
+PASS Menu-Tiny-Confirm visible font size Aterna Arrow
+PASS Menu-Tiny-Confirm text fits Aterna Arrow
+PASS Menu-Tiny-Confirm glyphs Aterna Arrow
+PASS Menu-Tiny-Confirm visible font size Resolution Label
+PASS Menu-Tiny-Confirm text fits Resolution Label
+PASS Menu-Tiny-Confirm glyphs Resolution Label
+PASS Menu-Tiny-Confirm visible font size Volume Value
+PASS Menu-Tiny-Confirm text fits Volume Value
+PASS Menu-Tiny-Confirm glyphs Volume Value
+PASS Menu-Tiny-Confirm pointer CancelButton
+PASS Menu-Tiny-Confirm pointer NoButton
+PASS Menu-Tiny-Confirm pointer YesButton
+PASS NoButton usable
+PASS NoButton callback
+PASS Menu No restores volume
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS CancelButton usable
+PASS CancelButton callback
+PASS Menu Cancel returns to editing
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Menu all changed controls request confirmation
+PASS Menu-Russian-Confirm known key settings.confirm
+PASS Menu-Russian-Confirm translation settings.confirm
+PASS Menu-Russian-Confirm known key cancel
+PASS Menu-Russian-Confirm translation cancel
+PASS Menu-Russian-Confirm known key menu.start
+PASS Menu-Russian-Confirm known key menu.exit
+PASS Menu-Russian-Confirm known key yes
+PASS Menu-Russian-Confirm translation yes
+PASS Menu-Russian-Confirm known key menu.settings
+PASS Menu-Russian-Confirm known key no
+PASS Menu-Russian-Confirm translation no
+PASS Menu-Russian-Confirm known key settings.windowed
+PASS Menu-Russian-Confirm translation settings.windowed
+PASS Menu-Russian-Confirm known key settings.volume
+PASS Menu-Russian-Confirm translation settings.volume
+PASS Menu-Russian-Confirm known key settings.resolution
+PASS Menu-Russian-Confirm translation settings.resolution
+PASS Menu-Russian-Confirm known key settings.back
+PASS Menu-Russian-Confirm translation settings.back
+PASS Menu-Russian-Confirm known key settings.title
+PASS Menu-Russian-Confirm translation settings.title
+PASS Menu-Russian-Confirm known key settings.language
+PASS Menu-Russian-Confirm translation settings.language
+PASS Menu-Russian-Confirm known key settings.windowed
+PASS Menu-Russian-Confirm known key settings.windowed
+PASS Menu-Russian-Confirm visible font size ConfirmationPrompt
+PASS Menu-Russian-Confirm text fits ConfirmationPrompt
+PASS Menu-Russian-Confirm glyphs ConfirmationPrompt
+PASS Menu-Russian-Confirm visible font size Label
+PASS Menu-Russian-Confirm text fits Label
+PASS Menu-Russian-Confirm glyphs Label
+PASS Menu-Russian-Confirm visible font size YesButtonLabel
+PASS Menu-Russian-Confirm text fits YesButtonLabel
+PASS Menu-Russian-Confirm glyphs YesButtonLabel
+PASS Menu-Russian-Confirm visible font size NoButtonLabel
+PASS Menu-Russian-Confirm text fits NoButtonLabel
+PASS Menu-Russian-Confirm glyphs NoButtonLabel
+PASS Menu-Russian-Confirm visible font size SettingsText
+PASS Menu-Russian-Confirm text fits SettingsText
+PASS Menu-Russian-Confirm glyphs SettingsText
+PASS Menu-Russian-Confirm visible font size Label
+PASS Menu-Russian-Confirm text fits Label
+PASS Menu-Russian-Confirm glyphs Label
+PASS Menu-Russian-Confirm visible font size Window Label
+PASS Menu-Russian-Confirm text fits Window Label
+PASS Menu-Russian-Confirm glyphs Window Label
+PASS Menu-Russian-Confirm visible font size Label
+PASS Menu-Russian-Confirm text fits Label
+PASS Menu-Russian-Confirm glyphs Label
+PASS Menu-Russian-Confirm visible font size Label
+PASS Menu-Russian-Confirm text fits Label
+PASS Menu-Russian-Confirm glyphs Label
+PASS Menu-Russian-Confirm visible font size Aterna Arrow
+PASS Menu-Russian-Confirm text fits Aterna Arrow
+PASS Menu-Russian-Confirm glyphs Aterna Arrow
+PASS Menu-Russian-Confirm visible font size Language Label
+PASS Menu-Russian-Confirm text fits Language Label
+PASS Menu-Russian-Confirm glyphs Language Label
+PASS Menu-Russian-Confirm visible font size Volume Label
+PASS Menu-Russian-Confirm text fits Volume Label
+PASS Menu-Russian-Confirm glyphs Volume Label
+PASS Menu-Russian-Confirm visible font size Aterna Arrow
+PASS Menu-Russian-Confirm text fits Aterna Arrow
+PASS Menu-Russian-Confirm glyphs Aterna Arrow
+PASS Menu-Russian-Confirm visible font size Resolution Label
+PASS Menu-Russian-Confirm text fits Resolution Label
+PASS Menu-Russian-Confirm glyphs Resolution Label
+PASS Menu-Russian-Confirm visible font size Volume Value
+PASS Menu-Russian-Confirm text fits Volume Value
+PASS Menu-Russian-Confirm glyphs Volume Value
+PASS Menu-Russian-Confirm pointer CancelButton
+PASS Menu-Russian-Confirm pointer NoButton
+PASS Menu-Russian-Confirm pointer YesButton
+PASS YesButton usable
+PASS YesButton callback
+PASS Menu Yes saves selected values
+PASS Menu Yes writes persistent preferences
+PASS Menu settings close leaves pause intact
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Menu reopening uses saved language
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Menu unchanged controls close without confirmation
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS CancelButton usable
+PASS CancelButton callback
+PASS Menu Cancel returns to editing
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Menu all changed controls request confirmation
+PASS Menu-English-Confirm known key settings.confirm
+PASS Menu-English-Confirm translation settings.confirm
+PASS Menu-English-Confirm known key cancel
+PASS Menu-English-Confirm translation cancel
+PASS Menu-English-Confirm known key menu.start
+PASS Menu-English-Confirm known key menu.exit
+PASS Menu-English-Confirm known key yes
+PASS Menu-English-Confirm translation yes
+PASS Menu-English-Confirm known key menu.settings
+PASS Menu-English-Confirm known key no
+PASS Menu-English-Confirm translation no
+PASS Menu-English-Confirm known key settings.windowed
+PASS Menu-English-Confirm translation settings.windowed
+PASS Menu-English-Confirm known key settings.volume
+PASS Menu-English-Confirm translation settings.volume
+PASS Menu-English-Confirm known key settings.resolution
+PASS Menu-English-Confirm translation settings.resolution
+PASS Menu-English-Confirm known key settings.back
+PASS Menu-English-Confirm translation settings.back
+PASS Menu-English-Confirm known key settings.title
+PASS Menu-English-Confirm translation settings.title
+PASS Menu-English-Confirm known key settings.language
+PASS Menu-English-Confirm translation settings.language
+PASS Menu-English-Confirm known key settings.windowed
+PASS Menu-English-Confirm known key settings.windowed
+PASS Menu-English-Confirm visible font size ConfirmationPrompt
+PASS Menu-English-Confirm text fits ConfirmationPrompt
+PASS Menu-English-Confirm glyphs ConfirmationPrompt
+PASS Menu-English-Confirm visible font size Label
+PASS Menu-English-Confirm text fits Label
+PASS Menu-English-Confirm glyphs Label
+PASS Menu-English-Confirm visible font size YesButtonLabel
+PASS Menu-English-Confirm text fits YesButtonLabel
+PASS Menu-English-Confirm glyphs YesButtonLabel
+PASS Menu-English-Confirm visible font size NoButtonLabel
+PASS Menu-English-Confirm text fits NoButtonLabel
+PASS Menu-English-Confirm glyphs NoButtonLabel
+PASS Menu-English-Confirm visible font size SettingsText
+PASS Menu-English-Confirm text fits SettingsText
+PASS Menu-English-Confirm glyphs SettingsText
+PASS Menu-English-Confirm visible font size Label
+PASS Menu-English-Confirm text fits Label
+PASS Menu-English-Confirm glyphs Label
+PASS Menu-English-Confirm visible font size Window Label
+PASS Menu-English-Confirm text fits Window Label
+PASS Menu-English-Confirm glyphs Window Label
+PASS Menu-English-Confirm visible font size Label
+PASS Menu-English-Confirm text fits Label
+PASS Menu-English-Confirm glyphs Label
+PASS Menu-English-Confirm visible font size Label
+PASS Menu-English-Confirm text fits Label
+PASS Menu-English-Confirm glyphs Label
+PASS Menu-English-Confirm visible font size Aterna Arrow
+PASS Menu-English-Confirm text fits Aterna Arrow
+PASS Menu-English-Confirm glyphs Aterna Arrow
+PASS Menu-English-Confirm visible font size Language Label
+PASS Menu-English-Confirm text fits Language Label
+PASS Menu-English-Confirm glyphs Language Label
+PASS Menu-English-Confirm visible font size Volume Label
+PASS Menu-English-Confirm text fits Volume Label
+PASS Menu-English-Confirm glyphs Volume Label
+PASS Menu-English-Confirm visible font size Aterna Arrow
+PASS Menu-English-Confirm text fits Aterna Arrow
+PASS Menu-English-Confirm glyphs Aterna Arrow
+PASS Menu-English-Confirm visible font size Resolution Label
+PASS Menu-English-Confirm text fits Resolution Label
+PASS Menu-English-Confirm glyphs Resolution Label
+PASS Menu-English-Confirm visible font size Volume Value
+PASS Menu-English-Confirm text fits Volume Value
+PASS Menu-English-Confirm glyphs Volume Value
+PASS Menu-English-Confirm pointer CancelButton
+PASS Menu-English-Confirm pointer NoButton
+PASS Menu-English-Confirm pointer YesButton
+PASS YesButton usable
+PASS YesButton callback
+PASS Menu Yes saves selected values
+PASS Menu Yes writes persistent preferences
+PASS Menu settings close leaves pause intact
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Menu reopening uses saved language
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Menu unchanged controls close without confirmation
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS NoButton usable
+PASS NoButton callback
+PASS Menu No rolls back all previews
+PASS Menu No restores actual resolution
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Traning tiny volume is a preview, not saved
+PASS Traning preview does not overwrite saved preferences
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Traning even tiny volume requests confirmation
+PASS Traning-Tiny-Confirm known key equipment.title
+PASS Traning-Tiny-Confirm known key pause.confirm
+PASS Traning-Tiny-Confirm known key pause.quit
+PASS Traning-Tiny-Confirm known key pause.title
+PASS Traning-Tiny-Confirm known key gameover.message
+PASS Traning-Tiny-Confirm known key pause.main
+PASS Traning-Tiny-Confirm known key yes
+PASS Traning-Tiny-Confirm known key character.title
+PASS Traning-Tiny-Confirm known key gameover.title
+PASS Traning-Tiny-Confirm known key gameover.restart
+PASS Traning-Tiny-Confirm known key pause.resume
+PASS Traning-Tiny-Confirm known key character.close
+PASS Traning-Tiny-Confirm known key menu.settings
+PASS Traning-Tiny-Confirm known key gameover.menu
+PASS Traning-Tiny-Confirm known key no
+PASS Traning-Tiny-Confirm known key settings.windowed
+PASS Traning-Tiny-Confirm known key settings.confirm
+PASS Traning-Tiny-Confirm translation settings.confirm
+PASS Traning-Tiny-Confirm known key no
+PASS Traning-Tiny-Confirm translation no
+PASS Traning-Tiny-Confirm known key cancel
+PASS Traning-Tiny-Confirm translation cancel
+PASS Traning-Tiny-Confirm known key settings.windowed
+PASS Traning-Tiny-Confirm known key settings.language
+PASS Traning-Tiny-Confirm translation settings.language
+PASS Traning-Tiny-Confirm known key yes
+PASS Traning-Tiny-Confirm translation yes
+PASS Traning-Tiny-Confirm known key settings.resolution
+PASS Traning-Tiny-Confirm translation settings.resolution
+PASS Traning-Tiny-Confirm known key settings.back
+PASS Traning-Tiny-Confirm translation settings.back
+PASS Traning-Tiny-Confirm known key settings.title
+PASS Traning-Tiny-Confirm translation settings.title
+PASS Traning-Tiny-Confirm known key settings.volume
+PASS Traning-Tiny-Confirm translation settings.volume
+PASS Traning-Tiny-Confirm known key settings.windowed
+PASS Traning-Tiny-Confirm translation settings.windowed
+PASS Traning-Tiny-Confirm visible font size TutorialText
+PASS Traning-Tiny-Confirm text fits TutorialText
+PASS Traning-Tiny-Confirm glyphs TutorialText
+PASS Traning-Tiny-Confirm visible font size HealthText
+PASS Traning-Tiny-Confirm text fits HealthText
+PASS Traning-Tiny-Confirm glyphs HealthText
+PASS Traning-Tiny-Confirm visible font size NotifactionText
+PASS Traning-Tiny-Confirm text fits NotifactionText
+PASS Traning-Tiny-Confirm glyphs NotifactionText
+PASS Traning-Tiny-Confirm visible font size Training Objective
+PASS Traning-Tiny-Confirm text fits Training Objective
+PASS Traning-Tiny-Confirm glyphs Training Objective
+PASS Traning-Tiny-Confirm visible font size Volume Value
+PASS Traning-Tiny-Confirm text fits Volume Value
+PASS Traning-Tiny-Confirm glyphs Volume Value
+PASS Traning-Tiny-Confirm visible font size Resolution Label
+PASS Traning-Tiny-Confirm text fits Resolution Label
+PASS Traning-Tiny-Confirm glyphs Resolution Label
+PASS Traning-Tiny-Confirm visible font size Aterna Arrow
+PASS Traning-Tiny-Confirm text fits Aterna Arrow
+PASS Traning-Tiny-Confirm glyphs Aterna Arrow
+PASS Traning-Tiny-Confirm visible font size Language Label
+PASS Traning-Tiny-Confirm text fits Language Label
+PASS Traning-Tiny-Confirm glyphs Language Label
+PASS Traning-Tiny-Confirm visible font size Volume Label
+PASS Traning-Tiny-Confirm text fits Volume Label
+PASS Traning-Tiny-Confirm glyphs Volume Label
+PASS Traning-Tiny-Confirm visible font size Aterna Arrow
+PASS Traning-Tiny-Confirm text fits Aterna Arrow
+PASS Traning-Tiny-Confirm glyphs Aterna Arrow
+PASS Traning-Tiny-Confirm visible font size YesButtonLabel
+PASS Traning-Tiny-Confirm text fits YesButtonLabel
+PASS Traning-Tiny-Confirm glyphs YesButtonLabel
+PASS Traning-Tiny-Confirm visible font size Label
+PASS Traning-Tiny-Confirm text fits Label
+PASS Traning-Tiny-Confirm glyphs Label
+PASS Traning-Tiny-Confirm visible font size ConfirmationPrompt
+PASS Traning-Tiny-Confirm text fits ConfirmationPrompt
+PASS Traning-Tiny-Confirm glyphs ConfirmationPrompt
+PASS Traning-Tiny-Confirm visible font size Label
+PASS Traning-Tiny-Confirm text fits Label
+PASS Traning-Tiny-Confirm glyphs Label
+PASS Traning-Tiny-Confirm visible font size NoButtonLabel
+PASS Traning-Tiny-Confirm text fits NoButtonLabel
+PASS Traning-Tiny-Confirm glyphs NoButtonLabel
+PASS Traning-Tiny-Confirm visible font size Label
+PASS Traning-Tiny-Confirm text fits Label
+PASS Traning-Tiny-Confirm glyphs Label
+PASS Traning-Tiny-Confirm visible font size Label
+PASS Traning-Tiny-Confirm text fits Label
+PASS Traning-Tiny-Confirm glyphs Label
+PASS Traning-Tiny-Confirm visible font size Window Label
+PASS Traning-Tiny-Confirm text fits Window Label
+PASS Traning-Tiny-Confirm glyphs Window Label
+PASS Traning-Tiny-Confirm visible font size SettingsText
+PASS Traning-Tiny-Confirm text fits SettingsText
+PASS Traning-Tiny-Confirm glyphs SettingsText
+PASS Traning-Tiny-Confirm pointer YesButton
+PASS Traning-Tiny-Confirm pointer CancelButton
+PASS Traning-Tiny-Confirm pointer NoButton
+PASS NoButton usable
+PASS NoButton callback
+PASS Traning No restores volume
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS CancelButton usable
+PASS CancelButton callback
+PASS Traning Cancel returns to editing
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Traning all changed controls request confirmation
+PASS Traning-Russian-Confirm known key equipment.title
+PASS Traning-Russian-Confirm known key pause.confirm
+PASS Traning-Russian-Confirm known key pause.quit
+PASS Traning-Russian-Confirm known key pause.title
+PASS Traning-Russian-Confirm known key gameover.message
+PASS Traning-Russian-Confirm known key pause.main
+PASS Traning-Russian-Confirm known key yes
+PASS Traning-Russian-Confirm known key character.title
+PASS Traning-Russian-Confirm known key gameover.title
+PASS Traning-Russian-Confirm known key gameover.restart
+PASS Traning-Russian-Confirm known key pause.resume
+PASS Traning-Russian-Confirm known key character.close
+PASS Traning-Russian-Confirm known key menu.settings
+PASS Traning-Russian-Confirm known key gameover.menu
+PASS Traning-Russian-Confirm known key no
+PASS Traning-Russian-Confirm known key settings.windowed
+PASS Traning-Russian-Confirm known key settings.confirm
+PASS Traning-Russian-Confirm translation settings.confirm
+PASS Traning-Russian-Confirm known key no
+PASS Traning-Russian-Confirm translation no
+PASS Traning-Russian-Confirm known key cancel
+PASS Traning-Russian-Confirm translation cancel
+PASS Traning-Russian-Confirm known key settings.windowed
+PASS Traning-Russian-Confirm known key settings.language
+PASS Traning-Russian-Confirm translation settings.language
+PASS Traning-Russian-Confirm known key yes
+PASS Traning-Russian-Confirm translation yes
+PASS Traning-Russian-Confirm known key settings.resolution
+PASS Traning-Russian-Confirm translation settings.resolution
+PASS Traning-Russian-Confirm known key settings.back
+PASS Traning-Russian-Confirm translation settings.back
+PASS Traning-Russian-Confirm known key settings.title
+PASS Traning-Russian-Confirm translation settings.title
+PASS Traning-Russian-Confirm known key settings.volume
+PASS Traning-Russian-Confirm translation settings.volume
+PASS Traning-Russian-Confirm known key settings.windowed
+PASS Traning-Russian-Confirm translation settings.windowed
+PASS Traning-Russian-Confirm visible font size TutorialText
+PASS Traning-Russian-Confirm text fits TutorialText
+PASS Traning-Russian-Confirm glyphs TutorialText
+PASS Traning-Russian-Confirm visible font size HealthText
+PASS Traning-Russian-Confirm text fits HealthText
+PASS Traning-Russian-Confirm glyphs HealthText
+PASS Traning-Russian-Confirm visible font size NotifactionText
+PASS Traning-Russian-Confirm text fits NotifactionText
+PASS Traning-Russian-Confirm glyphs NotifactionText
+PASS Traning-Russian-Confirm visible font size Training Objective
+PASS Traning-Russian-Confirm text fits Training Objective
+PASS Traning-Russian-Confirm glyphs Training Objective
+PASS Traning-Russian-Confirm visible font size Volume Value
+PASS Traning-Russian-Confirm text fits Volume Value
+PASS Traning-Russian-Confirm glyphs Volume Value
+PASS Traning-Russian-Confirm visible font size Resolution Label
+PASS Traning-Russian-Confirm text fits Resolution Label
+PASS Traning-Russian-Confirm glyphs Resolution Label
+PASS Traning-Russian-Confirm visible font size Aterna Arrow
+PASS Traning-Russian-Confirm text fits Aterna Arrow
+PASS Traning-Russian-Confirm glyphs Aterna Arrow
+PASS Traning-Russian-Confirm visible font size Language Label
+PASS Traning-Russian-Confirm text fits Language Label
+PASS Traning-Russian-Confirm glyphs Language Label
+PASS Traning-Russian-Confirm visible font size Volume Label
+PASS Traning-Russian-Confirm text fits Volume Label
+PASS Traning-Russian-Confirm glyphs Volume Label
+PASS Traning-Russian-Confirm visible font size Aterna Arrow
+PASS Traning-Russian-Confirm text fits Aterna Arrow
+PASS Traning-Russian-Confirm glyphs Aterna Arrow
+PASS Traning-Russian-Confirm visible font size YesButtonLabel
+PASS Traning-Russian-Confirm text fits YesButtonLabel
+PASS Traning-Russian-Confirm glyphs YesButtonLabel
+PASS Traning-Russian-Confirm visible font size Label
+PASS Traning-Russian-Confirm text fits Label
+PASS Traning-Russian-Confirm glyphs Label
+PASS Traning-Russian-Confirm visible font size ConfirmationPrompt
+PASS Traning-Russian-Confirm text fits ConfirmationPrompt
+PASS Traning-Russian-Confirm glyphs ConfirmationPrompt
+PASS Traning-Russian-Confirm visible font size Label
+PASS Traning-Russian-Confirm text fits Label
+PASS Traning-Russian-Confirm glyphs Label
+PASS Traning-Russian-Confirm visible font size NoButtonLabel
+PASS Traning-Russian-Confirm text fits NoButtonLabel
+PASS Traning-Russian-Confirm glyphs NoButtonLabel
+PASS Traning-Russian-Confirm visible font size Label
+PASS Traning-Russian-Confirm text fits Label
+PASS Traning-Russian-Confirm glyphs Label
+PASS Traning-Russian-Confirm visible font size Label
+PASS Traning-Russian-Confirm text fits Label
+PASS Traning-Russian-Confirm glyphs Label
+PASS Traning-Russian-Confirm visible font size Window Label
+PASS Traning-Russian-Confirm text fits Window Label
+PASS Traning-Russian-Confirm glyphs Window Label
+PASS Traning-Russian-Confirm visible font size SettingsText
+PASS Traning-Russian-Confirm text fits SettingsText
+PASS Traning-Russian-Confirm glyphs SettingsText
+PASS Traning-Russian-Confirm pointer YesButton
+PASS Traning-Russian-Confirm pointer CancelButton
+PASS Traning-Russian-Confirm pointer NoButton
+PASS YesButton usable
+PASS YesButton callback
+PASS Traning Yes saves selected values
+PASS Traning Yes writes persistent preferences
+PASS Traning settings close leaves pause intact
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Traning reopening uses saved language
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Traning unchanged controls close without confirmation
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS CancelButton usable
+PASS CancelButton callback
+PASS Traning Cancel returns to editing
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Traning all changed controls request confirmation
+PASS Traning-English-Confirm known key equipment.title
+PASS Traning-English-Confirm known key pause.confirm
+PASS Traning-English-Confirm known key pause.quit
+PASS Traning-English-Confirm known key pause.title
+PASS Traning-English-Confirm known key gameover.message
+PASS Traning-English-Confirm known key pause.main
+PASS Traning-English-Confirm known key yes
+PASS Traning-English-Confirm known key character.title
+PASS Traning-English-Confirm known key gameover.title
+PASS Traning-English-Confirm known key gameover.restart
+PASS Traning-English-Confirm known key pause.resume
+PASS Traning-English-Confirm known key character.close
+PASS Traning-English-Confirm known key menu.settings
+PASS Traning-English-Confirm known key gameover.menu
+PASS Traning-English-Confirm known key no
+PASS Traning-English-Confirm known key settings.windowed
+PASS Traning-English-Confirm known key settings.confirm
+PASS Traning-English-Confirm translation settings.confirm
+PASS Traning-English-Confirm known key no
+PASS Traning-English-Confirm translation no
+PASS Traning-English-Confirm known key cancel
+PASS Traning-English-Confirm translation cancel
+PASS Traning-English-Confirm known key settings.windowed
+PASS Traning-English-Confirm known key settings.language
+PASS Traning-English-Confirm translation settings.language
+PASS Traning-English-Confirm known key yes
+PASS Traning-English-Confirm translation yes
+PASS Traning-English-Confirm known key settings.resolution
+PASS Traning-English-Confirm translation settings.resolution
+PASS Traning-English-Confirm known key settings.back
+PASS Traning-English-Confirm translation settings.back
+PASS Traning-English-Confirm known key settings.title
+PASS Traning-English-Confirm translation settings.title
+PASS Traning-English-Confirm known key settings.volume
+PASS Traning-English-Confirm translation settings.volume
+PASS Traning-English-Confirm known key settings.windowed
+PASS Traning-English-Confirm translation settings.windowed
+PASS Traning-English-Confirm visible font size TutorialText
+PASS Traning-English-Confirm text fits TutorialText
+PASS Traning-English-Confirm glyphs TutorialText
+PASS Traning-English-Confirm visible font size HealthText
+PASS Traning-English-Confirm text fits HealthText
+PASS Traning-English-Confirm glyphs HealthText
+PASS Traning-English-Confirm visible font size NotifactionText
+PASS Traning-English-Confirm text fits NotifactionText
+PASS Traning-English-Confirm glyphs NotifactionText
+PASS Traning-English-Confirm visible font size Training Objective
+PASS Traning-English-Confirm text fits Training Objective
+PASS Traning-English-Confirm glyphs Training Objective
+PASS Traning-English-Confirm visible font size Volume Value
+PASS Traning-English-Confirm text fits Volume Value
+PASS Traning-English-Confirm glyphs Volume Value
+PASS Traning-English-Confirm visible font size Resolution Label
+PASS Traning-English-Confirm text fits Resolution Label
+PASS Traning-English-Confirm glyphs Resolution Label
+PASS Traning-English-Confirm visible font size Aterna Arrow
+PASS Traning-English-Confirm text fits Aterna Arrow
+PASS Traning-English-Confirm glyphs Aterna Arrow
+PASS Traning-English-Confirm visible font size Language Label
+PASS Traning-English-Confirm text fits Language Label
+PASS Traning-English-Confirm glyphs Language Label
+PASS Traning-English-Confirm visible font size Volume Label
+PASS Traning-English-Confirm text fits Volume Label
+PASS Traning-English-Confirm glyphs Volume Label
+PASS Traning-English-Confirm visible font size Aterna Arrow
+PASS Traning-English-Confirm text fits Aterna Arrow
+PASS Traning-English-Confirm glyphs Aterna Arrow
+PASS Traning-English-Confirm visible font size YesButtonLabel
+PASS Traning-English-Confirm text fits YesButtonLabel
+PASS Traning-English-Confirm glyphs YesButtonLabel
+PASS Traning-English-Confirm visible font size Label
+PASS Traning-English-Confirm text fits Label
+PASS Traning-English-Confirm glyphs Label
+PASS Traning-English-Confirm visible font size ConfirmationPrompt
+PASS Traning-English-Confirm text fits ConfirmationPrompt
+PASS Traning-English-Confirm glyphs ConfirmationPrompt
+PASS Traning-English-Confirm visible font size Label
+PASS Traning-English-Confirm text fits Label
+PASS Traning-English-Confirm glyphs Label
+PASS Traning-English-Confirm visible font size NoButtonLabel
+PASS Traning-English-Confirm text fits NoButtonLabel
+PASS Traning-English-Confirm glyphs NoButtonLabel
+PASS Traning-English-Confirm visible font size Label
+PASS Traning-English-Confirm text fits Label
+PASS Traning-English-Confirm glyphs Label
+PASS Traning-English-Confirm visible font size Label
+PASS Traning-English-Confirm text fits Label
+PASS Traning-English-Confirm glyphs Label
+PASS Traning-English-Confirm visible font size Window Label
+PASS Traning-English-Confirm text fits Window Label
+PASS Traning-English-Confirm glyphs Window Label
+PASS Traning-English-Confirm visible font size SettingsText
+PASS Traning-English-Confirm text fits SettingsText
+PASS Traning-English-Confirm glyphs SettingsText
+PASS Traning-English-Confirm pointer YesButton
+PASS Traning-English-Confirm pointer CancelButton
+PASS Traning-English-Confirm pointer NoButton
+PASS YesButton usable
+PASS YesButton callback
+PASS Traning Yes saves selected values
+PASS Traning Yes writes persistent preferences
+PASS Traning settings close leaves pause intact
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Traning reopening uses saved language
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Traning unchanged controls close without confirmation
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS NoButton usable
+PASS NoButton callback
+PASS Traning No rolls back all previews
+PASS Traning No restores actual resolution
+PASS Traning live notification translation Russian
+PASS tutorial translation Russian
+PASS Traning-Russian-HUD known key equipment.title
+PASS Traning-Russian-HUD known key pause.confirm
+PASS Traning-Russian-HUD known key pause.quit
+PASS Traning-Russian-HUD known key pause.title
+PASS Traning-Russian-HUD known key gameover.message
+PASS Traning-Russian-HUD known key pause.main
+PASS Traning-Russian-HUD known key yes
+PASS Traning-Russian-HUD known key character.title
+PASS Traning-Russian-HUD known key gameover.title
+PASS Traning-Russian-HUD known key gameover.restart
+PASS Traning-Russian-HUD known key pause.resume
+PASS Traning-Russian-HUD known key character.close
+PASS Traning-Russian-HUD known key menu.settings
+PASS Traning-Russian-HUD known key gameover.menu
+PASS Traning-Russian-HUD known key no
+PASS Traning-Russian-HUD known key settings.windowed
+PASS Traning-Russian-HUD known key settings.confirm
+PASS Traning-Russian-HUD known key no
+PASS Traning-Russian-HUD known key cancel
+PASS Traning-Russian-HUD known key settings.windowed
+PASS Traning-Russian-HUD known key settings.language
+PASS Traning-Russian-HUD known key yes
+PASS Traning-Russian-HUD known key settings.resolution
+PASS Traning-Russian-HUD known key settings.back
+PASS Traning-Russian-HUD known key settings.title
+PASS Traning-Russian-HUD known key settings.volume
+PASS Traning-Russian-HUD known key settings.windowed
+PASS Traning-Russian-HUD visible font size TutorialText
+PASS Traning-Russian-HUD text fits TutorialText
+PASS Traning-Russian-HUD glyphs TutorialText
+PASS Traning-Russian-HUD visible font size HealthText
+PASS Traning-Russian-HUD text fits HealthText
+PASS Traning-Russian-HUD glyphs HealthText
+PASS Traning-Russian-HUD visible font size NotifactionText
+PASS Traning-Russian-HUD text fits NotifactionText
+PASS Traning-Russian-HUD glyphs NotifactionText
+PASS Traning-Russian-HUD visible font size Training Objective
+PASS Traning-Russian-HUD text fits Training Objective
+PASS Traning-Russian-HUD glyphs Training Objective
+PASS Traning-Russian-HUD visible font size Notification Message
+PASS Traning-Russian-HUD text fits Notification Message
+PASS Traning-Russian-HUD glyphs Notification Message
+PASS Traning live notification translation English
+PASS tutorial translation English
+PASS Traning-English-HUD known key equipment.title
+PASS Traning-English-HUD known key pause.confirm
+PASS Traning-English-HUD known key pause.quit
+PASS Traning-English-HUD known key pause.title
+PASS Traning-English-HUD known key gameover.message
+PASS Traning-English-HUD known key pause.main
+PASS Traning-English-HUD known key yes
+PASS Traning-English-HUD known key character.title
+PASS Traning-English-HUD known key gameover.title
+PASS Traning-English-HUD known key gameover.restart
+PASS Traning-English-HUD known key pause.resume
+PASS Traning-English-HUD known key character.close
+PASS Traning-English-HUD known key menu.settings
+PASS Traning-English-HUD known key gameover.menu
+PASS Traning-English-HUD known key no
+PASS Traning-English-HUD known key settings.windowed
+PASS Traning-English-HUD known key settings.confirm
+PASS Traning-English-HUD known key no
+PASS Traning-English-HUD known key cancel
+PASS Traning-English-HUD known key settings.windowed
+PASS Traning-English-HUD known key settings.language
+PASS Traning-English-HUD known key yes
+PASS Traning-English-HUD known key settings.resolution
+PASS Traning-English-HUD known key settings.back
+PASS Traning-English-HUD known key settings.title
+PASS Traning-English-HUD known key settings.volume
+PASS Traning-English-HUD known key settings.windowed
+PASS Traning-English-HUD visible font size TutorialText
+PASS Traning-English-HUD text fits TutorialText
+PASS Traning-English-HUD glyphs TutorialText
+PASS Traning-English-HUD visible font size HealthText
+PASS Traning-English-HUD text fits HealthText
+PASS Traning-English-HUD glyphs HealthText
+PASS Traning-English-HUD visible font size NotifactionText
+PASS Traning-English-HUD text fits NotifactionText
+PASS Traning-English-HUD glyphs NotifactionText
+PASS Traning-English-HUD visible font size Training Objective
+PASS Traning-English-HUD text fits Training Objective
+PASS Traning-English-HUD glyphs Training Objective
+PASS Traning-English-HUD visible font size Notification Message
+PASS Traning-English-HUD text fits Notification Message
+PASS Traning-English-HUD glyphs Notification Message
+PASS Traning player death opens actual Game Over
+PASS Traning Game Over title Russian
+PASS Traning defeat pauses gameplay
+PASS Traning-Russian-GameOver known key equipment.title
+PASS Traning-Russian-GameOver known key pause.confirm
+PASS Traning-Russian-GameOver known key pause.quit
+PASS Traning-Russian-GameOver known key pause.title
+PASS Traning-Russian-GameOver known key gameover.message
+PASS Traning-Russian-GameOver translation gameover.message
+PASS Traning-Russian-GameOver known key pause.main
+PASS Traning-Russian-GameOver known key yes
+PASS Traning-Russian-GameOver known key character.title
+PASS Traning-Russian-GameOver known key gameover.title
+PASS Traning-Russian-GameOver translation gameover.title
+PASS Traning-Russian-GameOver known key gameover.restart
+PASS Traning-Russian-GameOver translation gameover.restart
+PASS Traning-Russian-GameOver known key pause.resume
+PASS Traning-Russian-GameOver known key character.close
+PASS Traning-Russian-GameOver known key menu.settings
+PASS Traning-Russian-GameOver known key gameover.menu
+PASS Traning-Russian-GameOver translation gameover.menu
+PASS Traning-Russian-GameOver known key no
+PASS Traning-Russian-GameOver known key settings.windowed
+PASS Traning-Russian-GameOver known key settings.confirm
+PASS Traning-Russian-GameOver known key no
+PASS Traning-Russian-GameOver known key cancel
+PASS Traning-Russian-GameOver known key settings.windowed
+PASS Traning-Russian-GameOver known key settings.language
+PASS Traning-Russian-GameOver known key yes
+PASS Traning-Russian-GameOver known key settings.resolution
+PASS Traning-Russian-GameOver known key settings.back
+PASS Traning-Russian-GameOver known key settings.title
+PASS Traning-Russian-GameOver known key settings.volume
+PASS Traning-Russian-GameOver known key settings.windowed
+PASS Traning-Russian-GameOver visible font size TutorialText
+PASS Traning-Russian-GameOver text fits TutorialText
+PASS Traning-Russian-GameOver glyphs TutorialText
+PASS Traning-Russian-GameOver visible font size Defeat Message
+PASS Traning-Russian-GameOver text fits Defeat Message
+PASS Traning-Russian-GameOver glyphs Defeat Message
+PASS Traning-Russian-GameOver visible font size HealthText
+PASS Traning-Russian-GameOver text fits HealthText
+PASS Traning-Russian-GameOver glyphs HealthText
+PASS Traning-Russian-GameOver visible font size GameOverTitle
+PASS Traning-Russian-GameOver text fits GameOverTitle
+PASS Traning-Russian-GameOver glyphs GameOverTitle
+PASS Traning-Russian-GameOver visible font size ContinueButtonLabel
+PASS Traning-Russian-GameOver text fits ContinueButtonLabel
+PASS Traning-Russian-GameOver glyphs ContinueButtonLabel
+PASS Traning-Russian-GameOver visible font size SurrenderButtonLabel
+PASS Traning-Russian-GameOver text fits SurrenderButtonLabel
+PASS Traning-Russian-GameOver glyphs SurrenderButtonLabel
+PASS Traning-Russian-GameOver visible font size NotifactionText
+PASS Traning-Russian-GameOver text fits NotifactionText
+PASS Traning-Russian-GameOver glyphs NotifactionText
+PASS Traning-Russian-GameOver visible font size Training Objective
+PASS Traning-Russian-GameOver text fits Training Objective
+PASS Traning-Russian-GameOver glyphs Training Objective
+PASS Traning-Russian-GameOver visible font size Notification Message
+PASS Traning-Russian-GameOver text fits Notification Message
+PASS Traning-Russian-GameOver glyphs Notification Message
+PASS Traning-Russian-GameOver pointer SurrenderButton
+PASS Traning-Russian-GameOver pointer ContinueButton
+PASS Traning Game Over title English
+PASS Traning defeat pauses gameplay
+PASS Traning-English-GameOver known key equipment.title
+PASS Traning-English-GameOver known key pause.confirm
+PASS Traning-English-GameOver known key pause.quit
+PASS Traning-English-GameOver known key pause.title
+PASS Traning-English-GameOver known key gameover.message
+PASS Traning-English-GameOver translation gameover.message
+PASS Traning-English-GameOver known key pause.main
+PASS Traning-English-GameOver known key yes
+PASS Traning-English-GameOver known key character.title
+PASS Traning-English-GameOver known key gameover.title
+PASS Traning-English-GameOver translation gameover.title
+PASS Traning-English-GameOver known key gameover.restart
+PASS Traning-English-GameOver translation gameover.restart
+PASS Traning-English-GameOver known key pause.resume
+PASS Traning-English-GameOver known key character.close
+PASS Traning-English-GameOver known key menu.settings
+PASS Traning-English-GameOver known key gameover.menu
+PASS Traning-English-GameOver translation gameover.menu
+PASS Traning-English-GameOver known key no
+PASS Traning-English-GameOver known key settings.windowed
+PASS Traning-English-GameOver known key settings.confirm
+PASS Traning-English-GameOver known key no
+PASS Traning-English-GameOver known key cancel
+PASS Traning-English-GameOver known key settings.windowed
+PASS Traning-English-GameOver known key settings.language
+PASS Traning-English-GameOver known key yes
+PASS Traning-English-GameOver known key settings.resolution
+PASS Traning-English-GameOver known key settings.back
+PASS Traning-English-GameOver known key settings.title
+PASS Traning-English-GameOver known key settings.volume
+PASS Traning-English-GameOver known key settings.windowed
+PASS Traning-English-GameOver visible font size TutorialText
+PASS Traning-English-GameOver text fits TutorialText
+PASS Traning-English-GameOver glyphs TutorialText
+PASS Traning-English-GameOver visible font size Defeat Message
+PASS Traning-English-GameOver text fits Defeat Message
+PASS Traning-English-GameOver glyphs Defeat Message
+PASS Traning-English-GameOver visible font size HealthText
+PASS Traning-English-GameOver text fits HealthText
+PASS Traning-English-GameOver glyphs HealthText
+PASS Traning-English-GameOver visible font size GameOverTitle
+PASS Traning-English-GameOver text fits GameOverTitle
+PASS Traning-English-GameOver glyphs GameOverTitle
+PASS Traning-English-GameOver visible font size ContinueButtonLabel
+PASS Traning-English-GameOver text fits ContinueButtonLabel
+PASS Traning-English-GameOver glyphs ContinueButtonLabel
+PASS Traning-English-GameOver visible font size SurrenderButtonLabel
+PASS Traning-English-GameOver text fits SurrenderButtonLabel
+PASS Traning-English-GameOver glyphs SurrenderButtonLabel
+PASS Traning-English-GameOver visible font size NotifactionText
+PASS Traning-English-GameOver text fits NotifactionText
+PASS Traning-English-GameOver glyphs NotifactionText
+PASS Traning-English-GameOver visible font size Training Objective
+PASS Traning-English-GameOver text fits Training Objective
+PASS Traning-English-GameOver glyphs Training Objective
+PASS Traning-English-GameOver visible font size Notification Message
+PASS Traning-English-GameOver text fits Notification Message
+PASS Traning-English-GameOver glyphs Notification Message
+PASS Traning-English-GameOver pointer SurrenderButton
+PASS Traning-English-GameOver pointer ContinueButton
+PASS ContinueButton usable
+PASS ContinueButton callback
+PASS Traning retry restarts and unpauses
+PASS SurrenderButton usable
+PASS SurrenderButton callback
+PASS Traning Game Over menu button
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Arama tiny volume is a preview, not saved
+PASS Arama preview does not overwrite saved preferences
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Arama even tiny volume requests confirmation
+PASS Arama-Tiny-Confirm known key character.title
+PASS Arama-Tiny-Confirm known key arama.continue
+PASS Arama-Tiny-Confirm known key character.abilities
+PASS Arama-Tiny-Confirm known key character.name
+PASS Arama-Tiny-Confirm known key hint.grapple
+PASS Arama-Tiny-Confirm translation hint.grapple
+PASS Arama-Tiny-Confirm known key yes
+PASS Arama-Tiny-Confirm known key character.close
+PASS Arama-Tiny-Confirm known key gameover.title
+PASS Arama-Tiny-Confirm known key arama.boss_victory
+PASS Arama-Tiny-Confirm known key gameover.message
+PASS Arama-Tiny-Confirm known key arama.fork_hint
+PASS Arama-Tiny-Confirm known key gameover.restart
+PASS Arama-Tiny-Confirm known key pause.quit
+PASS Arama-Tiny-Confirm known key no
+PASS Arama-Tiny-Confirm known key arama.save_menu
+PASS Arama-Tiny-Confirm known key menu.settings
+PASS Arama-Tiny-Confirm known key arama.boss_victory_body
+PASS Arama-Tiny-Confirm known key pause.title
+PASS Arama-Tiny-Confirm known key gameover.menu
+PASS Arama-Tiny-Confirm known key pause.main
+PASS Arama-Tiny-Confirm known key arama.exit_hint
+PASS Arama-Tiny-Confirm known key arama.boss
+PASS Arama-Tiny-Confirm known key pause.resume
+PASS Arama-Tiny-Confirm known key settings.windowed
+PASS Arama-Tiny-Confirm known key equipment.title
+PASS Arama-Tiny-Confirm known key pause.confirm
+PASS Arama-Tiny-Confirm known key settings.confirm
+PASS Arama-Tiny-Confirm translation settings.confirm
+PASS Arama-Tiny-Confirm known key no
+PASS Arama-Tiny-Confirm translation no
+PASS Arama-Tiny-Confirm known key cancel
+PASS Arama-Tiny-Confirm translation cancel
+PASS Arama-Tiny-Confirm known key settings.windowed
+PASS Arama-Tiny-Confirm known key settings.language
+PASS Arama-Tiny-Confirm translation settings.language
+PASS Arama-Tiny-Confirm known key yes
+PASS Arama-Tiny-Confirm translation yes
+PASS Arama-Tiny-Confirm known key settings.resolution
+PASS Arama-Tiny-Confirm translation settings.resolution
+PASS Arama-Tiny-Confirm known key settings.back
+PASS Arama-Tiny-Confirm translation settings.back
+PASS Arama-Tiny-Confirm known key settings.title
+PASS Arama-Tiny-Confirm translation settings.title
+PASS Arama-Tiny-Confirm known key settings.volume
+PASS Arama-Tiny-Confirm translation settings.volume
+PASS Arama-Tiny-Confirm known key settings.windowed
+PASS Arama-Tiny-Confirm translation settings.windowed
+PASS Arama-Tiny-Confirm visible font size HealthText
+PASS Arama-Tiny-Confirm text fits HealthText
+PASS Arama-Tiny-Confirm glyphs HealthText
+PASS Arama-Tiny-Confirm visible font size Volume Value
+PASS Arama-Tiny-Confirm text fits Volume Value
+PASS Arama-Tiny-Confirm glyphs Volume Value
+PASS Arama-Tiny-Confirm visible font size Resolution Label
+PASS Arama-Tiny-Confirm text fits Resolution Label
+PASS Arama-Tiny-Confirm glyphs Resolution Label
+PASS Arama-Tiny-Confirm visible font size Aterna Arrow
+PASS Arama-Tiny-Confirm text fits Aterna Arrow
+PASS Arama-Tiny-Confirm glyphs Aterna Arrow
+PASS Arama-Tiny-Confirm visible font size Language Label
+PASS Arama-Tiny-Confirm text fits Language Label
+PASS Arama-Tiny-Confirm glyphs Language Label
+PASS Arama-Tiny-Confirm visible font size Volume Label
+PASS Arama-Tiny-Confirm text fits Volume Label
+PASS Arama-Tiny-Confirm glyphs Volume Label
+PASS Arama-Tiny-Confirm visible font size Aterna Arrow
+PASS Arama-Tiny-Confirm text fits Aterna Arrow
+PASS Arama-Tiny-Confirm glyphs Aterna Arrow
+PASS Arama-Tiny-Confirm visible font size YesButtonLabel
+PASS Arama-Tiny-Confirm text fits YesButtonLabel
+PASS Arama-Tiny-Confirm glyphs YesButtonLabel
+PASS Arama-Tiny-Confirm visible font size Label
+PASS Arama-Tiny-Confirm text fits Label
+PASS Arama-Tiny-Confirm glyphs Label
+PASS Arama-Tiny-Confirm visible font size ConfirmationPrompt
+PASS Arama-Tiny-Confirm text fits ConfirmationPrompt
+PASS Arama-Tiny-Confirm glyphs ConfirmationPrompt
+PASS Arama-Tiny-Confirm visible font size Label
+PASS Arama-Tiny-Confirm text fits Label
+PASS Arama-Tiny-Confirm glyphs Label
+PASS Arama-Tiny-Confirm visible font size NoButtonLabel
+PASS Arama-Tiny-Confirm text fits NoButtonLabel
+PASS Arama-Tiny-Confirm glyphs NoButtonLabel
+PASS Arama-Tiny-Confirm visible font size Label
+PASS Arama-Tiny-Confirm text fits Label
+PASS Arama-Tiny-Confirm glyphs Label
+PASS Arama-Tiny-Confirm visible font size Label
+PASS Arama-Tiny-Confirm text fits Label
+PASS Arama-Tiny-Confirm glyphs Label
+PASS Arama-Tiny-Confirm visible font size Window Label
+PASS Arama-Tiny-Confirm text fits Window Label
+PASS Arama-Tiny-Confirm glyphs Window Label
+PASS Arama-Tiny-Confirm visible font size SettingsText
+PASS Arama-Tiny-Confirm text fits SettingsText
+PASS Arama-Tiny-Confirm glyphs SettingsText
+PASS Arama-Tiny-Confirm pointer YesButton
+PASS Arama-Tiny-Confirm pointer CancelButton
+PASS Arama-Tiny-Confirm pointer NoButton
+PASS NoButton usable
+PASS NoButton callback
+PASS Arama No restores volume
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS CancelButton usable
+PASS CancelButton callback
+PASS Arama Cancel returns to editing
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Arama all changed controls request confirmation
+PASS Arama-Russian-Confirm known key character.title
+PASS Arama-Russian-Confirm known key arama.continue
+PASS Arama-Russian-Confirm known key character.abilities
+PASS Arama-Russian-Confirm known key character.name
+PASS Arama-Russian-Confirm known key hint.grapple
+PASS Arama-Russian-Confirm translation hint.grapple
+PASS Arama-Russian-Confirm known key yes
+PASS Arama-Russian-Confirm known key character.close
+PASS Arama-Russian-Confirm known key gameover.title
+PASS Arama-Russian-Confirm known key arama.boss_victory
+PASS Arama-Russian-Confirm known key gameover.message
+PASS Arama-Russian-Confirm known key arama.fork_hint
+PASS Arama-Russian-Confirm known key gameover.restart
+PASS Arama-Russian-Confirm known key pause.quit
+PASS Arama-Russian-Confirm known key no
+PASS Arama-Russian-Confirm known key arama.save_menu
+PASS Arama-Russian-Confirm known key menu.settings
+PASS Arama-Russian-Confirm known key arama.boss_victory_body
+PASS Arama-Russian-Confirm known key pause.title
+PASS Arama-Russian-Confirm known key gameover.menu
+PASS Arama-Russian-Confirm known key pause.main
+PASS Arama-Russian-Confirm known key arama.exit_hint
+PASS Arama-Russian-Confirm known key arama.boss
+PASS Arama-Russian-Confirm known key pause.resume
+PASS Arama-Russian-Confirm known key settings.windowed
+PASS Arama-Russian-Confirm known key equipment.title
+PASS Arama-Russian-Confirm known key pause.confirm
+PASS Arama-Russian-Confirm known key settings.confirm
+PASS Arama-Russian-Confirm translation settings.confirm
+PASS Arama-Russian-Confirm known key no
+PASS Arama-Russian-Confirm translation no
+PASS Arama-Russian-Confirm known key cancel
+PASS Arama-Russian-Confirm translation cancel
+PASS Arama-Russian-Confirm known key settings.windowed
+PASS Arama-Russian-Confirm known key settings.language
+PASS Arama-Russian-Confirm translation settings.language
+PASS Arama-Russian-Confirm known key yes
+PASS Arama-Russian-Confirm translation yes
+PASS Arama-Russian-Confirm known key settings.resolution
+PASS Arama-Russian-Confirm translation settings.resolution
+PASS Arama-Russian-Confirm known key settings.back
+PASS Arama-Russian-Confirm translation settings.back
+PASS Arama-Russian-Confirm known key settings.title
+PASS Arama-Russian-Confirm translation settings.title
+PASS Arama-Russian-Confirm known key settings.volume
+PASS Arama-Russian-Confirm translation settings.volume
+PASS Arama-Russian-Confirm known key settings.windowed
+PASS Arama-Russian-Confirm translation settings.windowed
+PASS Arama-Russian-Confirm visible font size HealthText
+PASS Arama-Russian-Confirm text fits HealthText
+PASS Arama-Russian-Confirm glyphs HealthText
+PASS Arama-Russian-Confirm visible font size Volume Value
+PASS Arama-Russian-Confirm text fits Volume Value
+PASS Arama-Russian-Confirm glyphs Volume Value
+PASS Arama-Russian-Confirm visible font size Resolution Label
+PASS Arama-Russian-Confirm text fits Resolution Label
+PASS Arama-Russian-Confirm glyphs Resolution Label
+PASS Arama-Russian-Confirm visible font size Aterna Arrow
+PASS Arama-Russian-Confirm text fits Aterna Arrow
+PASS Arama-Russian-Confirm glyphs Aterna Arrow
+PASS Arama-Russian-Confirm visible font size Language Label
+PASS Arama-Russian-Confirm text fits Language Label
+PASS Arama-Russian-Confirm glyphs Language Label
+PASS Arama-Russian-Confirm visible font size Volume Label
+PASS Arama-Russian-Confirm text fits Volume Label
+PASS Arama-Russian-Confirm glyphs Volume Label
+PASS Arama-Russian-Confirm visible font size Aterna Arrow
+PASS Arama-Russian-Confirm text fits Aterna Arrow
+PASS Arama-Russian-Confirm glyphs Aterna Arrow
+PASS Arama-Russian-Confirm visible font size YesButtonLabel
+PASS Arama-Russian-Confirm text fits YesButtonLabel
+PASS Arama-Russian-Confirm glyphs YesButtonLabel
+PASS Arama-Russian-Confirm visible font size Label
+PASS Arama-Russian-Confirm text fits Label
+PASS Arama-Russian-Confirm glyphs Label
+PASS Arama-Russian-Confirm visible font size ConfirmationPrompt
+PASS Arama-Russian-Confirm text fits ConfirmationPrompt
+PASS Arama-Russian-Confirm glyphs ConfirmationPrompt
+PASS Arama-Russian-Confirm visible font size Label
+PASS Arama-Russian-Confirm text fits Label
+PASS Arama-Russian-Confirm glyphs Label
+PASS Arama-Russian-Confirm visible font size NoButtonLabel
+PASS Arama-Russian-Confirm text fits NoButtonLabel
+PASS Arama-Russian-Confirm glyphs NoButtonLabel
+PASS Arama-Russian-Confirm visible font size Label
+PASS Arama-Russian-Confirm text fits Label
+PASS Arama-Russian-Confirm glyphs Label
+PASS Arama-Russian-Confirm visible font size Label
+PASS Arama-Russian-Confirm text fits Label
+PASS Arama-Russian-Confirm glyphs Label
+PASS Arama-Russian-Confirm visible font size Window Label
+PASS Arama-Russian-Confirm text fits Window Label
+PASS Arama-Russian-Confirm glyphs Window Label
+PASS Arama-Russian-Confirm visible font size SettingsText
+PASS Arama-Russian-Confirm text fits SettingsText
+PASS Arama-Russian-Confirm glyphs SettingsText
+PASS Arama-Russian-Confirm pointer YesButton
+PASS Arama-Russian-Confirm pointer CancelButton
+PASS Arama-Russian-Confirm pointer NoButton
+PASS YesButton usable
+PASS YesButton callback
+PASS Arama Yes saves selected values
+PASS Arama Yes writes persistent preferences
+PASS Arama settings close leaves pause intact
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Arama reopening uses saved language
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Arama unchanged controls close without confirmation
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS CancelButton usable
+PASS CancelButton callback
+PASS Arama Cancel returns to editing
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Arama all changed controls request confirmation
+PASS Arama-English-Confirm known key character.title
+PASS Arama-English-Confirm known key arama.continue
+PASS Arama-English-Confirm known key character.abilities
+PASS Arama-English-Confirm known key character.name
+PASS Arama-English-Confirm known key hint.grapple
+PASS Arama-English-Confirm translation hint.grapple
+PASS Arama-English-Confirm known key yes
+PASS Arama-English-Confirm known key character.close
+PASS Arama-English-Confirm known key gameover.title
+PASS Arama-English-Confirm known key arama.boss_victory
+PASS Arama-English-Confirm known key gameover.message
+PASS Arama-English-Confirm known key arama.fork_hint
+PASS Arama-English-Confirm known key gameover.restart
+PASS Arama-English-Confirm known key pause.quit
+PASS Arama-English-Confirm known key no
+PASS Arama-English-Confirm known key arama.save_menu
+PASS Arama-English-Confirm known key menu.settings
+PASS Arama-English-Confirm known key arama.boss_victory_body
+PASS Arama-English-Confirm known key pause.title
+PASS Arama-English-Confirm known key gameover.menu
+PASS Arama-English-Confirm known key pause.main
+PASS Arama-English-Confirm known key arama.exit_hint
+PASS Arama-English-Confirm known key arama.boss
+PASS Arama-English-Confirm known key pause.resume
+PASS Arama-English-Confirm known key settings.windowed
+PASS Arama-English-Confirm known key equipment.title
+PASS Arama-English-Confirm known key pause.confirm
+PASS Arama-English-Confirm known key settings.confirm
+PASS Arama-English-Confirm translation settings.confirm
+PASS Arama-English-Confirm known key no
+PASS Arama-English-Confirm translation no
+PASS Arama-English-Confirm known key cancel
+PASS Arama-English-Confirm translation cancel
+PASS Arama-English-Confirm known key settings.windowed
+PASS Arama-English-Confirm known key settings.language
+PASS Arama-English-Confirm translation settings.language
+PASS Arama-English-Confirm known key yes
+PASS Arama-English-Confirm translation yes
+PASS Arama-English-Confirm known key settings.resolution
+PASS Arama-English-Confirm translation settings.resolution
+PASS Arama-English-Confirm known key settings.back
+PASS Arama-English-Confirm translation settings.back
+PASS Arama-English-Confirm known key settings.title
+PASS Arama-English-Confirm translation settings.title
+PASS Arama-English-Confirm known key settings.volume
+PASS Arama-English-Confirm translation settings.volume
+PASS Arama-English-Confirm known key settings.windowed
+PASS Arama-English-Confirm translation settings.windowed
+PASS Arama-English-Confirm visible font size HealthText
+PASS Arama-English-Confirm text fits HealthText
+PASS Arama-English-Confirm glyphs HealthText
+PASS Arama-English-Confirm visible font size Volume Value
+PASS Arama-English-Confirm text fits Volume Value
+PASS Arama-English-Confirm glyphs Volume Value
+PASS Arama-English-Confirm visible font size Resolution Label
+PASS Arama-English-Confirm text fits Resolution Label
+PASS Arama-English-Confirm glyphs Resolution Label
+PASS Arama-English-Confirm visible font size Aterna Arrow
+PASS Arama-English-Confirm text fits Aterna Arrow
+PASS Arama-English-Confirm glyphs Aterna Arrow
+PASS Arama-English-Confirm visible font size Language Label
+PASS Arama-English-Confirm text fits Language Label
+PASS Arama-English-Confirm glyphs Language Label
+PASS Arama-English-Confirm visible font size Volume Label
+PASS Arama-English-Confirm text fits Volume Label
+PASS Arama-English-Confirm glyphs Volume Label
+PASS Arama-English-Confirm visible font size Aterna Arrow
+PASS Arama-English-Confirm text fits Aterna Arrow
+PASS Arama-English-Confirm glyphs Aterna Arrow
+PASS Arama-English-Confirm visible font size YesButtonLabel
+PASS Arama-English-Confirm text fits YesButtonLabel
+PASS Arama-English-Confirm glyphs YesButtonLabel
+PASS Arama-English-Confirm visible font size Label
+PASS Arama-English-Confirm text fits Label
+PASS Arama-English-Confirm glyphs Label
+PASS Arama-English-Confirm visible font size ConfirmationPrompt
+PASS Arama-English-Confirm text fits ConfirmationPrompt
+PASS Arama-English-Confirm glyphs ConfirmationPrompt
+PASS Arama-English-Confirm visible font size Label
+PASS Arama-English-Confirm text fits Label
+PASS Arama-English-Confirm glyphs Label
+PASS Arama-English-Confirm visible font size NoButtonLabel
+PASS Arama-English-Confirm text fits NoButtonLabel
+PASS Arama-English-Confirm glyphs NoButtonLabel
+PASS Arama-English-Confirm visible font size Label
+PASS Arama-English-Confirm text fits Label
+PASS Arama-English-Confirm glyphs Label
+PASS Arama-English-Confirm visible font size Label
+PASS Arama-English-Confirm text fits Label
+PASS Arama-English-Confirm glyphs Label
+PASS Arama-English-Confirm visible font size Window Label
+PASS Arama-English-Confirm text fits Window Label
+PASS Arama-English-Confirm glyphs Window Label
+PASS Arama-English-Confirm visible font size SettingsText
+PASS Arama-English-Confirm text fits SettingsText
+PASS Arama-English-Confirm glyphs SettingsText
+PASS Arama-English-Confirm pointer YesButton
+PASS Arama-English-Confirm pointer CancelButton
+PASS Arama-English-Confirm pointer NoButton
+PASS YesButton usable
+PASS YesButton callback
+PASS Arama Yes saves selected values
+PASS Arama Yes writes persistent preferences
+PASS Arama settings close leaves pause intact
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS Arama reopening uses saved language
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS Arama unchanged controls close without confirmation
+PASS SettingsButton usable
+PASS SettingsButton callback
+PASS ExitSettings usable
+PASS ExitSettings callback
+PASS NoButton usable
+PASS NoButton callback
+PASS Arama No rolls back all previews
+PASS Arama No restores actual resolution
+PASS Arama live notification translation Russian
+PASS Arama-Russian-HUD known key character.title
+PASS Arama-Russian-HUD known key arama.continue
+PASS Arama-Russian-HUD known key character.abilities
+PASS Arama-Russian-HUD known key character.name
+PASS Arama-Russian-HUD known key hint.grapple
+PASS Arama-Russian-HUD translation hint.grapple
+PASS Arama-Russian-HUD known key yes
+PASS Arama-Russian-HUD known key character.close
+PASS Arama-Russian-HUD known key gameover.title
+PASS Arama-Russian-HUD known key arama.boss_victory
+PASS Arama-Russian-HUD known key gameover.message
+PASS Arama-Russian-HUD known key arama.fork_hint
+PASS Arama-Russian-HUD known key gameover.restart
+PASS Arama-Russian-HUD known key pause.quit
+PASS Arama-Russian-HUD known key no
+PASS Arama-Russian-HUD known key arama.save_menu
+PASS Arama-Russian-HUD known key menu.settings
+PASS Arama-Russian-HUD known key arama.boss_victory_body
+PASS Arama-Russian-HUD known key pause.title
+PASS Arama-Russian-HUD known key gameover.menu
+PASS Arama-Russian-HUD known key pause.main
+PASS Arama-Russian-HUD known key arama.exit_hint
+PASS Arama-Russian-HUD known key arama.boss
+PASS Arama-Russian-HUD known key pause.resume
+PASS Arama-Russian-HUD known key settings.windowed
+PASS Arama-Russian-HUD known key equipment.title
+PASS Arama-Russian-HUD known key pause.confirm
+PASS Arama-Russian-HUD known key settings.confirm
+PASS Arama-Russian-HUD known key no
+PASS Arama-Russian-HUD known key cancel
+PASS Arama-Russian-HUD known key settings.windowed
+PASS Arama-Russian-HUD known key settings.language
+PASS Arama-Russian-HUD known key yes
+PASS Arama-Russian-HUD known key settings.resolution
+PASS Arama-Russian-HUD known key settings.back
+PASS Arama-Russian-HUD known key settings.title
+PASS Arama-Russian-HUD known key settings.volume
+PASS Arama-Russian-HUD known key settings.windowed
+PASS Arama-Russian-HUD visible font size Notification Message
+PASS Arama-Russian-HUD text fits Notification Message
+PASS Arama-Russian-HUD glyphs Notification Message
+PASS Arama-Russian-HUD visible font size HealthText
+PASS Arama-Russian-HUD text fits HealthText
+PASS Arama-Russian-HUD glyphs HealthText
+PASS Arama live notification translation English
+PASS Arama-English-HUD known key character.title
+PASS Arama-English-HUD known key arama.continue
+PASS Arama-English-HUD known key character.abilities
+PASS Arama-English-HUD known key character.name
+PASS Arama-English-HUD known key hint.grapple
+PASS Arama-English-HUD translation hint.grapple
+PASS Arama-English-HUD known key yes
+PASS Arama-English-HUD known key character.close
+PASS Arama-English-HUD known key gameover.title
+PASS Arama-English-HUD known key arama.boss_victory
+PASS Arama-English-HUD known key gameover.message
+PASS Arama-English-HUD known key arama.fork_hint
+PASS Arama-English-HUD known key gameover.restart
+PASS Arama-English-HUD known key pause.quit
+PASS Arama-English-HUD known key no
+PASS Arama-English-HUD known key arama.save_menu
+PASS Arama-English-HUD known key menu.settings
+PASS Arama-English-HUD known key arama.boss_victory_body
+PASS Arama-English-HUD known key pause.title
+PASS Arama-English-HUD known key gameover.menu
+PASS Arama-English-HUD known key pause.main
+PASS Arama-English-HUD known key arama.exit_hint
+PASS Arama-English-HUD known key arama.boss
+PASS Arama-English-HUD known key pause.resume
+PASS Arama-English-HUD known key settings.windowed
+PASS Arama-English-HUD known key equipment.title
+PASS Arama-English-HUD known key pause.confirm
+PASS Arama-English-HUD known key settings.confirm
+PASS Arama-English-HUD known key no
+PASS Arama-English-HUD known key cancel
+PASS Arama-English-HUD known key settings.windowed
+PASS Arama-English-HUD known key settings.language
+PASS Arama-English-HUD known key yes
+PASS Arama-English-HUD known key settings.resolution
+PASS Arama-English-HUD known key settings.back
+PASS Arama-English-HUD known key settings.title
+PASS Arama-English-HUD known key settings.volume
+PASS Arama-English-HUD known key settings.windowed
+PASS Arama-English-HUD visible font size Notification Message
+PASS Arama-English-HUD text fits Notification Message
+PASS Arama-English-HUD glyphs Notification Message
+PASS Arama-English-HUD visible font size HealthText
+PASS Arama-English-HUD text fits HealthText
+PASS Arama-English-HUD glyphs HealthText
+PASS Arama player death opens actual Game Over
+PASS Arama Game Over title Russian
+PASS Arama defeat pauses gameplay
+PASS Arama-Russian-GameOver known key character.title
+PASS Arama-Russian-GameOver known key arama.continue
+PASS Arama-Russian-GameOver known key character.abilities
+PASS Arama-Russian-GameOver known key character.name
+PASS Arama-Russian-GameOver known key hint.grapple
+PASS Arama-Russian-GameOver translation hint.grapple
+PASS Arama-Russian-GameOver known key yes
+PASS Arama-Russian-GameOver known key character.close
+PASS Arama-Russian-GameOver known key gameover.title
+PASS Arama-Russian-GameOver translation gameover.title
+PASS Arama-Russian-GameOver known key arama.boss_victory
+PASS Arama-Russian-GameOver known key gameover.message
+PASS Arama-Russian-GameOver translation gameover.message
+PASS Arama-Russian-GameOver known key arama.fork_hint
+PASS Arama-Russian-GameOver known key gameover.restart
+PASS Arama-Russian-GameOver translation gameover.restart
+PASS Arama-Russian-GameOver known key pause.quit
+PASS Arama-Russian-GameOver known key no
+PASS Arama-Russian-GameOver known key arama.save_menu
+PASS Arama-Russian-GameOver known key menu.settings
+PASS Arama-Russian-GameOver known key arama.boss_victory_body
+PASS Arama-Russian-GameOver known key pause.title
+PASS Arama-Russian-GameOver known key gameover.menu
+PASS Arama-Russian-GameOver translation gameover.menu
+PASS Arama-Russian-GameOver known key pause.main
+PASS Arama-Russian-GameOver known key arama.exit_hint
+PASS Arama-Russian-GameOver known key arama.boss
+PASS Arama-Russian-GameOver known key pause.resume
+PASS Arama-Russian-GameOver known key settings.windowed
+PASS Arama-Russian-GameOver known key equipment.title
+PASS Arama-Russian-GameOver known key pause.confirm
+PASS Arama-Russian-GameOver known key settings.confirm
+PASS Arama-Russian-GameOver known key no
+PASS Arama-Russian-GameOver known key cancel
+PASS Arama-Russian-GameOver known key settings.windowed
+PASS Arama-Russian-GameOver known key settings.language
+PASS Arama-Russian-GameOver known key yes
+PASS Arama-Russian-GameOver known key settings.resolution
+PASS Arama-Russian-GameOver known key settings.back
+PASS Arama-Russian-GameOver known key settings.title
+PASS Arama-Russian-GameOver known key settings.volume
+PASS Arama-Russian-GameOver known key settings.windowed
+PASS Arama-Russian-GameOver visible font size GameOverTitle
+PASS Arama-Russian-GameOver text fits GameOverTitle
+PASS Arama-Russian-GameOver glyphs GameOverTitle
+PASS Arama-Russian-GameOver visible font size Defeat Message
+PASS Arama-Russian-GameOver text fits Defeat Message
+PASS Arama-Russian-GameOver glyphs Defeat Message
+PASS Arama-Russian-GameOver visible font size ContinueButtonLabel
+PASS Arama-Russian-GameOver text fits ContinueButtonLabel
+PASS Arama-Russian-GameOver glyphs ContinueButtonLabel
+PASS Arama-Russian-GameOver visible font size SurrenderButtonLabel
+PASS Arama-Russian-GameOver text fits SurrenderButtonLabel
+PASS Arama-Russian-GameOver glyphs SurrenderButtonLabel
+PASS Arama-Russian-GameOver visible font size Notification Message
+PASS Arama-Russian-GameOver text fits Notification Message
+PASS Arama-Russian-GameOver glyphs Notification Message
+PASS Arama-Russian-GameOver visible font size HealthText
+PASS Arama-Russian-GameOver text fits HealthText
+PASS Arama-Russian-GameOver glyphs HealthText
+PASS Arama-Russian-GameOver pointer ContinueButton
+PASS Arama-Russian-GameOver pointer SurrenderButton
+PASS Arama Game Over title English
+PASS Arama defeat pauses gameplay
+PASS Arama-English-GameOver known key character.title
+PASS Arama-English-GameOver known key arama.continue
+PASS Arama-English-GameOver known key character.abilities
+PASS Arama-English-GameOver known key character.name
+PASS Arama-English-GameOver known key hint.grapple
+PASS Arama-English-GameOver translation hint.grapple
+PASS Arama-English-GameOver known key yes
+PASS Arama-English-GameOver known key character.close
+PASS Arama-English-GameOver known key gameover.title
+PASS Arama-English-GameOver translation gameover.title
+PASS Arama-English-GameOver known key arama.boss_victory
+PASS Arama-English-GameOver known key gameover.message
+PASS Arama-English-GameOver translation gameover.message
+PASS Arama-English-GameOver known key arama.fork_hint
+PASS Arama-English-GameOver known key gameover.restart
+PASS Arama-English-GameOver translation gameover.restart
+PASS Arama-English-GameOver known key pause.quit
+PASS Arama-English-GameOver known key no
+PASS Arama-English-GameOver known key arama.save_menu
+PASS Arama-English-GameOver known key menu.settings
+PASS Arama-English-GameOver known key arama.boss_victory_body
+PASS Arama-English-GameOver known key pause.title
+PASS Arama-English-GameOver known key gameover.menu
+PASS Arama-English-GameOver translation gameover.menu
+PASS Arama-English-GameOver known key pause.main
+PASS Arama-English-GameOver known key arama.exit_hint
+PASS Arama-English-GameOver known key arama.boss
+PASS Arama-English-GameOver known key pause.resume
+PASS Arama-English-GameOver known key settings.windowed
+PASS Arama-English-GameOver known key equipment.title
+PASS Arama-English-GameOver known key pause.confirm
+PASS Arama-English-GameOver known key settings.confirm
+PASS Arama-English-GameOver known key no
+PASS Arama-English-GameOver known key cancel
+PASS Arama-English-GameOver known key settings.windowed
+PASS Arama-English-GameOver known key settings.language
+PASS Arama-English-GameOver known key yes
+PASS Arama-English-GameOver known key settings.resolution
+PASS Arama-English-GameOver known key settings.back
+PASS Arama-English-GameOver known key settings.title
+PASS Arama-English-GameOver known key settings.volume
+PASS Arama-English-GameOver known key settings.windowed
+PASS Arama-English-GameOver visible font size GameOverTitle
+PASS Arama-English-GameOver text fits GameOverTitle
+PASS Arama-English-GameOver glyphs GameOverTitle
+PASS Arama-English-GameOver visible font size Defeat Message
+PASS Arama-English-GameOver text fits Defeat Message
+PASS Arama-English-GameOver glyphs Defeat Message
+PASS Arama-English-GameOver visible font size ContinueButtonLabel
+PASS Arama-English-GameOver text fits ContinueButtonLabel
+PASS Arama-English-GameOver glyphs ContinueButtonLabel
+PASS Arama-English-GameOver visible font size SurrenderButtonLabel
+PASS Arama-English-GameOver text fits SurrenderButtonLabel
+PASS Arama-English-GameOver glyphs SurrenderButtonLabel
+PASS Arama-English-GameOver visible font size Notification Message
+PASS Arama-English-GameOver text fits Notification Message
+PASS Arama-English-GameOver glyphs Notification Message
+PASS Arama-English-GameOver visible font size HealthText
+PASS Arama-English-GameOver text fits HealthText
+PASS Arama-English-GameOver glyphs HealthText
+PASS Arama-English-GameOver pointer ContinueButton
+PASS Arama-English-GameOver pointer SurrenderButton
+PASS ContinueButton usable
+PASS ContinueButton callback
+PASS Arama retry restarts and unpauses
+PASS SurrenderButton usable
+PASS SurrenderButton callback
+PASS Arama Game Over menu button
+PASS ChoiseCharacter-Russian known key choice.title
+PASS ChoiseCharacter-Russian translation choice.title
+PASS ChoiseCharacter-Russian visible font size ChoiceTitle
+PASS ChoiseCharacter-Russian text fits ChoiceTitle
+PASS ChoiseCharacter-Russian glyphs ChoiceTitle
+PASS ChoiseCharacter-Russian pointer SecretPlayer
+PASS ChoiseCharacter-Russian pointer MainPlayer
+PASS ChoiseCharacter-English known key choice.title
+PASS ChoiseCharacter-English translation choice.title
+PASS ChoiseCharacter-English visible font size ChoiceTitle
+PASS ChoiseCharacter-English text fits ChoiceTitle
+PASS ChoiseCharacter-English glyphs ChoiceTitle
+PASS ChoiseCharacter-English pointer SecretPlayer
+PASS ChoiseCharacter-English pointer MainPlayer
+PASS Map-Russian known key map.ctown
+PASS Map-Russian translation map.ctown
+PASS Map-Russian known key map.batava
+PASS Map-Russian translation map.batava
+PASS Map-Russian known key arama.already
+PASS Map-Russian known key ok
+PASS Map-Russian known key map.arama
+PASS Map-Russian translation map.arama
+PASS Map-Russian known key arama.completed
+PASS Map-Russian known key arama.already_body
+PASS Map-Russian visible font size CTownText
+PASS Map-Russian text fits CTownText
+PASS Map-Russian glyphs CTownText
+PASS Map-Russian visible font size BatavaText 
+PASS Map-Russian text fits BatavaText 
+PASS Map-Russian glyphs BatavaText 
+PASS Map-Russian visible font size AramaText
+PASS Map-Russian text fits AramaText
+PASS Map-Russian glyphs AramaText
+PASS Map-Russian pointer BatavaMap
+PASS Map-Russian pointer CTownMap
+PASS Map-Russian pointer AramaMap
+PASS Map-English known key map.ctown
+PASS Map-English translation map.ctown
+PASS Map-English known key map.batava
+PASS Map-English translation map.batava
+PASS Map-English known key arama.already
+PASS Map-English known key ok
+PASS Map-English known key map.arama
+PASS Map-English translation map.arama
+PASS Map-English known key arama.completed
+PASS Map-English known key arama.already_body
+PASS Map-English visible font size CTownText
+PASS Map-English text fits CTownText
+PASS Map-English glyphs CTownText
+PASS Map-English visible font size BatavaText 
+PASS Map-English text fits BatavaText 
+PASS Map-English glyphs BatavaText 
+PASS Map-English visible font size AramaText
+PASS Map-English text fits AramaText
+PASS Map-English glyphs AramaText
+PASS Map-English pointer BatavaMap
+PASS Map-English pointer CTownMap
+PASS Map-English pointer AramaMap
+PASS Loading-Russian known key loading.wait
+PASS Loading-Russian translation loading.wait
+PASS Loading-Russian visible font size Text (Legacy)
+PASS Loading-Russian text fits Text (Legacy)
+PASS Loading-Russian glyphs Text (Legacy)
+PASS Loading-English known key loading.wait
+PASS Loading-English translation loading.wait
+PASS Loading-English visible font size Text (Legacy)
+PASS Loading-English text fits Text (Legacy)
+PASS Loading-English glyphs Text (Legacy)

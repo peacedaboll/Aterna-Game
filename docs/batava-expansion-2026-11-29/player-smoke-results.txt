@@ -1,0 +1,6 @@
+PASS Windows64 build: Succeeded errors=0
+PASS Standalone Menu rendered and accepted native mouse input
+PASS Exit confirmation opened and was accepted
+PASS Standalone player exited normally
+PASS No exception/error/crash lines in startup and shutdown log
+NOTE Startup/Menu/exit smoke only; chapter progression was verified in Editor.

@@ -1,0 +1,22 @@
+SCENE Arama selected=Wanderer
+SCENE Menu selected=Wanderer
+SCENE Arama selected=Wanderer
+SCENE Menu selected=Wanderer
+INPUT Mouse0 scene=Menu hp=0 character=Wanderer inventory=False eclipse=False
+SCENE ChoiseCharacter selected=Wanderer
+INPUT Mouse0 scene=ChoiseCharacter hp=0 character=Wanderer inventory=False eclipse=False
+SCENE Traning selected=Vesper
+INPUT F scene=Traning hp=100 character=Vesper inventory=False eclipse=False
+INPUT Tab scene=Traning hp=100 character=Vesper inventory=True eclipse=False
+INPUT Mouse0 scene=Traning hp=100 character=Vesper inventory=True eclipse=False
+INPUT Mouse0 scene=Traning hp=100 character=Vesper inventory=True eclipse=False
+INPUT Escape scene=Traning hp=100 character=Vesper inventory=False eclipse=False
+SCENE Menu selected=
+SCENE Arama selected=Wanderer
+SCENE Menu selected=Wanderer
+INPUT Mouse0 scene=Menu hp=0 character=Wanderer inventory=False eclipse=False
+SCENE ChoiseCharacter selected=Wanderer
+INPUT Mouse0 scene=ChoiseCharacter hp=0 character=Wanderer inventory=False eclipse=False
+SCENE Traning selected=Vesper
+INPUT Mouse0 scene=Traning hp=100 character=Vesper inventory=False eclipse=False
+SCENE Menu selected=

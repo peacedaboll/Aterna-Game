@@ -1,0 +1,3 @@
+PASS Actual keyboard number 2 equips hook in Game View
+PASS Actual mouse click fires hook at cyan anchor
+PASS Mouse-fired grapple physically pulls player to first anchor

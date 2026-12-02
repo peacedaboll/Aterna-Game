@@ -1,0 +1,100 @@
+PASS Fresh profile keeps final chapter locked
+PASS No final portal before three completed chapters
+PASS CTown selectable without earlier chapters
+PASS Training excluded from campaign map
+PASS City has no old preview overlay or marsh backdrop
+PASS CTown first uses ordinary 10 HP and no imported hook
+PASS City enemy and boss population authored
+PASS New art resources and animation frames available
+PASS Unseen watchman patrols before seeing player
+PASS Watchman pursues and deals real damage
+PASS Enemy death removes painted silhouette and collider
+PASS Safe clockmaker enables heroine healing on a first chapter
+PASS Quiet lantern accepts rest
+PASS Rest heals and persists chapter checkpoint
+PASS Market dial starts without other chapter upgrades
+PASS Marshal seals arena even on a high aerial approach
+PASS Arena blocks roof escape
+PASS Marshal moves and executes telegraphed attacks
+PASS Marshal death fades completely, unlocks ability and releases arena
+PASS Second Hand spends one focus and freezes nearby mechanism
+PASS Second Hand respects its cooldown
+PASS Cathedral remains sealed with missing roof and crypt dials
+PASS Roof dial activates
+PASS Wrong hand alignment cannot activate crypt dial
+PASS IX III VI puzzle unlocks cathedral after all dials
+PASS Crypt secret persists as owned relic
+PASS Belfry secret grants longer clock freeze
+PASS Geographic map pauses and excludes inventory
+PASS Closing map restores gameplay
+PASS Widow locks cathedral encounter
+PASS Widow executes her attack cycle
+PASS Widow death grants Retrograde and leaves no silhouette
+PASS Hourglass-enhanced Second Hand activates
+PASS Second Hand arrests clock projectiles for the improved duration
+PASS A front parry succeeds
+PASS Retrograde refreshes Second Hand after a parry
+PASS City exit accepts completed boss
+PASS City completion is saved without prematurely opening finale
+PASS City items and abilities survive entering a different chapter
+PASS Final unlock order ABC step 0
+PASS Final unlock order ABC step 1
+PASS Final unlock order ABC step 2
+PASS Final unlock order ACB step 0
+PASS Final unlock order ACB step 1
+PASS Final unlock order ACB step 2
+PASS Final unlock order BAC step 0
+PASS Final unlock order BAC step 1
+PASS Final unlock order BAC step 2
+PASS Final unlock order BCA step 0
+PASS Final unlock order BCA step 1
+PASS Final unlock order BCA step 2
+PASS Final unlock order CAB step 0
+PASS Final unlock order CAB step 1
+PASS Final unlock order CAB step 2
+PASS Final unlock order CBA step 0
+PASS Final unlock order CBA step 1
+PASS Final unlock order CBA step 2
+PASS Final portal reveals with converging seals and blocks early clicks
+PASS Interrupted reveal has not consumed the once-only flag
+PASS Interrupted reveal restarts on returning to map
+PASS Reveal finishes and persists once-only flag
+PASS Returning to map does not replay final reveal
+PASS Final portal name plate uses the real loading flow
+PASS Final foundation contains three trials and enemy procession
+PASS Final boss foundation explicitly remains a scaffold
+PASS Final trial 0 begins
+PASS Final trial 1 begins
+PASS Final trial 2 begins
+PASS Three final trial seals persist
+PASS Prototype final region returns to map without fake ending
+PASS Reentering city does not resurrect defeated bosses
+PASS Vesper retains personal set and cannot use heroine Second Hand
+PASS Training completion preserves selected Vesper
+PASS Damaged CTown progress recovers from campaign journal
+PASS Final chapter recovers from its own journal field
+PASS Save validators reject bad hands and duplicate final seals
+PASS Campaign reset clears both new chapters
+PASS Direct locked final scene redirects to chapter map
+PASS Physical route reaches 26 height -20
+PASS Physical route reaches 31 height 3
+PASS Physical route reaches 35 height 4.8
+PASS Physical route reaches 39 height 6.6
+PASS Physical route reaches 43 height 8.4
+PASS Physical route reaches 99 height 8.4
+PASS Roof route needs neither hook nor double jump
+PASS Physical route reaches 109 height -20
+PASS Physical route reaches 140 height -6.8
+PASS Physical route reaches 156 height -4.8
+PASS Physical route reaches 161 height -2.8
+PASS Physical route reaches 165 height -0.8
+PASS Physical route reaches 168 height 1.2
+FAIL Physical route reaches 172 height 1.2
+PASS Isolated КОЛОКОЛЬНЫЙ МАРШАЛ duel uses unupgraded 10 HP heroine
+MEASURE КОЛОКОЛЬНЫЙ МАРШАЛ duration=19.6 hp=10 boss=0 parries=2 attacks=6
+PASS Unupgraded heroine wins КОЛОКОЛЬНЫЙ МАРШАЛ using real melee, guard and movement; no immunity or mid-fight teleports
+PASS Isolated ВДОВА ЦИФЕРБЛАТА duel uses unupgraded 10 HP heroine
+MEASURE ВДОВА ЦИФЕРБЛАТА duration=46.5 hp=10 boss=0 parries=4 attacks=14
+PASS Unupgraded heroine wins ВДОВА ЦИФЕРБЛАТА using real melee, guard and movement; no immunity or mid-fight teleports
+PASS No runtime exceptions
+PASS Exact original profile restored

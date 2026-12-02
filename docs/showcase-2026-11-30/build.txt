@@ -1,0 +1,5 @@
+Succeeded
+Errors=0 Warnings=0
+Bytes=553044920
+Duration=00:00:59.9261551
+Output=C:\MyGameAterna\Gam For Unity\Builds\Showcase-2026-11-30\Aterna.exe

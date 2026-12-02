@@ -1,0 +1,32 @@
+PASS Training is absent from chapter map
+PASS Heroine selection enters training
+PASS Defence and eight new poses installed
+PASS Facing parry prevents damage
+PASS Guard cannot stop attacks from behind
+PASS Wall rebound launches away from actual masonry
+PASS Ferryman closes encounter boundaries
+PASS Leaving bounds cannot reset or escape boss
+PASS Checkpoint return cannot bypass active arena
+PASS Victory opens the arena
+PASS Vesper enters through a real introductory sequence
+PASS Intro restores movement and boss vulnerability
+PASS Vesper demonstrates combo, charge, crescents, grab, wall rebound, eclipse and pact
+PASS No stuck player after grab and throw
+PASS Execution awards the unique counterattack relic
+PASS Mercy unlocks secret selection
+PASS Vesper retains exactly 100 health
+PASS Heroine Q/R/root dash APIs are unavailable to Vesper
+PASS Vesper inventory contains only personal equipment and techniques
+PASS Blood Pact cannot heal without a hostile target
+PASS Personal Blood Pact can be cast
+PASS Blood Pact uses personal resource and heals 25 (actual 95)
+PASS Personal crescent spell is usable
+PASS Personal shadow charge is usable
+PASS Personal Eclipse is usable
+PASS Personal cast completes
+PASS Vesper uses an authored portrait
+PASS Personal inventory opens
+PASS Geographic map replaces static connection lines
+PASS Breaking a seed heart exposes and damages Mother
+PASS No runtime exceptions
+PASS Exact original profile restored

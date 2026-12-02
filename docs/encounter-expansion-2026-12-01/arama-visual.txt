@@ -1,0 +1,33 @@
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REMOVED tree scenery Arama_Tree (270.96, -1.46, 0.00)
+REMOVED tree scenery Arama_Tree (324.96, -1.46, 0.00)
+REPLACED Painted root support with Arama_RuinedArch
+REMOVED tree scenery Arama_Tree (392.95, 7.88, 0.00)
+REPLACED Painted root support with Arama_RuinedArch
+REMOVED tree scenery Arama_Tree (-15.04, -1.46, 0.00)
+REMOVED tree scenery Arama_Tree (286.96, -1.46, 0.00)
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Living seal with Arama_BrokenFence
+REPLACED Painted root support with Arama_RuinedArch
+REMOVED tree scenery Arama_Tree (254.76, -1.55, 0.00)
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REMOVED tree scenery Arama_Tree (389.96, -1.46, 0.00)
+REMOVED tree scenery Aftermath backdrop tree (218.47, -1.80, 0.00)
+REPLACED Three feeding roots art with Arama_BrokenFence
+REMOVED tree scenery Arama_Tree (303.96, -1.46, 0.00)
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Mother's eastern seal art with Arama_BrokenFence
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch
+REPLACED Painted root support with Arama_RuinedArch

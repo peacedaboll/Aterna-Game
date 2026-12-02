@@ -1,0 +1,3 @@
+PASS Crossing arena ceiling caps the head without teleporting to the boss floor
+PASS Side boundary preserves downward gravity; cannot hover against seal
+PROFILE EXACT RESTORE=True training=True

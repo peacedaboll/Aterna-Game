@@ -1,0 +1,41 @@
+PASS Fresh profile requires character choice
+PASS Real Menu Play opens selection for a fresh profile
+PASS Choosing the hero saves choice and starts training
+PASS Returning Menu Play skips repeated character choice
+PASS Batava is visibly locked before Arama's final victory
+PASS Map Back button returns to the real Menu
+PASS Existing campaign migrates missing character selection once
+PASS Mother victory unlocks Batava on the world map
+PASS Real Map Batava button loads the new chapter
+PASS Batava restores campaign equipment without Arama checkpoint loader
+PASS Entry uses Batava's dock checkpoint
+PASS Entering Batava preserves the saved Arama lantern
+PASS Only actually owned equipment carries over
+PASS Learned Q and R carry into Batava
+PASS Earned movement abilities remain available
+PASS Inventory remains available and pauses Batava
+PASS Pump cannot be used remotely
+PASS Pump cannot be used on pause
+PASS First pump starts through the actual nearby interaction
+PASS Pump completion cannot be awarded twice
+PASS Upper pumps require the Ferryman reward
+PASS Batava lantern persists its own checkpoint
+PASS New chapter checkpoint never overwrites Arama's lantern
+PASS Ordinary enemies patrol before seeing the player
+PASS Jumper prepares a real attack near the player
+PASS Enemy death disables collision immediately
+PASS Enemy collapse leaves no standing corpse
+PASS Ferryman moves through a telegraphed attack pattern
+PASS Retreat resets the Ferryman encounter
+PASS Ferryman saves the anchor reward and disappears after death
+PASS Heavy rings become usable after the anchor reward
+PASS Existing hook physically catches a heavy Batava ring
+PASS Tower pump is reachable and interactable on its balcony
+PASS Three distinct pumps open the lower mine
+PASS Pumps and anchor survive a save reload
+PASS Abbot engages only in the drained lower arena
+PASS Batava hazards and boss damage stop on pause
+PASS Abbot death removes the silhouette and saves Dive
+PASS Reload preserves pumps and never resurrects defeated bosses
+PASS True exit accepts the player after final victory
+PASS Finished Batava returns to the world map with completion saved

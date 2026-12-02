@@ -1,0 +1,33 @@
+PASS Locked character remains anonymous and unavailable
+PASS Back returns to menu without choosing a character
+PASS Unlocked character has his visible name
+PASS Character selection displays its Escape navigation
+PASS Returning to menu preserves choice and unlock
+PASS Character card still starts personal training
+PASS Long stereo epic theme imported: False phase 1
+PASS Long stereo epic theme imported: False phase 2
+PASS Long stereo epic theme imported: False phase 3
+PASS Long stereo epic theme imported: True phase 1
+PASS Long stereo epic theme imported: True phase 2
+PASS Long stereo epic theme imported: True phase 3
+PASS Unique effect imported: False warn
+PASS Unique effect imported: False strike
+PASS Unique effect imported: False cast
+PASS Unique effect imported: False grab
+PASS Unique effect imported: False death
+PASS Unique effect imported: False hurt
+PASS Unique effect imported: True warn
+PASS Unique effect imported: True strike
+PASS Unique effect imported: True cast
+PASS Unique effect imported: True grab
+PASS Unique effect imported: True death
+PASS Unique effect imported: True hurt
+PASS Actual final encounter routes epic phase 1
+PASS Actual final encounter routes epic phase 2
+PASS Actual final encounter routes epic phase 3
+FAIL Final teleport executes with its new casting effect
+CHECK ERROR System.Exception: Final teleport executes with its new casting effect
+  at CampaignRepairProbe1130.Check (System.Boolean ok, System.String label) [0x00025] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:78 
+  at CampaignRepairProbe1130+<EncoreChoice>d__55.MoveNext () [0x005f6] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:291 
+  at CampaignRepairProbe1130+<Start>d__25.MoveNext () [0x005d9] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:39 
+PROFILE EXACT RESTORE=True secondCycle=True training=True

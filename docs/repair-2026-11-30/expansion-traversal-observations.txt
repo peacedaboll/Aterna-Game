@@ -1,0 +1,13 @@
+PASS Heroine cannot dash through trigger boss: Easy direction=1
+PASS Heroine cannot dash through trigger boss: Easy direction=-1
+PASS Heroine cannot dash through trigger boss: Normal direction=1
+PASS Heroine cannot dash through trigger boss: Normal direction=-1
+PASS Discovered weapon launches in combat fixture
+PASS Returning sickle damages a target on both passes: remaining=8800
+PASS Ash upgrade applies all three delayed burns
+PASS Discovered reverse step activates
+PASS Reverse step returns toward the recorded position
+PASS Discovered equipment survives chapter reload
+PASS Secret entrance routes its unique music
+PASS Secret boss music changes with combat intensity
+PROFILE EXACT RESTORE=True training=True

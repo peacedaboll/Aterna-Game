@@ -1,0 +1,1 @@
+PASS actual Arama quit button closes player

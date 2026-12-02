@@ -1,0 +1,138 @@
+TEST CONDITIONS: fresh temporary profiles; damage fixtures freeze enemy scripts and grant player immunity; setup teleports explicit. No completion or fairness claim.
+PASS Arama Mor’Grath — Root Devourer accepts Melee
+PASS Arama Mor’Grath — Root Devourer survives one Melee remaining=324.8 / 350
+PASS Arama Mor’Grath — Root Devourer accepts Pact
+PASS Arama Mor’Grath — Root Devourer survives one Pact remaining=308 / 350
+PASS Arama Mor’Grath — Root Devourer accepts Blade
+PASS Arama Mor’Grath — Root Devourer survives one Blade remaining=329 / 350
+PASS Arama Mor’Grath — Root Devourer accepts Charge
+PASS Arama Mor’Grath — Root Devourer survives one Charge remaining=287 / 350
+PASS Arama Mor’Grath — Root Devourer accepts Eclipse
+PASS Arama Mor’Grath — Root Devourer survives one Eclipse remaining=262.5 / 350
+PASS Arama Mother of Roots — final boss accepts Melee
+PASS Arama Mother of Roots — final boss survives one Melee remaining=394.8 / 420
+PASS Arama Mother of Roots — final boss accepts Pact
+PASS Arama Mother of Roots — final boss survives one Pact remaining=378 / 420
+PASS Arama Mother of Roots — final boss accepts Blade
+PASS Arama Mother of Roots — final boss survives one Blade remaining=394.8 / 420
+PASS Arama Mother of Roots — final boss accepts Charge
+PASS Arama Mother of Roots — final boss survives one Charge remaining=344.4 / 420
+PASS Arama Mother of Roots — final boss accepts Eclipse
+PASS Arama Mother of Roots — final boss survives one Eclipse remaining=315 / 420
+PASS Arama Vesper remains 100 HP
+PASS Arama rejects heroine abilities
+PASS Batava Sluice Warden accepts Melee
+PASS Batava Sluice Warden survives one Melee remaining=494.8 / 520
+PASS Batava Sluice Warden accepts Pact
+PASS Batava Sluice Warden survives one Pact remaining=478 / 520
+PASS Batava Sluice Warden accepts Blade
+PASS Batava Sluice Warden survives one Blade remaining=488.8 / 520
+PASS Batava Sluice Warden accepts Charge
+PASS Batava Sluice Warden survives one Charge remaining=436 / 520
+PASS Batava Sluice Warden accepts Eclipse
+PASS Batava Sluice Warden survives one Eclipse remaining=390 / 520
+PASS Batava Abbot of the Rusted Bell accepts Melee
+PASS Batava Abbot of the Rusted Bell survives one Melee remaining=424.8 / 450
+PASS Batava Abbot of the Rusted Bell accepts Pact
+PASS Batava Abbot of the Rusted Bell survives one Pact remaining=408 / 450
+PASS Batava Abbot of the Rusted Bell accepts Blade
+PASS Batava Abbot of the Rusted Bell survives one Blade remaining=423 / 450
+PASS Batava Abbot of the Rusted Bell accepts Charge
+PASS Batava Abbot of the Rusted Bell survives one Charge remaining=369 / 450
+PASS Batava Abbot of the Rusted Bell accepts Eclipse
+PASS Batava Abbot of the Rusted Bell survives one Eclipse remaining=337.5 / 450
+PASS Batava Marsh Ferryman accepts Melee
+PASS Batava Marsh Ferryman survives one Melee remaining=254.8 / 280
+PASS Batava Marsh Ferryman accepts Pact
+PASS Batava Marsh Ferryman survives one Pact remaining=238 / 280
+PASS Batava Marsh Ferryman accepts Blade
+PASS Batava Marsh Ferryman survives one Blade remaining=263.2 / 280
+PASS Batava Marsh Ferryman accepts Charge
+PASS Batava Marsh Ferryman survives one Charge remaining=229.6 / 280
+PASS Batava Marsh Ferryman accepts Eclipse
+PASS Batava Marsh Ferryman survives one Eclipse remaining=210 / 280
+PASS Batava Vesper — Silent Blade accepts Melee
+PASS Batava Vesper — Silent Blade survives one Melee remaining=1174.8 / 1200
+PASS Batava Vesper — Silent Blade accepts Pact
+PASS Batava Vesper — Silent Blade survives one Pact remaining=1158 / 1200
+PASS Batava Vesper — Silent Blade accepts Blade
+PASS Batava Vesper — Silent Blade survives one Blade remaining=1146 / 1200
+PASS Batava Vesper — Silent Blade accepts Charge
+PASS Batava Vesper — Silent Blade survives one Charge remaining=1116 / 1200
+PASS Batava Vesper — Silent Blade accepts Eclipse
+PASS Batava Vesper — Silent Blade survives one Eclipse remaining=1020 / 1200
+PASS Batava Vesper remains 100 HP
+PASS Batava rejects heroine abilities
+PASS CTown Bell Marshal accepts Melee
+PASS CTown Bell Marshal survives one Melee remaining=274.8 / 300
+PASS CTown Bell Marshal accepts Pact
+PASS CTown Bell Marshal survives one Pact remaining=258 / 300
+PASS CTown Bell Marshal accepts Blade
+PASS CTown Bell Marshal survives one Blade remaining=282 / 300
+PASS CTown Bell Marshal accepts Charge
+PASS CTown Bell Marshal survives one Charge remaining=246 / 300
+PASS CTown Bell Marshal accepts Eclipse
+PASS CTown Bell Marshal survives one Eclipse remaining=225 / 300
+PASS CTown Widow of the Dial accepts Melee
+PASS CTown Widow of the Dial survives one Melee remaining=614.8 / 640
+PASS CTown Widow of the Dial accepts Pact
+PASS CTown Widow of the Dial survives one Pact remaining=598 / 640
+PASS CTown Widow of the Dial accepts Blade
+PASS CTown Widow of the Dial survives one Blade remaining=601.6 / 640
+PASS CTown Widow of the Dial accepts Charge
+PASS CTown Widow of the Dial survives one Charge remaining=556 / 640
+PASS CTown Widow of the Dial accepts Eclipse
+PASS CTown Widow of the Dial survives one Eclipse remaining=480 / 640
+PASS CTown Vesper remains 100 HP
+PASS CTown rejects heroine abilities
+PASS ZeroHour Prototype trial warden 2 accepts Melee
+PASS ZeroHour Prototype trial warden 2 survives one Melee remaining=594.8 / 620
+PASS ZeroHour Prototype trial warden 2 accepts Pact
+PASS ZeroHour Prototype trial warden 2 survives one Pact remaining=578 / 620
+PASS ZeroHour Prototype trial warden 2 accepts Blade
+PASS ZeroHour Prototype trial warden 2 survives one Blade remaining=582.8 / 620
+PASS ZeroHour Prototype trial warden 2 accepts Charge
+PASS ZeroHour Prototype trial warden 2 survives one Charge remaining=536 / 620
+PASS ZeroHour Prototype trial warden 2 accepts Eclipse
+PASS ZeroHour Prototype trial warden 2 survives one Eclipse remaining=465 / 620
+PASS ZeroHour Prototype trial warden 0 accepts Melee
+PASS ZeroHour Prototype trial warden 0 survives one Melee remaining=394.8 / 420
+PASS ZeroHour Prototype trial warden 0 accepts Pact
+PASS ZeroHour Prototype trial warden 0 survives one Pact remaining=378 / 420
+PASS ZeroHour Prototype trial warden 0 accepts Blade
+PASS ZeroHour Prototype trial warden 0 survives one Blade remaining=394.8 / 420
+PASS ZeroHour Prototype trial warden 0 accepts Charge
+PASS ZeroHour Prototype trial warden 0 survives one Charge remaining=344.4 / 420
+PASS ZeroHour Prototype trial warden 0 accepts Eclipse
+PASS ZeroHour Prototype trial warden 0 survives one Eclipse remaining=315 / 420
+PASS ZeroHour Prototype trial warden 1 accepts Melee
+PASS ZeroHour Prototype trial warden 1 survives one Melee remaining=494.8 / 520
+PASS ZeroHour Prototype trial warden 1 accepts Pact
+PASS ZeroHour Prototype trial warden 1 survives one Pact remaining=478 / 520
+PASS ZeroHour Prototype trial warden 1 accepts Blade
+PASS ZeroHour Prototype trial warden 1 survives one Blade remaining=488.8 / 520
+PASS ZeroHour Prototype trial warden 1 accepts Charge
+PASS ZeroHour Prototype trial warden 1 survives one Charge remaining=436 / 520
+PASS ZeroHour Prototype trial warden 1 accepts Eclipse
+PASS ZeroHour Prototype trial warden 1 survives one Eclipse remaining=390 / 520
+PASS ZeroHour Vesper remains 100 HP
+PASS ZeroHour rejects heroine abilities
+PASS Training selects personal chain
+PASS Training does not grant heroine grapple ownership
+PASS Actual training anchor accepts chain
+PASS Crosses training gap at loaded speed 5 position=(59.02, 1.30)
+PASS Personal R casts in training
+PASS Personal R satisfies lesson
+PASS Cinematic locks jump, wall action and ability
+PASS Cinematic releases control
+STORY hidden before approach=True
+STORY dialogue=True locked=True visible=True
+STORY combat released=True
+CHOICE visible=True locked=True state=Defeated
+RESOLVE spare=False first=True duplicate=False released=True hidden=True saved=True
+STORY hidden before approach=True
+STORY dialogue=True locked=True visible=True
+STORY combat released=True
+CHOICE visible=True locked=True state=Defeated
+RESOLVE spare=True first=True duplicate=False released=True hidden=True saved=True
+PROFILE EXACT RESTORE=True training=True

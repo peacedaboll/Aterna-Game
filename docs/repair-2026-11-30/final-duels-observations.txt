@@ -1,0 +1,333 @@
+PASS Isolated final duel starts at baseline HP; Vesper=False kind=0
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=30
+TURN False 0 0.0 Idle move=0 hp=10 boss=360
+TURN False 0 0.7 Advance move=0 hp=10 boss=360
+TURN False 0 1.3 Windup move=0 hp=10 boss=360
+TURN False 0 2.4 Strike move=0 hp=10 boss=337.25
+TURN False 0 2.6 Recovery move=0 hp=10 boss=337.25
+TURN False 0 4.5 Advance move=0 hp=10 boss=262.25
+TURN False 0 5.1 Windup move=1 hp=10 boss=262.25
+TURN False 0 6.2 Strike move=1 hp=10 boss=262.25
+TURN False 0 6.9 Recovery move=1 hp=10 boss=262.25
+TURN False 0 8.6 Advance move=1 hp=10 boss=202.25
+TURN False 0 9.2 Windup move=2 hp=10 boss=202.25
+TURN False 0 10.3 Strike move=2 hp=10 boss=202.25
+TURN False 0 11.3 Recovery move=2 hp=10 boss=202.25
+TURN False 0 13.0 Advance move=2 hp=10 boss=172.25
+TURN False 0 13.6 Windup move=0 hp=10 boss=172.25
+TURN False 0 14.7 Strike move=0 hp=10 boss=149.5
+TURN False 0 15.0 Recovery move=0 hp=10 boss=149.5
+TURN False 0 16.9 Advance move=0 hp=10 boss=74.5
+TURN False 0 17.4 Windup move=1 hp=10 boss=74.5
+TURN False 0 18.5 Strike move=1 hp=10 boss=74.5
+TURN False 0 19.2 Recovery move=1 hp=10 boss=74.5
+TURN False 0 20.9 Advance move=1 hp=10 boss=14.5
+TURN False 0 21.5 Windup move=2 hp=10 boss=14.5
+TURN False 0 22.6 Strike move=2 hp=10 boss=14.5
+TURN False 0 23.6 Recovery move=2 hp=10 boss=14.5
+FINAL DUEL RESULT Vesper=False kind=0 seconds=24.5 health=10 boss=0 parries=2 moves=0,1,2
+PASS Real final duel won without immunity or teleport: False 0
+PASS Isolated final duel starts at baseline HP; Vesper=False kind=1
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=30
+TURN False 1 0.0 Idle move=0 hp=10 boss=440
+TURN False 1 0.7 Advance move=0 hp=10 boss=440
+TURN False 1 1.3 Windup move=1 hp=10 boss=440
+TURN False 1 2.4 Strike move=1 hp=10 boss=440
+TURN False 1 3.1 Recovery move=1 hp=10 boss=440
+TURN False 1 4.8 Advance move=1 hp=10 boss=380
+TURN False 1 5.3 Windup move=2 hp=10 boss=380
+TURN False 1 6.4 Strike move=2 hp=10 boss=380
+TURN False 1 7.5 Recovery move=2 hp=10 boss=380
+TURN False 1 9.2 Advance move=2 hp=10 boss=350
+TURN False 1 9.7 Windup move=3 hp=10 boss=350
+TURN False 1 11.3 Strike move=3 hp=10 boss=350
+TURN False 1 11.6 Recovery move=3 hp=10 boss=350
+TURN False 1 13.3 Advance move=3 hp=8 boss=320
+TURN False 1 13.8 Windup move=1 hp=8 boss=320
+TURN False 1 14.9 Strike move=1 hp=8 boss=320
+TURN False 1 15.7 Recovery move=1 hp=8 boss=320
+TURN False 1 17.4 Advance move=1 hp=6 boss=260
+TURN False 1 17.9 Windup move=2 hp=6 boss=260
+TURN False 1 19.0 Strike move=2 hp=6 boss=260
+TURN False 1 20.1 Recovery move=2 hp=6 boss=260
+TURN False 1 21.8 Advance move=2 hp=6 boss=230
+TURN False 1 22.3 Windup move=3 hp=6 boss=230
+TURN False 1 23.9 Strike move=3 hp=6 boss=230
+TURN False 1 24.2 Recovery move=3 hp=6 boss=230
+TURN False 1 25.9 Advance move=3 hp=6 boss=200
+TURN False 1 26.4 Windup move=1 hp=6 boss=200
+TURN False 1 27.5 Strike move=1 hp=6 boss=200
+TURN False 1 28.2 Recovery move=1 hp=6 boss=200
+TURN False 1 29.9 Advance move=1 hp=6 boss=140
+TURN False 1 30.5 Windup move=2 hp=6 boss=140
+TURN False 1 31.6 Strike move=2 hp=6 boss=140
+TURN False 1 32.7 Recovery move=2 hp=6 boss=140
+TURN False 1 34.4 Advance move=2 hp=6 boss=110
+TURN False 1 34.9 Windup move=3 hp=6 boss=110
+TURN False 1 36.5 Strike move=3 hp=6 boss=110
+TURN False 1 36.7 Recovery move=3 hp=6 boss=110
+TURN False 1 38.5 Advance move=3 hp=6 boss=80
+TURN False 1 39.0 Windup move=1 hp=6 boss=80
+TURN False 1 40.1 Strike move=1 hp=6 boss=80
+TURN False 1 40.8 Recovery move=1 hp=6 boss=80
+TURN False 1 42.5 Advance move=1 hp=6 boss=20
+TURN False 1 43.1 Windup move=2 hp=6 boss=20
+TURN False 1 44.2 Strike move=2 hp=6 boss=20
+TURN False 1 45.2 Recovery move=2 hp=6 boss=20
+FINAL DUEL RESULT Vesper=False kind=1 seconds=46.7 health=6 boss=0 parries=0 moves=1,2,3
+PASS Real final duel won without immunity or teleport: False 1
+PASS Isolated final duel starts at baseline HP; Vesper=False kind=2
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=30
+TURN False 2 0.0 Idle move=0 hp=10 boss=400
+TURN False 2 0.7 Advance move=0 hp=10 boss=400
+TURN False 2 1.3 Windup move=2 hp=10 boss=400
+TURN False 2 2.4 Strike move=2 hp=10 boss=400
+TURN False 2 2.6 Recovery move=2 hp=10 boss=400
+TURN False 2 4.3 Advance move=2 hp=10 boss=340
+TURN False 2 4.9 Windup move=3 hp=10 boss=340
+TURN False 2 6.5 Strike move=3 hp=10 boss=340
+TURN False 2 6.8 Recovery move=3 hp=10 boss=340
+TURN False 2 8.5 Advance move=3 hp=9 boss=310
+TURN False 2 9.0 Windup move=4 hp=9 boss=310
+TURN False 2 10.3 Strike move=4 hp=9 boss=310
+TURN False 2 10.6 Recovery move=4 hp=9 boss=310
+TURN False 2 12.3 Advance move=4 hp=9 boss=280
+TURN False 2 12.9 Windup move=2 hp=9 boss=280
+TURN False 2 14.0 Strike move=2 hp=9 boss=280
+TURN False 2 14.2 Recovery move=2 hp=9 boss=280
+TURN False 2 15.9 Advance move=2 hp=9 boss=220
+TURN False 2 16.5 Windup move=3 hp=9 boss=220
+TURN False 2 18.1 Strike move=3 hp=9 boss=220
+TURN False 2 18.4 Recovery move=3 hp=9 boss=220
+TURN False 2 20.1 Advance move=3 hp=7 boss=190
+TURN False 2 20.6 Windup move=4 hp=7 boss=190
+TURN False 2 21.9 Strike move=4 hp=7 boss=190
+TURN False 2 22.2 Recovery move=4 hp=7 boss=190
+TURN False 2 23.9 Advance move=4 hp=7 boss=160
+TURN False 2 24.4 Windup move=2 hp=7 boss=160
+TURN False 2 25.6 Strike move=2 hp=7 boss=160
+TURN False 2 25.8 Recovery move=2 hp=7 boss=160
+TURN False 2 27.5 Advance move=2 hp=7 boss=100
+TURN False 2 28.1 Windup move=3 hp=7 boss=100
+TURN False 2 29.7 Strike move=3 hp=7 boss=100
+TURN False 2 30.0 Recovery move=3 hp=7 boss=100
+TURN False 2 31.7 Advance move=3 hp=5 boss=70
+TURN False 2 32.2 Windup move=4 hp=5 boss=70
+TURN False 2 33.5 Strike move=4 hp=5 boss=70
+TURN False 2 33.8 Recovery move=4 hp=5 boss=70
+TURN False 2 35.5 Advance move=4 hp=5 boss=40
+TURN False 2 36.0 Windup move=2 hp=5 boss=40
+TURN False 2 37.2 Strike move=2 hp=5 boss=40
+TURN False 2 37.4 Recovery move=2 hp=5 boss=40
+FINAL DUEL RESULT Vesper=False kind=2 seconds=38.6 health=5 boss=0 parries=0 moves=2,3,4
+PASS Real final duel won without immunity or teleport: False 2
+PASS Isolated final duel starts at baseline HP; Vesper=False kind=3
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=30
+TURN False 3 0.0 Idle move=0 hp=10 boss=1400
+TURN False 3 0.7 Advance move=0 hp=10 boss=1400
+TURN False 3 1.3 Windup move=0 hp=10 boss=1400
+TURN False 3 2.4 Strike move=0 hp=10 boss=1400
+TURN False 3 2.6 Recovery move=0 hp=10 boss=1400
+TURN False 3 4.2 Advance move=0 hp=10 boss=1370
+TURN False 3 4.8 Windup move=1 hp=10 boss=1370
+TURN False 3 5.9 Strike move=1 hp=10 boss=1370
+TURN False 3 6.6 Recovery move=1 hp=10 boss=1370
+TURN False 3 8.2 Advance move=1 hp=10 boss=1310
+TURN False 3 8.8 Windup move=2 hp=10 boss=1310
+TURN False 3 9.9 Strike move=2 hp=10 boss=1310
+TURN False 3 10.1 Recovery move=2 hp=10 boss=1310
+TURN False 3 11.7 Advance move=2 hp=10 boss=1250
+TURN False 3 12.3 Windup move=0 hp=10 boss=1250
+TURN False 3 13.4 Strike move=0 hp=10 boss=1227.25
+TURN False 3 13.7 Recovery move=0 hp=10 boss=1227.25
+TURN False 3 15.6 Advance move=0 hp=10 boss=1152.25
+TURN False 3 16.1 Windup move=1 hp=10 boss=1152.25
+TURN False 3 17.2 Strike move=1 hp=10 boss=1152.25
+TURN False 3 17.9 Recovery move=1 hp=10 boss=1152.25
+TURN False 3 19.5 Advance move=1 hp=10 boss=1092.25
+TURN False 3 20.1 Windup move=2 hp=10 boss=1092.25
+TURN False 3 21.2 Strike move=2 hp=10 boss=1092.25
+TURN False 3 21.4 Recovery move=2 hp=10 boss=1092.25
+TURN False 3 23.0 Advance move=2 hp=10 boss=1032.25
+TURN False 3 23.6 Windup move=0 hp=10 boss=1032.25
+TURN False 3 24.7 Strike move=0 hp=10 boss=1009.5
+TURN False 3 24.9 Recovery move=0 hp=10 boss=1009.5
+TURN False 3 26.9 Transition move=0 hp=10 boss=934.5
+TURN False 3 28.2 Advance move=0 hp=10 boss=934.5
+TURN False 3 28.7 Windup move=3 hp=10 boss=934.5
+TURN False 3 31.3 Strike move=3 hp=10 boss=934.5
+TURN False 3 31.6 Recovery move=3 hp=10 boss=934.5
+TURN False 3 33.2 Advance move=3 hp=10 boss=934.5
+TURN False 3 33.7 Windup move=0 hp=10 boss=934.5
+TURN False 3 34.8 Strike move=0 hp=10 boss=911.75
+TURN False 3 35.1 Recovery move=0 hp=10 boss=911.75
+TURN False 3 37.0 Advance move=0 hp=10 boss=836.75
+TURN False 3 37.5 Windup move=1 hp=10 boss=836.75
+TURN False 3 38.6 Strike move=1 hp=10 boss=836.75
+TURN False 3 39.3 Recovery move=1 hp=10 boss=836.75
+TURN False 3 40.9 Advance move=1 hp=10 boss=776.75
+TURN False 3 41.5 Windup move=2 hp=10 boss=776.75
+TURN False 3 42.6 Strike move=2 hp=10 boss=776.75
+TURN False 3 42.8 Recovery move=2 hp=10 boss=776.75
+TURN False 3 44.5 Advance move=2 hp=10 boss=716.75
+TURN False 3 45.0 Windup move=3 hp=10 boss=716.75
+TURN False 3 47.6 Strike move=3 hp=10 boss=716.75
+TURN False 3 47.9 Recovery move=3 hp=10 boss=716.75
+TURN False 3 49.5 Advance move=3 hp=10 boss=716.75
+TURN False 3 50.0 Windup move=0 hp=10 boss=716.75
+TURN False 3 51.1 Strike move=0 hp=10 boss=694
+TURN False 3 51.4 Recovery move=0 hp=10 boss=694
+TURN False 3 53.3 Advance move=0 hp=10 boss=619
+TURN False 3 53.8 Windup move=1 hp=10 boss=619
+TURN False 3 54.9 Strike move=1 hp=10 boss=619
+TURN False 3 55.6 Recovery move=1 hp=10 boss=619
+TURN False 3 57.2 Advance move=1 hp=10 boss=559
+TURN False 3 57.8 Windup move=2 hp=10 boss=559
+TURN False 3 58.9 Strike move=2 hp=10 boss=559
+TURN False 3 59.2 Recovery move=2 hp=10 boss=559
+TURN False 3 60.8 Advance move=2 hp=10 boss=499
+TURN False 3 61.3 Windup move=3 hp=10 boss=499
+TURN False 3 63.9 Strike move=3 hp=10 boss=499
+TURN False 3 64.2 Recovery move=3 hp=10 boss=499
+TURN False 3 65.8 Transition move=3 hp=10 boss=469
+TURN False 3 67.1 Advance move=3 hp=10 boss=469
+TURN False 3 67.6 Windup move=1 hp=10 boss=469
+TURN False 3 68.5 Strike move=1 hp=10 boss=469
+TURN False 3 69.2 Recovery move=1 hp=10 boss=469
+TURN False 3 70.8 Advance move=1 hp=10 boss=409
+TURN False 3 71.4 Windup move=2 hp=10 boss=409
+TURN False 3 72.3 Strike move=2 hp=10 boss=409
+TURN False 3 72.5 Recovery move=2 hp=10 boss=409
+TURN False 3 74.1 Advance move=2 hp=10 boss=349
+TURN False 3 74.7 Windup move=3 hp=10 boss=349
+TURN False 3 77.3 Strike move=3 hp=10 boss=349
+TURN False 3 77.5 Recovery move=3 hp=10 boss=349
+TURN False 3 79.1 Advance move=3 hp=10 boss=319
+TURN False 3 79.7 Windup move=4 hp=10 boss=319
+TURN False 3 81.0 Strike move=4 hp=10 boss=319
+TURN False 3 81.3 Recovery move=4 hp=10 boss=319
+TURN False 3 82.9 Advance move=4 hp=10 boss=289
+TURN False 3 83.4 Windup move=0 hp=10 boss=289
+TURN False 3 84.3 Strike move=0 hp=10 boss=289
+TURN False 3 84.6 Recovery move=0 hp=10 boss=289
+TURN False 3 86.2 Advance move=0 hp=10 boss=259
+TURN False 3 86.7 Windup move=1 hp=10 boss=259
+TURN False 3 87.6 Strike move=1 hp=10 boss=259
+TURN False 3 88.4 Recovery move=1 hp=10 boss=259
+TURN False 3 90.0 Advance move=1 hp=10 boss=199
+TURN False 3 90.5 Windup move=2 hp=10 boss=199
+TURN False 3 91.4 Strike move=2 hp=10 boss=199
+TURN False 3 91.7 Recovery move=2 hp=10 boss=199
+TURN False 3 93.3 Advance move=2 hp=10 boss=139
+TURN False 3 93.8 Windup move=3 hp=10 boss=139
+TURN False 3 96.4 Strike move=3 hp=10 boss=139
+TURN False 3 96.7 Recovery move=3 hp=10 boss=139
+TURN False 3 98.3 Advance move=3 hp=10 boss=139
+TURN False 3 98.8 Windup move=4 hp=10 boss=139
+TURN False 3 100.1 Strike move=4 hp=10 boss=139
+TURN False 3 100.4 Recovery move=4 hp=10 boss=139
+TURN False 3 102.0 Advance move=4 hp=10 boss=109
+TURN False 3 102.5 Windup move=0 hp=10 boss=109
+TURN False 3 103.4 Strike move=0 hp=10 boss=86.25
+TURN False 3 103.7 Recovery move=0 hp=10 boss=86.25
+TURN False 3 105.6 Advance move=0 hp=10 boss=11.25
+TURN False 3 106.1 Windup move=1 hp=10 boss=11.25
+TURN False 3 107.0 Strike move=1 hp=10 boss=11.25
+TURN False 3 107.7 Recovery move=1 hp=10 boss=11.25
+FINAL DUEL RESULT Vesper=False kind=3 seconds=108.2 health=10 boss=0 parries=5 moves=0,1,2,3,4
+PASS Real final duel won without immunity or teleport: False 3
+PASS Isolated final duel starts at baseline HP; Vesper=True kind=0
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=420
+TURN True 0 0.0 Idle move=0 hp=100 boss=360
+TURN True 0 0.7 Advance move=0 hp=100 boss=360
+TURN True 0 1.3 Windup move=0 hp=100 boss=360
+TURN True 0 2.4 Strike move=0 hp=100 boss=337.25
+TURN True 0 2.6 Recovery move=0 hp=100 boss=337.25
+TURN True 0 4.6 Advance move=0 hp=100 boss=77.75002
+TURN True 0 5.1 Windup move=1 hp=100 boss=77.75002
+TURN True 0 6.2 Strike move=1 hp=100 boss=77.75002
+TURN True 0 6.9 Recovery move=1 hp=100 boss=77.75002
+FINAL DUEL RESULT Vesper=True kind=0 seconds=8.0 health=100 boss=0 parries=1 moves=0,1
+PASS Real final duel won without immunity or teleport: True 0
+PASS Isolated final duel starts at baseline HP; Vesper=True kind=1
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=420
+TURN True 1 0.0 Idle move=0 hp=100 boss=440
+TURN True 1 0.7 Advance move=0 hp=100 boss=440
+TURN True 1 1.3 Windup move=1 hp=100 boss=440
+TURN True 1 2.4 Strike move=1 hp=100 boss=440
+TURN True 1 3.1 Recovery move=1 hp=100 boss=440
+TURN True 1 4.8 Advance move=1 hp=100 boss=284.6
+TURN True 1 5.4 Windup move=2 hp=100 boss=284.6
+TURN True 1 6.5 Strike move=2 hp=100 boss=284.6
+TURN True 1 7.5 Recovery move=2 hp=100 boss=284.6
+TURN True 1 9.2 Advance move=2 hp=100 boss=154.4
+TURN True 1 9.8 Windup move=3 hp=100 boss=154.4
+TURN True 1 11.4 Strike move=3 hp=100 boss=154.4
+TURN True 1 11.6 Recovery move=3 hp=100 boss=154.4
+TURN True 1 13.3 Advance move=3 hp=85 boss=129.2
+TURN True 1 13.9 Windup move=1 hp=85 boss=129.2
+TURN True 1 15.0 Strike move=1 hp=85 boss=129.2
+TURN True 1 15.7 Recovery move=1 hp=85 boss=129.2
+FINAL DUEL RESULT Vesper=True kind=1 seconds=16.7 health=85 boss=0 parries=0 moves=1,2,3
+PASS Real final duel won without immunity or teleport: True 1
+PASS Isolated final duel starts at baseline HP; Vesper=True kind=2
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=420
+TURN True 2 0.0 Idle move=0 hp=100 boss=400
+TURN True 2 0.7 Advance move=0 hp=100 boss=400
+TURN True 2 1.3 Windup move=2 hp=100 boss=400
+TURN True 2 2.4 Strike move=2 hp=100 boss=400
+TURN True 2 2.6 Recovery move=2 hp=100 boss=400
+TURN True 2 4.3 Advance move=2 hp=100 boss=205.6
+TURN True 2 4.9 Windup move=3 hp=100 boss=205.6
+TURN True 2 6.5 Strike move=3 hp=100 boss=205.6
+TURN True 2 6.8 Recovery move=3 hp=100 boss=205.6
+TURN True 2 8.5 Advance move=3 hp=99 boss=141.4
+TURN True 2 9.0 Windup move=4 hp=99 boss=141.4
+TURN True 2 10.3 Strike move=4 hp=99 boss=141.4
+TURN True 2 10.6 Recovery move=4 hp=99 boss=141.4
+TURN True 2 12.3 Advance move=4 hp=99 boss=77.2
+TURN True 2 12.9 Windup move=2 hp=99 boss=77.2
+TURN True 2 14.0 Strike move=2 hp=99 boss=77.2
+TURN True 2 14.2 Recovery move=2 hp=99 boss=77.2
+FINAL DUEL RESULT Vesper=True kind=2 seconds=15.0 health=99 boss=0 parries=0 moves=2,3,4
+PASS Real final duel won without immunity or teleport: True 2
+PASS Isolated final duel starts at baseline HP; Vesper=True kind=3
+DUEL CONDITIONS: only setup teleport; no damage immunity, mid-fight teleports or granted weapon upgrades. Motor uses ActiveMoveSpeed including guard penalty; shared guard recovery tick; full-height jumps. Base speed=5 damage=420
+TURN True 3 0.0 Idle move=0 hp=100 boss=1400
+TURN True 3 0.7 Advance move=0 hp=100 boss=1400
+TURN True 3 1.3 Windup move=0 hp=100 boss=1400
+TURN True 3 2.4 Strike move=0 hp=100 boss=1400
+TURN True 3 2.6 Recovery move=0 hp=100 boss=1400
+TURN True 3 4.2 Advance move=0 hp=100 boss=1374.8
+TURN True 3 4.8 Windup move=1 hp=100 boss=1374.8
+TURN True 3 5.9 Strike move=1 hp=100 boss=1374.8
+TURN True 3 6.6 Recovery move=1 hp=100 boss=1374.8
+TURN True 3 8.2 Advance move=1 hp=100 boss=1219.4
+TURN True 3 8.7 Windup move=2 hp=100 boss=1219.4
+TURN True 3 9.9 Strike move=2 hp=100 boss=1219.4
+TURN True 3 10.1 Recovery move=2 hp=100 boss=1219.4
+TURN True 3 11.7 Advance move=2 hp=100 boss=1025
+TURN True 3 12.3 Windup move=0 hp=100 boss=1025
+TURN True 3 13.4 Strike move=0 hp=100 boss=1002.25
+TURN True 3 13.6 Recovery move=0 hp=100 boss=1002.25
+TURN True 3 15.5 Transition move=0 hp=100 boss=742.7502
+TURN True 3 16.8 Advance move=0 hp=100 boss=742.7502
+TURN True 3 17.4 Windup move=0 hp=100 boss=742.7502
+TURN True 3 18.5 Strike move=0 hp=100 boss=720.0002
+TURN True 3 18.7 Recovery move=0 hp=100 boss=720.0002
+TURN True 3 20.6 Transition move=0 hp=100 boss=460.5002
+TURN True 3 21.9 Advance move=0 hp=100 boss=460.5002
+TURN True 3 22.5 Windup move=0 hp=100 boss=460.5002
+TURN True 3 23.4 Strike move=0 hp=100 boss=437.7502
+TURN True 3 23.7 Recovery move=0 hp=100 boss=437.7502
+TURN True 3 25.6 Advance move=0 hp=100 boss=178.2503
+TURN True 3 26.1 Windup move=1 hp=100 boss=178.2503
+TURN True 3 27.0 Strike move=1 hp=100 boss=178.2503
+TURN True 3 27.7 Recovery move=1 hp=100 boss=178.2503
+TURN True 3 29.3 Advance move=1 hp=100 boss=22.85026
+TURN True 3 29.9 Windup move=2 hp=100 boss=22.85026
+TURN True 3 30.8 Strike move=2 hp=100 boss=22.85026
+TURN True 3 31.0 Recovery move=2 hp=100 boss=22.85026
+FINAL DUEL RESULT Vesper=True kind=3 seconds=31.2 health=100 boss=0 parries=3 moves=0,1,2
+PASS Real final duel won without immunity or teleport: True 3
+PROFILE EXACT RESTORE=True training=True

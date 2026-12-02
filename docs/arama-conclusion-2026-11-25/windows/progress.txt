@@ -1,0 +1,67 @@
+PASS Fresh chapter has no completion or discoveries
+PASS Eastern exit cannot bypass the living boss
+PASS Entering the arena starts the encounter and boss HUD
+PASS Half health changes the named encounter phase
+PASS Quarter health enters the last stand
+PASS Victory is saved immediately but the reward announcement waits for death animation
+PASS Death completes into Rootstep handover without freezing exploration
+PASS Victory opens the eastern route
+PASS Earned ability actually traverses the optional Rootwell seal
+PASS Post-boss exploration enters the underground branch
+PASS Saved boss victory resumes exploration without replaying the handover
+PASS Post-boss map opens with the new exploration direction
+PASS Map draws both links between the surface and underground loop
+PASS Map text fits after adding chapter direction: Вход
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: Колокольный
+PASS Map text fits after adding chapter direction: Арена
+PASS Map text fits after adding chapter direction: Восточный путь
+PASS Map text fits after adding chapter direction: АРАМА — КОРНЕВЫЕ ПУТИ
+PASS Map text fits after adding chapter direction: Выход — на востоке. Корневой шаг открывает путь вниз и западные тайники.
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: —
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: —
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: —
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: —
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: —
+PASS Map text fits after adding chapter direction: ?
+PASS Map text fits after adding chapter direction: ↑
+PASS Map text fits after adding chapter direction: SHIFT ↓
+PASS Reaching the exit completes and saves the chapter
+PASS Epilogue initially selects the map button for keyboard navigation
+PASS Epilogue offers map, exploration and menu at Russian(1920, 1080)
+PASS Epilogue text fits: Title Russian(1920, 1080)
+PASS Epilogue text fits: Description Russian(1920, 1080)
+PASS Epilogue text fits: Label Russian(1920, 1080)
+PASS Epilogue text fits: Label Russian(1920, 1080)
+PASS Epilogue text fits: Label Russian(1920, 1080)
+PASS Epilogue offers map, exploration and menu at Russian(1280, 960)
+PASS Epilogue text fits: Title Russian(1280, 960)
+PASS Epilogue text fits: Description Russian(1280, 960)
+PASS Epilogue text fits: Label Russian(1280, 960)
+PASS Epilogue text fits: Label Russian(1280, 960)
+PASS Epilogue text fits: Label Russian(1280, 960)
+PASS Epilogue offers map, exploration and menu at English(1920, 1080)
+PASS Epilogue text fits: Title English(1920, 1080)
+PASS Epilogue text fits: Description English(1920, 1080)
+PASS Epilogue text fits: Label English(1920, 1080)
+PASS Epilogue text fits: Label English(1920, 1080)
+PASS Epilogue text fits: Label English(1920, 1080)
+PASS Epilogue offers map, exploration and menu at English(1280, 960)
+PASS Epilogue text fits: Title English(1280, 960)
+PASS Epilogue text fits: Description English(1280, 960)
+PASS Epilogue text fits: Label English(1280, 960)
+PASS Epilogue text fits: Label English(1280, 960)
+PASS Epilogue text fits: Label English(1280, 960)
+PASS Keep exploring resumes in place and preserves completed status
+PASS Epilogue discovery count reflects optional rewards rather than mandatory abilities
+PASS Exit can be revisited with an updated exploration recap
+PASS Finished chapter returns to world map with progress intact

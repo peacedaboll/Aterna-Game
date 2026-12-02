@@ -1,0 +1,44 @@
+PASS Version-one checkpoint migrates to stable bridge ID without granting Rootstep
+PASS Legacy save respawns at its original bridge lantern after new lanterns are added
+PASS Both sealed routes, two guards and the Lantern Keeper are installed
+PASS Rootstep is locked before defeating the boss
+PASS A pre-boss ravine fall still returns to the old checkpoint instead of entering the underground roof
+PASS A solid wall blocks grappling to an anchor behind it
+PASS The same anchor works when the obstruction is removed
+PASS Switching away and back cancels the pending sword hit
+PASS Global player grace blocks stacked same-frame damage
+PASS Damage works again when the shared grace expires
+PASS Keeper conversation records the meeting
+PASS Defeating the boss unlocks Rootstep persistently
+PASS Unlocked Rootstep traverses the marked eastern floor seal
+PASS Player lands in the Rootwell with the underground fall boundary and camera region
+PASS Real physics route reaches the sanctuary through the halls, gaps and guard encounters
+PASS New sanctuary lantern saves its stable ID
+PASS A helped Keeper relocates to the underground sanctuary after victory
+PASS Area map records visited rooms and pauses safely
+PASS Closing the area map restores gameplay
+PASS Western underground hall reaches the physical return staircase
+PASS Real jump reaches return stair at (60.00, -10.30)
+PASS Real jump reaches return stair at (62.00, -8.80)
+PASS Real jump reaches return stair at (64.00, -7.30)
+PASS Real jump reaches return stair at (67.00, -6.20)
+PASS The return route reconnects to the original grapple anchor
+PASS The complete underground loop physically returns to the original relic grove
+PASS Real jump reaches optional Seed Core shelf (125.00, -11.50)
+PASS Real jump reaches optional Seed Core shelf (129.00, -10.00)
+PASS Learned cleave can be used from the optional vault approach
+PASS Optional vault traversal first cuts its new bramble seal
+PASS Real jump reaches optional Seed Core shelf (133.00, -9.50)
+PASS Optional under-bridge reward unlocks the fourth Thornshoot charge
+PASS Upgraded fourth charge regrows and is displayed by the HUD
+PASS Rootstep opens the previously visible western treasury route
+PASS Western reward increases maximum health by two
+PASS Completion/restart preserves ability, rewards and subterranean checkpoint
+PASS Collected optional rewards do not respawn
+PASS Root Guard's frontal shield reduces damage while braced
+PASS Root Guard is vulnerable from behind during its deliberate turn
+FAIL Root Guard's telegraphed strike deals two HP through the shared damage system
+FAIL System.Exception: Root Guard's telegraphed strike deals two HP through the shared damage system; player=(119.85, -11.67, 0.00)
+  at RootwaysChecks.Check (System.Boolean ok, System.String message) [0x0003d] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\RootwaysChecks.cs:18 
+  at RootwaysChecks+<Checks>d__18.MoveNext () [0x0192d] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\RootwaysChecks.cs:95 
+  at RootwaysChecks+<Start>d__17.MoveNext () [0x0006a] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\RootwaysChecks.cs:24 

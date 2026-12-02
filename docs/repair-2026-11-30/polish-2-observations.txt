@@ -1,0 +1,7 @@
+POLISH: isolated NPC fixtures and UI inspection, not a full chapter playthrough. Setup teleports; hunter observation holds player body stationary.
+PASS Training exit does not promise unavailable interaction
+PASS Shield sentinel really strikes and damages nearby heroine
+PASS Shield sentinel patrols without player in sight
+PASS Shield armor resists frontal idle spam
+PASS Vertical hunter pursues elevated player without left-right oscillation
+PROFILE EXACT RESTORE=True training=True

@@ -1,0 +1,358 @@
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(168.01, -2.26, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_BrokenFence | Arama_BrokenFence | pos=(19.98, -3.42, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(221.50, -3.77, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(289.00, -3.77, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(51.00, -3.77, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(46.99, -2.95, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(332.99, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(109.96, -0.29, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(176.99, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Dawn memory | Arama_CrystalRocks | pos=(381.99, 0.47, 0.00) | foot=0.09999999 | floor=-0.2 | collider=True | gate=False
+Arama | Painted root support | Arama_Tree | pos=(297.99, -2.29, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Vault arch 219 | Arama_RuinedArch | pos=(216.02, -8.98, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Living node crystal | Arama_CrystalRocks | pos=(297.99, 0.34, 0.00) | foot=-0.2599999 | floor=-0.2 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(96.99, -11.64, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(124.96, -0.29, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(270.96, -0.62, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_BrokenFence | Arama_BrokenFence | pos=(175.98, -3.42, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(37.99, 0.70, 0.00) | foot=0.14 | floor=0.2 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(130.99, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_BrokenFence | Arama_BrokenFence | pos=(45.98, -3.42, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(324.96, -0.62, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(145.01, -4.32, 0.00) | foot=-6.41 | floor=-6.3 | collider=False | gate=False
+Arama | Lever crystal | Arama_CrystalRocks | pos=(41.99, 0.56, 0.00) | foot=0.14 | floor=0.2 | collider=False | gate=False
+Arama | Vault arch 153 | Arama_RuinedArch | pos=(150.02, -8.98, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(27.99, 0.70, 0.00) | foot=0.14 | floor=0.2 | collider=False | gate=False
+Arama | Sword upgrade | Arama_CrystalRocks | pos=(164.30, -0.27, 0.00) | foot=-0.7376344 | floor=-1.3 | collider=True | gate=False
+Arama | Painted root support | Arama_Tree | pos=(292.49, -2.95, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(392.95, 8.90, 0.00) | foot=4.24 | floor=4.3 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(21.98, -1.25, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(177.01, -10.70, 0.00) | foot=-13.06 | floor=-13 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(31.01, 2.01, 0.00) | foot=0.1400001 | floor=0.2 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(222.99, -11.69, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(-15.04, -0.62, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(214.99, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Anchor crystal | Arama_CrystalRocks | pos=(64.49, 2.47, 0.00) | foot=2 | floor=-7.300001 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(69.01, -9.50, 0.00) | foot=-11.86 | floor=-11.8 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(143.60, -6.08, 0.00) | foot=-6.41 | floor=-6.3 | collider=False | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(286.96, -0.62, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(153.99, -11.69, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Vault arch 70 | Arama_RuinedArch | pos=(67.02, -8.78, 0.00) | foot=-11.86 | floor=-11.8 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(66.99, -5.70, 0.00) | foot=-6.26 | floor=-6.199999 | collider=False | gate=False
+Arama | Western Moss Heart | Arama_CrystalRocks | pos=(29.99, 4.02, 0.00) | foot=3.65 | floor=3.2 | collider=True | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(310.01, -2.26, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(30.99, -2.07, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(214.99, -11.64, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(234.99, -2.07, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Anchor crystal | Arama_CrystalRocks | pos=(69.99, 2.87, 0.00) | foot=2.4 | floor=-11.8 | collider=False | gate=False
+Arama | Arama_BrokenFence | Arama_BrokenFence | pos=(93.98, -3.42, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Vault arch 201 | Arama_RuinedArch | pos=(198.02, -8.98, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(94.01, -9.70, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Living seal | Arama_Tree | pos=(211.96, -0.01, 0.00) | foot=-4.4 | floor=-4.25 | collider=False | gate=True
+Arama | Painted root support | Arama_Tree | pos=(229.49, -2.07, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(179.99, -12.69, 0.00) | foot=-13.06 | floor=-13 | collider=False | gate=False
+Arama | Mother's ancient boundary arch | Arama_RuinedArch | pos=(340.00, -4.40, 0.00) | foot=-7.92 | floor=NONE | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(225.99, -3.95, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(54.01, -2.37, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Cleave rune shrine | Arama_CrystalRocks | pos=(72.99, -2.35, 0.00) | foot=-3 | floor=-3 | collider=True | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(254.76, -0.73, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(27.98, -0.37, 0.00) | foot=-4.4 | floor=NONE | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(378.01, -2.26, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(122.01, -10.70, 0.00) | foot=-13.06 | floor=-13 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(11.50, -3.77, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(338.01, -2.26, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(164.31, -0.21, 0.00) | foot=-1.36 | floor=-1.3 | collider=False | gate=False
+Arama | Living node crystal | Arama_CrystalRocks | pos=(275.99, -3.86, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Anchor crystal | Arama_CrystalRocks | pos=(139.99, 2.27, 0.00) | foot=1.8 | floor=-6.299999 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(159.99, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Anchor crystal | Arama_CrystalRocks | pos=(84.49, 2.77, 0.00) | foot=2.3 | floor=-6 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(19.49, -2.07, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(196.02, -0.34, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(98.99, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(389.96, -0.62, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(386.02, -1.16, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(249.02, -1.44, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(124.99, -11.19, 0.00) | foot=-11.56 | floor=-11.5 | collider=False | gate=False
+Arama | Aftermath backdrop tree | Arama_Tree | pos=(218.47, -1.51, 0.00) | foot=-4.31 | floor=-4.16 | collider=False | gate=False
+Arama | Three feeding roots art | Arama_Tree | pos=(339.94, 1.09, 0.00) | foot=-4.4 | floor=-4.25 | collider=False | gate=True
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(71.99, -11.49, 0.00) | foot=-11.86 | floor=-11.8 | collider=False | gate=False
+Arama | Arama_BrokenFence | Arama_BrokenFence | pos=(103.98, -3.42, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Living node crystal | Arama_CrystalRocks | pos=(319.99, -3.86, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Bridge Seed Core | Arama_CrystalRocks | pos=(132.99, -8.63, 0.00) | foot=-9 | floor=-9.5 | collider=True | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(207.02, -1.44, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_BrokenFence | Arama_BrokenFence | pos=(159.98, -3.42, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(145.00, -5.53, 0.00) | foot=-6.41 | floor=-6.3 | collider=False | gate=False
+Arama | Vault arch 127 | Arama_RuinedArch | pos=(124.02, -9.98, 0.00) | foot=-13.06 | floor=-13 | collider=False | gate=False
+Arama | Arama_Tree | Arama_Tree | pos=(303.96, -0.62, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Vault arch 99 | Arama_RuinedArch | pos=(96.02, -8.98, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Vault arch 178 | Arama_RuinedArch | pos=(175.02, -9.98, 0.00) | foot=-13.06 | floor=-13 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(-8.99, -1.82, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(151.01, -9.70, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(281.01, -2.26, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(327.01, -2.26, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Anchor crystal | Arama_CrystalRocks | pos=(89.49, -3.99, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(203.01, -9.70, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Old iron shortcut | Arama_BrokenFence | pos=(23.96, 2.25, 0.00) | foot=0.2900001 | floor=0.4400001 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(225.49, -2.95, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(205.99, -11.69, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Anchor crystal | Arama_CrystalRocks | pos=(149.99, 2.27, 0.00) | foot=1.8 | floor=-6.299999 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(266.01, -2.26, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(47.99, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Mother's eastern seal art | Arama_Tree | pos=(375.94, 1.09, 0.00) | foot=-4.4 | floor=-4.25 | collider=False | gate=True
+Arama | Painted root support | Arama_Tree | pos=(39.99, -2.07, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_RuinedArch | Arama_RuinedArch | pos=(220.01, -9.70, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(96.99, -11.69, 0.00) | foot=-12.06 | floor=-12 | collider=False | gate=False
+Arama | Arama_CrystalRocks | Arama_CrystalRocks | pos=(-10.01, -4.04, 0.00) | foot=-4.460001 | floor=-4.4 | collider=False | gate=False
+Arama | Arama_BrokenFence | Arama_BrokenFence | pos=(59.98, -3.42, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(381.99, -2.29, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(22.99, -2.07, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(15.49, -2.95, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Painted root support | Arama_Tree | pos=(23.98, -1.25, 0.00) | foot=-4.46 | floor=-4.4 | collider=False | gate=False
+Arama | Mother's ancient boundary arch | Arama_RuinedArch | pos=(376.00, -4.40, 0.00) | foot=-7.92 | floor=NONE | collider=False | gate=False
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(1.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(88.25, 2.00, 0.00) | foot=2
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(-5.68, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Grounded upper gallery pier | Assets/Art/Vesper/PressureKit.png | pos=(108.99, 0.00, 0.00) | foot=0
+SURVEY Batava | Sluice suspension chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(185.85, 6.91, 0.00) | foot=6.9
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(145.91, -13.10, 0.00) | foot=-13.1129
+SURVEY Batava | First pump bell | Assets/Art/Batava/MarshAtlas.png | pos=(54.00, 0.00, 0.00) | foot=-0.02919705
+SURVEY Batava | Gallery pump bell | Assets/Art/Batava/MarshAtlas.png | pos=(123.00, 5.40, 0.00) | foot=5.370803
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(132.59, 0.00, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(98.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Silent reflection | Assets/Art/Batava/MarshAtlas.png | pos=(32.95, -3.40, 0.00) | foot=-3.4
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(87.14, 4.06, 0.00) | foot=4.058578
+SURVEY Batava | Leech copper wall support | Assets/Art/Vesper/PressureKit.png | pos=(118.00, 0.01, 0.00) | foot=0
+SURVEY Batava | Silent reservoir crypt | Assets/Art/Vesper/SilentReservoir.png | pos=(37.00, -36.94, 0.00) | foot=-36.94
+SURVEY Batava | Pressure valve 0 | Assets/Art/Vesper/PressureKit.png | pos=(96.00, 0.00, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(102.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Heavy tide ring | Assets/Art/Batava/MarshAtlas.png | pos=(107.00, 10.00, 0.00) | foot=10
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(43.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(15.99, 4.00, 0.00) | foot=4
+SURVEY Batava | Anchored copper pier | Assets/Art/Batava/SluiceCounterweight.png | pos=(91.00, -4.85, 0.00) | foot=-4.6
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(120.14, 4.06, 0.00) | foot=4.058578
+SURVEY Batava | Copper mechanic | Assets/Art/Arama/Rootways/Rootways_Characters.png | pos=(20.00, 0.00, 0.00) | foot=0.07182244
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(199.00, -1.09, 0.00) | foot=-1.1
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(191.32, -7.50, 0.00) | foot=-7.5
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(0.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(52.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(194.41, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Batava true exit | Assets/Art/Batava/MarshAtlas.png | pos=(197.00, 0.00, 0.00) | foot=-0.008778618
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(178.00, -1.09, 0.00) | foot=-1.1
+SURVEY Batava | Batava lantern 1 | Assets/Art/Batava/MarshAtlas.png | pos=(24.00, 0.00, 0.00) | foot=-0.008778618
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(50.49, -27.00, 0.00) | foot=-27
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(138.59, 3.20, 0.00) | foot=3.2
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(159.91, -13.10, 0.00) | foot=-13.1129
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(152.91, -13.10, 0.00) | foot=-13.1129
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(153.32, -9.50, 0.00) | foot=-9.5
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(90.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pressure vent | Assets/Art/Batava/Water/PressureVentMotion.png | pos=(106.00, 0.00, 0.00) | foot=-0.008333325
+SURVEY Batava | Batava lantern 2 | Assets/Art/Batava/MarshAtlas.png | pos=(58.00, 0.00, 0.00) | foot=-0.008778618
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(181.00, -1.09, 0.00) | foot=-1.1
+SURVEY Batava | Copper structural brace | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(186.50, 0.74, 0.00) | foot=-0.35
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(129.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(143.39, 2.20, 0.00) | foot=2.2
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(36.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(83.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(84.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Press frame west | Assets/Art/Vesper/PressureKit.png | pos=(112.19, 0.01, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(130.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Heavy valve | Assets/Art/Batava/MarshAtlas.png | pos=(80.00, 0.00, 0.00) | foot=0
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(14.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(96.14, 4.06, 0.00) | foot=4.058578
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(19.99, 7.00, 0.00) | foot=7
+SURVEY Batava | Anchored copper pier | Assets/Art/Batava/SluiceCounterweight.png | pos=(126.00, -4.85, 0.00) | foot=-4.6
+SURVEY Batava | Pressure vent | Assets/Art/Batava/Water/PressureVentMotion.png | pos=(38.00, 0.00, 0.00) | foot=-0.008333325
+SURVEY Batava | Submerged pier base | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(90.64, -5.87, 0.00) | foot=-7
+SURVEY Batava | Pressure gauge 1 | Assets/Art/Vesper/PressureKit.png | pos=(101.00, 1.50, 0.00) | foot=1.5
+SURVEY Batava | Retired diver | Assets/Art/Vesper/MarshCitizens.png | pos=(22.86, 4.00, 0.00) | foot=4
+SURVEY Batava | Submerged pier base | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(19.64, -5.87, 0.00) | foot=-7
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(19.99, 3.50, 0.00) | foot=3.5
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(25.39, 0.00, 0.00) | foot=0
+SURVEY Batava | Lower mine flood seal | Assets/Art/Batava/MarshAtlas.png | pos=(141.00, -2.00, 0.00) | foot=-2
+SURVEY Batava | Anchored copper pier | Assets/Art/Batava/SluiceCounterweight.png | pos=(42.00, -4.85, 0.00) | foot=-4.6
+SURVEY Batava | Anchored copper pier | Assets/Art/Batava/SluiceCounterweight.png | pos=(20.00, -4.85, 0.00) | foot=-4.6
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(44.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(87.93, -1.09, 0.00) | foot=-1.096775
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(97.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(146.32, -9.50, 0.00) | foot=-9.5
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(178.41, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Batava dock hook | Assets/Images/Grapple.png | pos=(27.00, 0.00, 0.00) | foot=-0.6092665
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(160.32, -9.50, 0.00) | foot=-9.5
+SURVEY Batava | Pressure vent | Assets/Art/Batava/Water/PressureVentMotion.png | pos=(130.00, 3.00, 0.00) | foot=2.991667
+SURVEY Batava | Abbot east seal | Assets/Art/Batava/MarshAtlas.png | pos=(175.00, -2.00, 0.00) | foot=-2
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(23.49, -30.00, 0.00) | foot=-30
+SURVEY Batava | Reservoir return cache | Assets/Art/UI/CampaignIcons/tidememory.png | pos=(33.00, -1.70, 0.00) | foot=-2.084
+SURVEY Batava | Batava lantern 0 | Assets/Art/Batava/MarshAtlas.png | pos=(-4.00, 0.00, 0.00) | foot=-0.008778618
+SURVEY Batava | Press head | Assets/Art/Vesper/PressureKit.png | pos=(114.00, 3.50, 0.00) | foot=3.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(91.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Press frame east | Assets/Art/Vesper/PressureKit.png | pos=(115.79, 0.01, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(15.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(194.00, -1.09, 0.00) | foot=-1.1
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(190.91, -11.10, 0.00) | foot=-11.1129
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(50.49, -30.00, 0.00) | foot=-30
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(108.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(197.00, -1.09, 0.00) | foot=-1.1
+SURVEY Batava | Heavy tide ring | Assets/Art/Batava/MarshAtlas.png | pos=(123.00, 10.00, 0.00) | foot=10
+SURVEY Batava | Distant copper monastery | Assets/Art/Batava/CopperMarsh.png | pos=(265.00, -20.00, 0.00) | foot=-20
+SURVEY Batava | First pump seal | Assets/Art/Batava/MarshAtlas.png | pos=(60.00, 4.00, 0.00) | foot=4
+SURVEY Batava | Tower pump bell | Assets/Art/Batava/MarshAtlas.png | pos=(98.00, 5.40, 0.00) | foot=5.370803
+SURVEY Batava | Batava lantern 4 | Assets/Art/Batava/MarshAtlas.png | pos=(138.00, 0.00, 0.00) | foot=-0.008778618
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(20.59, 0.00, 0.00) | foot=0
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(15.99, 0.00, 0.00) | foot=0
+SURVEY Batava | Pressure valve 2 | Assets/Art/Vesper/PressureKit.png | pos=(106.00, 0.00, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(8.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(115.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Distant copper monastery | Assets/Art/Batava/CopperMarsh.png | pos=(319.00, -20.00, 0.00) | foot=-20
+SURVEY Batava | Copper structural brace | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(189.00, 5.14, 0.00) | foot=4.05
+SURVEY Batava | Submerged pier base | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(41.64, -5.87, 0.00) | foot=-7
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(137.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(138.59, 0.00, 0.00) | foot=-4.768372E-07
+SURVEY Batava | Copper structural brace | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(189.00, 2.94, 0.00) | foot=1.85
+SURVEY Batava | Copper structural brace | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(189.00, 0.74, 0.00) | foot=-0.35
+SURVEY Batava | Heavy tide ring | Assets/Art/Batava/MarshAtlas.png | pos=(86.00, 7.00, 0.00) | foot=7
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(61.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(19.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Distant copper monastery | Assets/Art/Batava/CopperMarsh.png | pos=(-5.00, -20.00, 0.00) | foot=-20
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(183.91, -11.10, 0.00) | foot=-11.1129
+SURVEY Batava | Distant copper monastery | Assets/Art/Batava/CopperMarsh.png | pos=(157.00, -20.00, 0.00) | foot=-20
+SURVEY Batava | Pressure gauge 2 | Assets/Art/Vesper/PressureKit.png | pos=(106.00, 1.50, 0.00) | foot=1.5
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(60.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(184.32, -7.50, 0.00) | foot=-7.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(123.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Unmarked wall cache | Assets/Art/Vesper/PressureKit.png | pos=(18.00, 11.20, 0.00) | foot=11.2
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(136.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(18.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(122.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(108.93, -1.09, 0.00) | foot=-1.096775
+SURVEY Batava | Copper structural brace | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(186.50, 2.94, 0.00) | foot=1.85
+SURVEY Batava | Copper spear shrine | Assets/Art/CampaignRevision/CopperSpearPickup.png | pos=(109.00, 6.60, 0.00) | foot=5.6
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(109.25, 2.00, 0.00) | foot=2
+SURVEY Batava | Grounded upper gallery pier | Assets/Art/Vesper/PressureKit.png | pos=(120.99, 0.00, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(186.50, 5.14, 0.00) | foot=4.05
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(143.39, -2.00, 0.00) | foot=-2
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(178.82, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(194.82, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Sluice suspension chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(190.15, 6.91, 0.00) | foot=6.9
+SURVEY Batava | Grounded upper gallery pier | Assets/Art/Vesper/PressureKit.png | pos=(96.99, 0.00, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(167.32, -9.50, 0.00) | foot=-9.5
+SURVEY Batava | Pressure keeper | Assets/Art/Vesper/MarshCitizens.png | pos=(140.92, 7.40, 0.00) | foot=7.4
+SURVEY Batava | Press frame east | Assets/Art/Vesper/PressureKit.png | pos=(129.79, 0.01, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(108.14, 4.06, 0.00) | foot=4.058578
+SURVEY Batava | Submerged pier base | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(125.64, -5.87, 0.00) | foot=-7
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(15.99, 8.00, 0.00) | foot=8
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(97.25, 2.00, 0.00) | foot=2
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(-6.09, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Leech copper wall support | Assets/Art/Vesper/PressureKit.png | pos=(46.00, 0.01, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(68.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Press frame west | Assets/Art/Vesper/PressureKit.png | pos=(126.19, 0.01, 0.00) | foot=0
+SURVEY Batava | Pressure valve 1 | Assets/Art/Vesper/PressureKit.png | pos=(101.00, 0.00, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(183.00, -1.09, 0.00) | foot=-1.1
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(116.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Anchor seal | Assets/Art/Batava/MarshAtlas.png | pos=(82.00, 4.00, 0.00) | foot=4
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(189.25, -0.79, 0.00) | foot=-0.8
+SURVEY Batava | Submerged pier base | Assets/Art/Arama/Terrain/Arama_Terrain_Sheet.png | pos=(5.64, -5.87, 0.00) | foot=-7
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(96.93, -1.09, 0.00) | foot=-1.096775
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(109.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(186.75, -0.79, 0.00) | foot=-0.8
+SURVEY Batava | Distant copper monastery | Assets/Art/Batava/CopperMarsh.png | pos=(211.00, -20.00, 0.00) | foot=-20
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(74.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(166.91, -13.10, 0.00) | foot=-13.1129
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(121.25, 2.00, 0.00) | foot=2
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(7.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Silent reservoir crypt | Assets/Art/Vesper/SilentReservoir.png | pos=(114.00, -20.94, 0.00) | foot=-20.94
+SURVEY Batava | Press head | Assets/Art/Vesper/PressureKit.png | pos=(128.00, 3.50, 0.00) | foot=3.5
+SURVEY Batava | Anchored copper pier | Assets/Art/Batava/SluiceCounterweight.png | pos=(6.00, -4.85, 0.00) | foot=-4.6
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(101.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(26.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(37.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Return lift | Assets/Art/Vesper/PressureKit.png | pos=(103.99, -14.00, 0.00) | foot=-14
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(120.93, -1.09, 0.00) | foot=-1.096775
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(75.32, -3.50, 0.00) | foot=-3.5
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(23.49, -27.00, 0.00) | foot=-27
+SURVEY Batava | Pressure gauge 0 | Assets/Art/Vesper/PressureKit.png | pos=(96.00, 1.50, 0.00) | foot=1.5
+SURVEY Batava | Distant copper monastery | Assets/Art/Batava/CopperMarsh.png | pos=(49.00, -20.00, 0.00) | foot=-20
+SURVEY Batava | Grounded upper gallery pier | Assets/Art/Vesper/PressureKit.png | pos=(87.99, 0.00, 0.00) | foot=0
+SURVEY Batava | Distant copper monastery | Assets/Art/Batava/CopperMarsh.png | pos=(103.00, -20.00, 0.00) | foot=-20
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(67.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Lower sluice hatch | Assets/Art/Vesper/PressureKit.png | pos=(107.00, 0.00, 0.00) | foot=0
+SURVEY Batava | Pier chain | Assets/Art/Batava/SluiceCounterweight.png | pos=(25.91, -7.10, 0.00) | foot=-7.112904
+SURVEY Batava | Grounded copper pier | Assets/Art/Vesper/PressureKit.png | pos=(137.39, 0.00, 0.00) | foot=0
+SURVEY Batava | Copper structural brace | Assets/Art/Batava/MarshAtlas.png | pos=(53.32, -3.50, 0.00) | foot=-3.5
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(35.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Distant painted skyline | Assets/Art/ClockCity/ClockCity.png | pos=(0.00, -6.00, 0.00) | foot=-6
+SURVEY CTown | Crypt hand 2 art | Assets/Art/ClockCity/Kit.png | pos=(143.99, -7.99, 0.00) | foot=-8
+SURVEY CTown | Crypt hand 1 art | Assets/Art/ClockCity/Kit.png | pos=(136.99, -7.99, 0.00) | foot=-8
+SURVEY CTown | Clockmaker art | Assets/Art/ClockCity/Kit.png | pos=(5.29, 0.00, 0.00) | foot=0
+SURVEY CTown | Chain anchor clock ring | Assets/Art/ClockCity/Kit.png | pos=(136.00, 15.60, 0.00) | foot=15.6
+SURVEY CTown | Anchored clockwork pedestal | Assets/Art/ClockCity/DevicesV2.png | pos=(133.94, -8.00, 0.00) | foot=-8
+SURVEY CTown | Clock lantern 1 art | Assets/Art/ClockCity/DevicesV2.png | pos=(93.93, 0.00, 0.00) | foot=0
+SURVEY CTown | Burial clue 2 | Assets/Art/ClockCity/DevicesV2.png | pos=(156.01, -8.00, 0.00) | foot=-8
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(71.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Square service arch art | Assets/Art/ClockCity/Kit.png | pos=(91.10, 0.00, 0.00) | foot=0
+SURVEY CTown | Anchored clockwork pedestal | Assets/Art/ClockCity/DevicesV2.png | pos=(22.94, 0.00, 0.00) | foot=0
+SURVEY CTown | Clock lantern 0 art | Assets/Art/ClockCity/DevicesV2.png | pos=(-0.07, 0.00, 0.00) | foot=0
+SURVEY CTown | Crypt dial art | Assets/Art/ClockCity/Kit.png | pos=(149.99, -7.99, 0.00) | foot=-8
+SURVEY CTown | Silver thread cache art | Assets/Art/ClockCity/Kit.png | pos=(157.12, -8.00, 0.00) | foot=-8
+SURVEY CTown | Workshop service arch art | Assets/Art/ClockCity/Kit.png | pos=(122.10, 12.60, 0.00) | foot=12.6
+SURVEY CTown | Rooftop dial art | Assets/Art/ClockCity/Kit.png | pos=(145.99, 12.61, 0.00) | foot=12.6
+SURVEY CTown | Suspended anchor chain | Assets/Art/ClockCity/Kit.png | pos=(136.02, 16.30, 0.00) | foot=16.3
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(59.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Crypt hand 0 art | Assets/Art/ClockCity/Kit.png | pos=(129.99, -7.99, 0.00) | foot=-8
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(31.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Anchored clockwork pedestal | Assets/Art/ClockCity/DevicesV2.png | pos=(159.94, -6.00, 0.00) | foot=-6
+SURVEY CTown | Burial clue 1 | Assets/Art/ClockCity/DevicesV2.png | pos=(139.01, -8.00, 0.00) | foot=-8
+SURVEY CTown | Burial clue 0 | Assets/Art/ClockCity/DevicesV2.png | pos=(122.01, -8.00, 0.00) | foot=-8
+SURVEY CTown | City return portal art | Assets/Art/ClockCity/Kit.png | pos=(229.03, 0.01, 0.00) | foot=0
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(95.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Workshop reversing lever art | Assets/Art/ClockCity/DevicesV2.png | pos=(126.02, 12.60, 0.00) | foot=12.6
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(57.15, 7.20, 0.00) | foot=7.2
+SURVEY CTown | Clock lantern 2 art | Assets/Art/ClockCity/DevicesV2.png | pos=(167.93, 0.00, 0.00) | foot=0
+SURVEY CTown | Anchored clockwork pedestal | Assets/Art/ClockCity/DevicesV2.png | pos=(105.94, 0.00, 0.00) | foot=0
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(43.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Workshop counterweight cache art | Assets/Art/ClockCity/Kit.png | pos=(127.11, 16.20, 0.00) | foot=16.2
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(39.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Cathedral dial gate iron | Assets/Art/ClockCity/Kit.png | pos=(175.07, 0.00, 0.00) | foot=0
+SURVEY CTown | Crypt interior | Assets/Art/ClockCity/CryptV2.png | pos=(140.00, -13.00, 0.00) | foot=-13
+SURVEY CTown | Anchored clockwork pedestal | Assets/Art/ClockCity/DevicesV2.png | pos=(183.94, 0.00, 0.00) | foot=0
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(83.15, 0.00, 0.00) | foot=0
+SURVEY CTown | Workshop hazard | Assets/Art/ClockCity/DevicesV2.png | pos=(141.95, 12.60, 0.00) | foot=12.6
+SURVEY CTown | Market dial art | Assets/Art/ClockCity/Kit.png | pos=(33.99, 0.01, 0.00) | foot=0
+SURVEY CTown | Reversing lever art | Assets/Art/ClockCity/DevicesV2.png | pos=(45.02, 7.20, 0.00) | foot=7.2
+SURVEY CTown | Hourglass cache art | Assets/Art/ClockCity/Kit.png | pos=(54.98, 11.00, 0.00) | foot=11
+SURVEY CTown | Load-bearing clock column | Assets/Art/ClockCity/Kit.png | pos=(47.15, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(306.20, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Trial device | Assets/Art/ClockCity/Kit.png | pos=(126.99, -16.00, 0.00) | foot=-16
+SURVEY ZeroHour | Throne seal art | Assets/Art/ClockCity/Kit.png | pos=(29.10, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Ending return portal art | Assets/Art/ClockCity/Kit.png | pos=(342.03, 0.01, 0.00) | foot=0
+SURVEY ZeroHour | Copper memory art | Assets/Art/ClockCity/Kit.png | pos=(153.11, -12.40, 0.00) | foot=-12.4
+SURVEY ZeroHour | Empty throne eclipse | Assets/Art/ClockCity/Kit.png | pos=(320.11, 0.03, 0.00) | foot=0
+SURVEY ZeroHour | Pressure housing | Assets/Art/ClockCity/Kit.png | pos=(149.99, -16.00, 0.00) | foot=-16
+SURVEY ZeroHour | Final lantern 0 art | Assets/Art/ClockCity/Kit.png | pos=(-0.02, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Copper seal art | Assets/Art/ClockCity/Kit.png | pos=(14.10, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(125.20, -16.00, 0.00) | foot=-16
+SURVEY ZeroHour | Dial return art | Assets/Art/ClockCity/Kit.png | pos=(190.10, 14.00, 0.00) | foot=14
+SURVEY ZeroHour | Root seal art | Assets/Art/ClockCity/Kit.png | pos=(5.10, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Dial memory art | Assets/Art/ClockCity/Kit.png | pos=(222.11, 24.80, 0.00) | foot=24.8
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(49.20, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Threshold iron | Assets/Art/ClockCity/Kit.png | pos=(291.07, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Trial device | Assets/Art/ClockCity/Kit.png | pos=(198.99, 17.60, 0.00) | foot=17.6
+SURVEY ZeroHour | Final lantern 1 art | Assets/Art/ClockCity/Kit.png | pos=(258.98, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Pressure housing | Assets/Art/ClockCity/Kit.png | pos=(142.99, -16.00, 0.00) | foot=-16
+SURVEY ZeroHour | Distant painted skyline | Assets/Art/ClockCity/ZeroHour.png | pos=(0.00, -6.00, 0.00) | foot=-6
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(271.20, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Final lantern 2 art | Assets/Art/ClockCity/Kit.png | pos=(293.98, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(149.20, -16.00, 0.00) | foot=-16
+SURVEY ZeroHour | Dial seal art | Assets/Art/ClockCity/Kit.png | pos=(23.10, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(195.20, 14.00, 0.00) | foot=14
+SURVEY ZeroHour | Root memory art | Assets/Art/ClockCity/Kit.png | pos=(84.11, 9.00, 0.00) | foot=9
+SURVEY ZeroHour | Anchor ring | Assets/Art/ClockCity/Kit.png | pos=(206.00, 22.60, 0.00) | foot=22.6
+SURVEY ZeroHour | Copper return art | Assets/Art/ClockCity/Kit.png | pos=(121.10, -16.00, 0.00) | foot=-16
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(217.20, 14.00, 0.00) | foot=14
+SURVEY ZeroHour | Hall return art | Assets/Art/ClockCity/Kit.png | pos=(257.10, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Trial device | Assets/Art/ClockCity/Kit.png | pos=(216.99, 23.00, 0.00) | foot=23
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(287.20, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Root return art | Assets/Art/ClockCity/Kit.png | pos=(41.10, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Trial device | Assets/Art/ClockCity/Kit.png | pos=(137.99, -12.40, 0.00) | foot=-12.4
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(335.20, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Anchored trial column | Assets/Art/ClockCity/Kit.png | pos=(81.20, 0.00, 0.00) | foot=0
+SURVEY ZeroHour | Pressure housing | Assets/Art/ClockCity/Kit.png | pos=(274.99, 0.00, 0.00) | foot=0

@@ -1,0 +1,18 @@
+PASS Inventory opens for visual review Russian(1920, 1080)
+PASS Vesper statistics fit the inventory Russian(1920, 1080)
+PASS Vesper healing description and actual status agree on 25 HP Russian(1920, 1080)
+PASS Solved lower sluice appears on the geographic diagram Russian(1920, 1080)
+PASS Inventory opens for visual review English(1920, 1080)
+PASS Vesper statistics fit the inventory English(1920, 1080)
+PASS Vesper healing description and actual status agree on 25 HP English(1920, 1080)
+PASS Solved lower sluice appears on the geographic diagram English(1920, 1080)
+PASS Inventory opens for visual review Russian(1280, 960)
+PASS Vesper statistics fit the inventory Russian(1280, 960)
+PASS Vesper healing description and actual status agree on 25 HP Russian(1280, 960)
+PASS Solved lower sluice appears on the geographic diagram Russian(1280, 960)
+PASS Inventory opens for visual review English(1280, 960)
+PASS Vesper statistics fit the inventory English(1280, 960)
+PASS Vesper healing description and actual status agree on 25 HP English(1280, 960)
+PASS Solved lower sluice appears on the geographic diagram English(1280, 960)
+PASS Original profile restored after verification
+PASS No runtime exceptions during this scenario

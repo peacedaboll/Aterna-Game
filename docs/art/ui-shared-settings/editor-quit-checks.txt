@@ -1,0 +1,3 @@
+PASS Editor quit handler invoked in Menu
+PASS Editor quit handler invoked in Traning
+PASS Editor quit handler invoked in Arama

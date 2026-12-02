@@ -1,0 +1,1 @@
+D3D11 startup; seconds=68; errors=0; verification process stopped explicitly

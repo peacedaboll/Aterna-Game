@@ -1,0 +1,4 @@
+PASS Original arama matches pre-regression snapshot
+PASS Original batava matches pre-regression snapshot
+PASS Original character matches pre-regression snapshot
+PASS Original training completion restored

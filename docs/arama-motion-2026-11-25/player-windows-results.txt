@@ -1,0 +1,79 @@
+PASS Unified set covers 34 native actions and all 64 active sprite frames
+PASS Every action has valid clips and sprite references
+PASS Player uses the alpha-cleanup material
+PASS Grounded sword idle is stable
+PASS Native Animator agrees with SwordIdle
+PASS Idle advances breathing frames
+PASS Movement starts a real sword run cycle
+PASS Native Animator agrees with SwordRun
+PASS Actual controller jump starts
+PASS Rising sprite follows positive vertical velocity
+PASS Native Animator agrees with SwordRise
+PASS Apex selects a distinct held air pose
+PASS Native Animator agrees with SwordApex
+PASS Falling sprite follows negative vertical velocity rather than replaying a jump arc
+PASS Native Animator agrees with SwordFall
+PASS Landing is a brief dedicated recovery pose
+PASS Native Animator agrees with SwordLand
+PASS Landing returns to idle without getting stuck in Jump
+PASS Native Animator agrees with SwordIdle
+PASS A normal attack starts its own full animation
+PASS Native Animator agrees with SwordAttack
+PASS Sword anticipation does not hit early
+PASS Sword contact matches its authored 0.15-second hit frame
+PASS Follow-through remains visible after damage has been applied
+PASS Incoming damage has priority over sword follow-through
+PASS Native Animator agrees with Hurt
+PASS Interrupted anticipation cannot deliver an invisible delayed sword hit
+PASS Learned heavy strike starts
+PASS Heavy stroke uses the dedicated clip
+PASS Native Animator agrees with Heavy
+PASS Healing cast starts with enough focus
+PASS Healing overrides locomotion with a kneeling body pose
+PASS Native Animator agrees with Heal
+PASS Healing animation retains real two-health healing
+PASS Equipped hook has no sword idle pose
+PASS Native Animator agrees with HookIdle
+PASS Hook running advances dedicated leg frames
+PASS Native Animator agrees with HookRun
+PASS Armed-run state is reported to existing gameplay tools
+PASS Hook-equipped jump uses the existing controller
+PASS Hook stays in hand while rising
+PASS Native Animator agrees with HookRise
+PASS Pausing freezes native sprite animation
+PASS Hook apex does not flash a sword or grounded stance
+PASS Native Animator agrees with HookApex
+PASS Hook falling uses its own frame
+PASS Native Animator agrees with HookFall
+PASS Actual grapple starts during the airborne animation
+PASS Grapple throw plays its first anticipation frames
+PASS Native Animator agrees with HookCast
+PASS Grapple transitions to a held pulling pose
+PASS Native Animator agrees with HookPull
+PASS Launcher replaces the held sword
+PASS Native Animator agrees with GunIdle
+PASS Actual projectile fires with the new pose system
+PASS Shot displays recoil immediately
+PASS Native Animator agrees with GunFire
+PASS Launcher running uses its own cycle
+PASS Native Animator agrees with GunRun
+PASS Launcher-equipped jump starts
+PASS Launcher has a dedicated rising pose
+PASS Native Animator agrees with GunRise
+PASS Launcher has a dedicated apex pose
+PASS Native Animator agrees with GunApex
+PASS Launcher falling does not return to idle in the air
+PASS Native Animator agrees with GunFall
+PASS Aiming and movement facing remain independent
+PASS Actual boss-grab ownership starts
+PASS Boss capture has priority over gun and air poses
+PASS Native Animator agrees with Captured
+PASS Boss release transitions through damage reaction
+PASS Native Animator agrees with Hurt
+PASS Released player never remains stuck in a held animation
+PASS All attacks, air states, casts and grab poses preserve collider size and root scale
+PASS Death takes priority over every equipped weapon
+PASS Native Animator agrees with Death
+PASS Death reaches and holds its final collapsed frame
+PASS Finished death still opens the real game-over screen
+PASS All 34 native states rendered in a common-baseline review gallery

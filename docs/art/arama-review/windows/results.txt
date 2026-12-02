@@ -1,0 +1,259 @@
+PASS UI text contains no em dashes
+PASS Reset text is translated: settings.clear
+PASS Reset text is translated: settings.clear_info
+PASS Reset text is translated: settings.cleared
+PASS StartButton has feedback and hit filter
+PASS StartButton center receives the pointer; first=StartButton filter=True
+PASS StartButton rejects pointer outside its own rectangle
+PASS StartButton visibly changes color on hover
+PASS StartButton hover does not resize text or button
+PASS StartButton label fits
+PASS StartButton leaves hover color after pointer exit
+PASS SettingsButton has feedback and hit filter
+PASS SettingsButton center receives the pointer; first=SettingsButton filter=True
+PASS SettingsButton rejects pointer outside its own rectangle
+PASS SettingsButton visibly changes color on hover
+PASS SettingsButton hover does not resize text or button
+PASS SettingsButton label fits
+PASS SettingsButton leaves hover color after pointer exit
+PASS ExitButton has feedback and hit filter
+PASS ExitButton center receives the pointer; first=ExitButton filter=True
+PASS ExitButton rejects pointer outside its own rectangle
+PASS ExitButton visibly changes color on hover
+PASS ExitButton hover does not resize text or button
+PASS ExitButton label fits
+PASS ExitButton leaves hover color after pointer exit
+PASS ExitSettings has feedback and hit filter
+PASS ExitSettings center receives the pointer; first=ExitSettings filter=True
+PASS ExitSettings rejects pointer outside its own rectangle
+PASS ExitSettings visibly changes color on hover
+PASS ExitSettings hover does not resize text or button
+PASS ExitSettings label fits
+PASS ExitSettings leaves hover color after pointer exit
+PASS ClearCacheButton has feedback and hit filter
+PASS ClearCacheButton center receives the pointer; first=ClearCacheButton filter=True
+PASS ClearCacheButton rejects pointer outside its own rectangle
+PASS ClearCacheButton visibly changes color on hover
+PASS ClearCacheButton hover does not resize text or button
+PASS ClearCacheButton label fits
+PASS ClearCacheButton leaves hover color after pointer exit
+PASS ResolutionDropdown header accepts pointer
+PASS ResolutionDropdown opens on click
+PASS ResolutionDropdown expanded item receives pointer
+PASS LaguageDropdown header accepts pointer
+PASS LaguageDropdown opens on click
+PASS LaguageDropdown expanded item receives pointer
+PASS Clear button removes all Arama progress immediately
+PASS Clear removes saved preference keys
+PASS Clear applies default language and volume immediately
+PASS Clear asks for no confirmation
+PASS Clear refreshes the resolution caption
+PASS Clear shows successful reset status
+PASS Back after clear does not ask to save stale edits
+PASS YesButton has feedback and hit filter
+PASS YesButton center receives the pointer; first=YesButton filter=True
+PASS YesButton rejects pointer outside its own rectangle
+PASS YesButton visibly changes color on hover
+PASS YesButton hover does not resize text or button
+PASS YesButton label fits
+PASS YesButton leaves hover color after pointer exit
+PASS NoButton has feedback and hit filter
+PASS NoButton center receives the pointer; first=NoButton filter=True
+PASS NoButton rejects pointer outside its own rectangle
+PASS NoButton visibly changes color on hover
+PASS NoButton hover does not resize text or button
+PASS NoButton label fits
+PASS NoButton leaves hover color after pointer exit
+PASS CancelButton has feedback and hit filter
+PASS CancelButton center receives the pointer; first=CancelButton filter=True
+PASS CancelButton rejects pointer outside its own rectangle
+PASS CancelButton visibly changes color on hover
+PASS CancelButton hover does not resize text or button
+PASS CancelButton label fits
+PASS CancelButton leaves hover color after pointer exit
+PASS Completed Arama starts at entrance, not at boss checkpoint
+PASS Arama starts fresh after clear
+PASS Sword secret is available before the boss
+PASS Real pickup upgrades sword damage by 10 before the boss
+PASS Upgraded sword applies the extra damage to an actual target
+PASS Sword upgrade survives reload without respawning pickup
+PASS Exit cannot be triggered remotely
+PASS Exit prompt is now a real button
+PASS ExitHint has feedback and hit filter
+PASS ExitHint center receives the pointer; first=ExitHint filter=True
+PASS ExitHint rejects pointer outside its own rectangle
+PASS ExitHint visibly changes color on hover
+PASS ExitHint hover does not resize text or button
+PASS ExitHint label fits
+PASS ExitHint leaves hover color after pointer exit
+PASS Clicking exit completes level and hides prompt below victory panel
+PASS ContinueButton has feedback and hit filter
+PASS ContinueButton center receives the pointer; first=ContinueButton filter=True
+PASS ContinueButton rejects pointer outside its own rectangle
+PASS ContinueButton visibly changes color on hover
+PASS ContinueButton hover does not resize text or button
+PASS ContinueButton label fits
+PASS ContinueButton leaves hover color after pointer exit
+PASS MainMenuButton has feedback and hit filter
+PASS MainMenuButton center receives the pointer; first=MainMenuButton filter=True
+PASS MainMenuButton rejects pointer outside its own rectangle
+PASS MainMenuButton visibly changes color on hover
+PASS MainMenuButton hover does not resize text or button
+PASS MainMenuButton label fits
+PASS MainMenuButton leaves hover color after pointer exit
+PASS Victory primary button opens map
+PASS AramaMap has feedback and hit filter
+PASS AramaMap center receives the pointer; first=AramaMap filter=True
+PASS AramaMap rejects pointer outside its own rectangle
+PASS AramaMap visibly changes color on hover
+PASS AramaMap hover does not resize text or button
+PASS AramaMap label fits
+PASS AramaMap leaves hover color after pointer exit
+PASS BatavaMap has feedback and hit filter
+PASS BatavaMap center receives the pointer; first=BatavaMap filter=True
+PASS BatavaMap rejects pointer outside its own rectangle
+PASS BatavaMap visibly changes color on hover
+PASS BatavaMap hover does not resize text or button
+PASS BatavaMap label fits
+PASS BatavaMap leaves hover color after pointer exit
+PASS CTownMap has feedback and hit filter
+PASS CTownMap center receives the pointer; first=CTownMap filter=True
+PASS CTownMap rejects pointer outside its own rectangle
+PASS CTownMap visibly changes color on hover
+PASS CTownMap hover does not resize text or button
+PASS CTownMap label fits
+PASS CTownMap leaves hover color after pointer exit
+PASS BatavaMap map marker and caption share the same action; first=Map marker raycast=True filter=True
+PASS CTownMap map marker and caption share the same action; first=Map marker raycast=True filter=True
+PASS AramaMap map marker and caption share the same action; first=Map marker raycast=True filter=True
+PASS OKButton has feedback and hit filter
+PASS OKButton center receives the pointer; first=OKButton filter=True
+PASS OKButton rejects pointer outside its own rectangle
+PASS OKButton visibly changes color on hover
+PASS OKButton hover does not resize text or button
+PASS OKButton label fits
+PASS OKButton leaves hover color after pointer exit
+PASS MainPlayer has feedback and hit filter
+PASS MainPlayer center receives the pointer; first=MainPlayer filter=True
+PASS MainPlayer rejects pointer outside its own rectangle
+PASS MainPlayer visibly changes color on hover
+PASS MainPlayer hover does not resize text or button
+PASS MainPlayer leaves hover color after pointer exit
+PASS SecretPlayer has feedback and hit filter
+PASS SecretPlayer center receives the pointer; first=SecretPlayer filter=True
+PASS SecretPlayer rejects pointer outside its own rectangle
+PASS SecretPlayer visibly changes color on hover
+PASS SecretPlayer hover does not resize text or button
+PASS SecretPlayer leaves hover color after pointer exit
+PASS ResumeButton has feedback and hit filter
+PASS ResumeButton center receives the pointer; first=ResumeButton filter=True
+PASS ResumeButton rejects pointer outside its own rectangle
+PASS ResumeButton visibly changes color on hover
+PASS ResumeButton hover does not resize text or button
+PASS ResumeButton label fits
+PASS ResumeButton leaves hover color after pointer exit
+PASS SettingsButton has feedback and hit filter
+PASS SettingsButton center receives the pointer; first=SettingsButton filter=True
+PASS SettingsButton rejects pointer outside its own rectangle
+PASS SettingsButton visibly changes color on hover
+PASS SettingsButton hover does not resize text or button
+PASS SettingsButton label fits
+PASS SettingsButton leaves hover color after pointer exit
+PASS MainMenuButton has feedback and hit filter
+PASS MainMenuButton center receives the pointer; first=MainMenuButton filter=True
+PASS MainMenuButton rejects pointer outside its own rectangle
+PASS MainMenuButton visibly changes color on hover
+PASS MainMenuButton hover does not resize text or button
+PASS MainMenuButton label fits
+PASS MainMenuButton leaves hover color after pointer exit
+PASS QuitButton has feedback and hit filter
+PASS QuitButton center receives the pointer; first=QuitButton filter=True
+PASS QuitButton rejects pointer outside its own rectangle
+PASS QuitButton visibly changes color on hover
+PASS QuitButton hover does not resize text or button
+PASS QuitButton label fits
+PASS QuitButton leaves hover color after pointer exit
+PASS YesButton has feedback and hit filter
+PASS YesButton center receives the pointer; first=YesButton filter=True
+PASS YesButton rejects pointer outside its own rectangle
+PASS YesButton visibly changes color on hover
+PASS YesButton hover does not resize text or button
+PASS YesButton label fits
+PASS YesButton leaves hover color after pointer exit
+PASS NoButton has feedback and hit filter
+PASS NoButton center receives the pointer; first=NoButton filter=True
+PASS NoButton rejects pointer outside its own rectangle
+PASS NoButton visibly changes color on hover
+PASS NoButton hover does not resize text or button
+PASS NoButton label fits
+PASS NoButton leaves hover color after pointer exit
+PASS ContinueButton has feedback and hit filter
+PASS ContinueButton center receives the pointer; first=ContinueButton filter=True
+PASS ContinueButton rejects pointer outside its own rectangle
+PASS ContinueButton visibly changes color on hover
+PASS ContinueButton hover does not resize text or button
+PASS ContinueButton label fits
+PASS ContinueButton leaves hover color after pointer exit
+PASS SurrenderButton has feedback and hit filter
+PASS SurrenderButton center receives the pointer; first=SurrenderButton filter=True
+PASS SurrenderButton rejects pointer outside its own rectangle
+PASS SurrenderButton visibly changes color on hover
+PASS SurrenderButton hover does not resize text or button
+PASS SurrenderButton label fits
+PASS SurrenderButton leaves hover color after pointer exit
+PASS ResumeButton has feedback and hit filter
+PASS ResumeButton center receives the pointer; first=ResumeButton filter=True
+PASS ResumeButton rejects pointer outside its own rectangle
+PASS ResumeButton visibly changes color on hover
+PASS ResumeButton hover does not resize text or button
+PASS ResumeButton label fits
+PASS ResumeButton leaves hover color after pointer exit
+PASS SettingsButton has feedback and hit filter
+PASS SettingsButton center receives the pointer; first=SettingsButton filter=True
+PASS SettingsButton rejects pointer outside its own rectangle
+PASS SettingsButton visibly changes color on hover
+PASS SettingsButton hover does not resize text or button
+PASS SettingsButton label fits
+PASS SettingsButton leaves hover color after pointer exit
+PASS MainMenuButton has feedback and hit filter
+PASS MainMenuButton center receives the pointer; first=MainMenuButton filter=True
+PASS MainMenuButton rejects pointer outside its own rectangle
+PASS MainMenuButton visibly changes color on hover
+PASS MainMenuButton hover does not resize text or button
+PASS MainMenuButton label fits
+PASS MainMenuButton leaves hover color after pointer exit
+PASS QuitButton has feedback and hit filter
+PASS QuitButton center receives the pointer; first=QuitButton filter=True
+PASS QuitButton rejects pointer outside its own rectangle
+PASS QuitButton visibly changes color on hover
+PASS QuitButton hover does not resize text or button
+PASS QuitButton label fits
+PASS QuitButton leaves hover color after pointer exit
+PASS YesButton has feedback and hit filter
+PASS YesButton center receives the pointer; first=YesButton filter=True
+PASS YesButton rejects pointer outside its own rectangle
+PASS YesButton visibly changes color on hover
+PASS YesButton hover does not resize text or button
+PASS YesButton label fits
+PASS YesButton leaves hover color after pointer exit
+PASS NoButton has feedback and hit filter
+PASS NoButton center receives the pointer; first=NoButton filter=True
+PASS NoButton rejects pointer outside its own rectangle
+PASS NoButton visibly changes color on hover
+PASS NoButton hover does not resize text or button
+PASS NoButton label fits
+PASS NoButton leaves hover color after pointer exit
+PASS ContinueButton has feedback and hit filter
+PASS ContinueButton center receives the pointer; first=ContinueButton filter=True
+PASS ContinueButton rejects pointer outside its own rectangle
+PASS ContinueButton visibly changes color on hover
+PASS ContinueButton hover does not resize text or button
+PASS ContinueButton label fits
+PASS ContinueButton leaves hover color after pointer exit
+PASS SurrenderButton has feedback and hit filter
+PASS SurrenderButton center receives the pointer; first=SurrenderButton filter=True
+PASS SurrenderButton rejects pointer outside its own rectangle
+PASS SurrenderButton visibly changes color on hover
+PASS SurrenderButton hover does not resize text or button
+PASS SurrenderButton label fits
+PASS SurrenderButton leaves hover color after pointer exit

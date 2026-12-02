@@ -1,0 +1,8 @@
+Menu: world component changes = 
+Traning: world component changes = 
+Arama: world component changes = 
+Batava.unity: unchanged = True
+ChoiseCharacter.unity: unchanged = True
+CTown.unity: unchanged = True
+Load Scene.unity: unchanged = True
+Map.unity: unchanged = True

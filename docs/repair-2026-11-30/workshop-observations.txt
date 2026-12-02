@@ -1,0 +1,48 @@
+GEOMETRY: player immune; enemies removed; fixture starts on existing upper roof after Marshal; no mid-route teleports; speed=5 Vesper=False
+PASS Physical route reaches 103 height 8.4 actual=(102.55, 8.49) grounded=True
+PASS Physical route reaches 108 height 10.2 actual=(107.78, 10.30) grounded=True
+PASS Physical route reaches 112 height 12 actual=(111.96, 12.09) grounded=True
+PASS Physical route reaches 116 height 13.8 actual=(115.97, 13.90) grounded=True
+PASS Physical route reaches 130 height 13.8 actual=(129.60, 13.90) grounded=True
+PASS Counterweight exists
+PASS Heroine freezes counterweight with her own G
+PASS Counterweight actually stops
+PASS Workshop jump toward counterweight
+PASS Physical route reaches 136 height 12.1 actual=(135.94, 13.88) grounded=True
+PASS Jump from counterweight False
+PASS Physical route reaches 145 height 13.8 actual=(144.58, 13.90) grounded=True
+PASS Workshop dial starts False
+PASS Physical route reaches 143 height 13.8 actual=(143.43, 13.90) grounded=True
+PASS Jump back to counterweight False
+PASS Physical route reaches 136 height 12.1 actual=(136.40, 14.27) grounded=True
+PASS Jump back to west gallery False
+PASS Physical route reaches 126 height 13.8 actual=(126.45, 13.90) grounded=True
+PASS Physical route reaches 122 height 13.8 actual=(122.41, 13.90) grounded=True
+PASS Workshop return passage opens after dial False
+PASS Return passage reaches quiet square False
+PASS Full cipher answer sign removed
+PASS Cipher clues split across three markers
+GEOMETRY: player immune; enemies removed; fixture starts on existing upper roof after Marshal; no mid-route teleports; speed=5 Vesper=True
+PASS Physical route reaches 103 height 8.4 actual=(102.55, 8.49) grounded=True
+PASS Physical route reaches 108 height 10.2 actual=(107.78, 10.30) grounded=True
+PASS Physical route reaches 112 height 12 actual=(111.96, 12.09) grounded=True
+PASS Physical route reaches 116 height 13.8 actual=(115.97, 13.90) grounded=True
+PASS Physical route reaches 130 height 13.8 actual=(129.60, 13.90) grounded=True
+PASS Counterweight exists
+PASS Vesper anchors his personal chain to the mechanism
+PASS Personal chain holds the counterweight
+PASS Physical route reaches 136 height 12.1 actual=(136.00, 12.18) grounded=True
+PASS Jump from counterweight True
+PASS Physical route reaches 145 height 13.8 actual=(144.55, 13.90) grounded=True
+PASS Workshop dial starts True
+PASS Physical route reaches 143 height 13.8 actual=(143.42, 13.90) grounded=True
+PASS Jump back to counterweight True
+PASS Physical route reaches 136 height 12.1 actual=(136.06, 12.11) grounded=True
+PASS Jump back to west gallery True
+PASS Physical route reaches 126 height 13.8 actual=(126.42, 13.90) grounded=True
+PASS Physical route reaches 122 height 13.8 actual=(122.40, 13.90) grounded=True
+PASS Workshop return passage opens after dial True
+PASS Return passage reaches quiet square True
+PASS Full cipher answer sign removed
+PASS Cipher clues split across three markers
+PROFILE EXACT RESTORE=True training=True

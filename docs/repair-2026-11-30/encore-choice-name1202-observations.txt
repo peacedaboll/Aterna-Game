@@ -1,0 +1,12 @@
+PASS Locked character remains anonymous and unavailable
+PASS Back returns to menu without choosing a character
+PASS Unlocked character has his visible name
+PASS Character selection displays its Escape navigation
+PASS Returning to menu preserves choice and unlock
+PASS Character card still starts personal training
+FAIL Long stereo epic theme imported: False phase 1
+CHECK ERROR System.Exception: Long stereo epic theme imported: False phase 1
+  at CampaignRepairProbe1130.Check (System.Boolean ok, System.String label) [0x00025] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:78 
+  at CampaignRepairProbe1130+<EncoreChoice>d__56.MoveNext () [0x0032c] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:305 
+  at CampaignRepairProbe1130+<Start>d__25.MoveNext () [0x00602] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:39 
+PROFILE EXACT RESTORE=True secondCycle=True training=True

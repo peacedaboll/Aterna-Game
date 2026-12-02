@@ -1,0 +1,31 @@
+PASS Fresh profile can choose Batava without completing Arama
+PASS Every listed chapter and training is selectable
+PASS CTown opens an honest unfinished preview rather than a silent lock
+PASS Preview returns to the map
+PASS Batava-first entry grants no fake Arama victory or gear
+PASS Batava has a real locally obtainable hook with permanent ownership
+PASS Mechanic can teach healing on a Batava-first run
+PASS All Batava pools use the painted atlas and depth material
+PASS No water pool is represented by a LineRenderer
+PASS Painted water surface advances through animation frames
+PASS Pause freezes water animation
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label
+PASS Inventory text fits visual-ru / Label

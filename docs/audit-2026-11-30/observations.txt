@@ -1,0 +1,33 @@
+Fresh destination=Map
+Map training node=False
+SPAN Traning min=-8 max=108 straight-run-seconds@10=11.6
+POPULATION Traning hostile-health=7 lanterns=0 sprite-renderers=57
+SPAN Arama min=-17.5 max=393.5 straight-run-seconds@10=41.1
+BOSS Arama Mor’Grath — Root Devourer hp=350 armor=1 first-vesper-hit=420 eclipse=3000
+BOSS Arama Mother of Roots — final boss hp=420 armor=0.65 first-vesper-hit=273 eclipse=1950
+POPULATION Arama hostile-health=22 lanterns=10 sprite-renderers=1133
+SPAN Batava min=-8 max=199.5 straight-run-seconds@10=20.8
+BOSS Batava Sluice Warden hp=520 armor=1 first-vesper-hit=420 eclipse=3000
+BOSS Batava Abbot of the Rusted Bell hp=450 armor=0.8 first-vesper-hit=336 eclipse=2400
+BOSS Batava Marsh Ferryman hp=280 armor=0.8 first-vesper-hit=336 eclipse=2400
+BOSS Batava Vesper — Silent Blade hp=1200 armor=1 first-vesper-hit=420 eclipse=3000
+POPULATION Batava hostile-health=17 lanterns=4 sprite-renderers=344
+SPAN CTown min=-10 max=238 straight-run-seconds@10=24.8
+BOSS CTown Bell Marshal hp=300 armor=1 first-vesper-hit=420 eclipse=3000
+BOSS CTown Widow of the Dial hp=640 armor=1 first-vesper-hit=420 eclipse=3000
+POPULATION CTown hostile-health=14 lanterns=3 sprite-renderers=474
+SPAN ZeroHour min=-10 max=344 straight-run-seconds@10=35.4
+BOSS ZeroHour Prototype trial warden 2 hp=620 armor=1 first-vesper-hit=420 eclipse=3000
+BOSS ZeroHour Prototype trial warden 0 hp=420 armor=1 first-vesper-hit=420 eclipse=3000
+BOSS ZeroHour Prototype trial warden 1 hp=520 armor=1 first-vesper-hit=420 eclipse=3000
+POPULATION ZeroHour hostile-health=19 lanterns=3 sprite-renderers=539
+VESPER before approach state=Idle visible=True dialogue=False
+VESPER triggered state=Entrance locked=True dialogue=False
+VESPER after intro state=Windup locked=False dialogue=False
+VESPER MERCY actor=(x:1121.00, y:334.17, width:239.72, height:239.72) panel=(x:410.00, y:220.00, width:1100.00, height:280.00) coverage=69.2 % frame=VesperMotion11
+WALL Heroine same-wall jumps=14 rise=37.58 over3.2s; inputs driven by public API, no teleport after start
+WALL Vesper same-wall jumps=14 rise=37.58 over3.2s; inputs driven by public API, no teleport after start
+CHAIN cast=True launchVy=24 anchor=27.78418 peak=53.52 overshoot=25.73 hasGrappleHook=True
+REAL VESPER MELEE Marshal before=300 after=0 finished=True
+REAL VESPER ECLIPSE Widow before=640 after=0 cast=True finished=True
+PROFILE EXACT RESTORE=True training=True

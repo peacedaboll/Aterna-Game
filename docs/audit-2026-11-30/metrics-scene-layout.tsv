@@ -1,0 +1,97 @@
+Traning	Moss sentinel 16	(16.14, 5.36, 0.00)	HP=60	boss=False
+Traning	Moss sentinel 93	(93.19, 1.16, 0.00)	HP=60	boss=False
+Traning	Moss sentinel 80	(80.16, 1.16, 0.00)	HP=60	boss=False
+Traning	Moss sentinel 87	(87.29, 1.16, 0.00)	HP=60	boss=False
+Traning	Moss sentinel 23	(23.24, 4.36, 0.00)	HP=60	boss=False
+Traning	Moss sentinel 28	(28.22, 1.16, 0.00)	HP=60	boss=False
+Traning	Moss sentinel 74	(74.26, 1.16, 0.00)	HP=60	boss=False
+Arama	LanternWisp	(163.53, -0.10, 0.00)	HP=30	boss=False
+Arama	ThornCrawler	(171.34, -4.41, 0.00)	HP=50	boss=False
+Arama	Heart garden bramble crawler	(282.83, -4.41, 0.00)	HP=50	boss=False
+Arama	Rootways drowned crawler	(176.34, -13.01, 0.00)	HP=50	boss=False
+Arama	LanternWisp	(32.53, 2.50, 0.00)	HP=30	boss=False
+Arama	BrambleBarrier	(166.00, -4.40, 0.00)	HP=50	boss=False
+Arama	ThornCrawler	(39.34, -4.41, 0.00)	HP=50	boss=False
+Arama	LanternWisp	(76.53, 0.40, 0.00)	HP=30	boss=False
+Arama	Rootways garden wisp	(151.53, -9.00, 0.00)	HP=30	boss=False
+Arama	ThornCrawler	(7.84, -4.41, 0.00)	HP=50	boss=False
+Arama	LanternWisp	(128.53, 0.00, 0.00)	HP=30	boss=False
+Arama	ThornCrawler	(36.34, 0.19, 0.00)	HP=50	boss=False
+Arama	Heart garden pollen wisp	(308.53, -1.50, 0.00)	HP=30	boss=False
+Arama	BrambleBarrier	(21.00, -4.40, 0.00)	HP=50	boss=False
+Arama	ThornCrawler	(116.34, -4.41, 0.00)	HP=50	boss=False
+Arama	Node guardian crown	(299.00, 0.64, 0.00)	HP=75	boss=False
+Arama	Mor’Grath — Root Devourer	(201.00, -4.40, 0.00)	HP=350	boss=True
+Arama	Node guardian heart	(321.00, -3.56, 0.00)	HP=75	boss=False
+Arama	Root Guard	(200.79, -11.99, 0.00)	HP=90	boss=False
+Arama	Node guardian west	(277.00, -3.56, 0.00)	HP=75	boss=False
+Arama	Root Guard	(118.79, -12.99, 0.00)	HP=90	boss=False
+Arama	Mother of Roots — final boss	(360.00, -4.40, 0.00)	HP=420	boss=True
+Batava	Sentinel gallery-a	(126.15, 0.71, 0.00)	HP=110	boss=False
+Batava	Sluice Warden	(118.00, -14.00, 0.00)	HP=520	boss=True
+Batava	Sentinel tower-a	(92.15, 0.71, 0.00)	HP=110	boss=False
+Batava	Jumper reed-a	(40.33, 0.71, 0.00)	HP=60	boss=False
+Batava	Expansion Jumper	(100.33, 0.71, 0.00)	HP=100	boss=False
+Batava	Abbot of the Rusted Bell	(163.00, -6.00, 0.00)	HP=450	boss=True
+Batava	Sentinel mine-a	(135.15, 0.71, 0.00)	HP=110	boss=False
+Batava	Unmarked copper resonance 1	(110.97, 5.40, 0.00)	HP=1	boss=False
+Batava	Expansion Sentinel	(120.15, 6.11, 0.00)	HP=100	boss=False
+Batava	Unmarked copper resonance 0	(93.97, 5.40, 0.00)	HP=1	boss=False
+Batava	Jumper dock	(12.33, 0.71, 0.00)	HP=60	boss=False
+Batava	Marsh Ferryman	(72.00, 0.00, 0.00)	HP=280	boss=True
+Batava	Vesper — Silent Blade	(44.00, -30.00, 0.00)	HP=1200	boss=True
+Batava	Jumper tower-upper	(112.33, 6.11, 0.00)	HP=60	boss=False
+Batava	Leech leech-a	(46.00, 2.10, 0.00)	HP=60	boss=False
+Batava	Unmarked copper resonance 2	(124.97, 5.40, 0.00)	HP=1	boss=False
+Batava	Leech leech-b	(118.00, 2.10, 0.00)	HP=60	boss=False
+CTown	Bell Marshal	(75.00, 0.00, 0.00)	HP=300	boss=True
+CTown	Clock watchman rooftop-1	(52.25, 8.51, 0.00)	HP=95	boss=False
+CTown	Clock watchman square-guard	(103.25, 1.37, 0.00)	HP=95	boss=False
+CTown	Clock watchman crypt-1	(125.25, -6.64, 0.00)	HP=95	boss=False
+CTown	Clock watchman market-1	(15.25, 1.37, 0.00)	HP=95	boss=False
+CTown	Widow of the Dial	(196.00, 0.00, 0.00)	HP=640	boss=True
+CTown	Glass moth crypt-moth	(137.00, -2.65, 0.00)	HP=65	boss=False
+CTown	Glass moth market-moth	(47.00, 4.35, 0.00)	HP=65	boss=False
+CTown	Glass moth approach-moth	(171.00, 5.35, 0.00)	HP=65	boss=False
+CTown	Clock watchman departure-guard	(218.25, 1.37, 0.00)	HP=95	boss=False
+CTown	Clock watchman market-2	(26.25, 1.37, 0.00)	HP=95	boss=False
+CTown	Clock watchman crypt-2	(143.25, -6.64, 0.00)	HP=95	boss=False
+CTown	Glass moth roof-moth	(59.00, 11.35, 0.00)	HP=65	boss=False
+CTown	Clock watchman crypt-3	(156.00, -6.64, 0.00)	HP=95	boss=False
+CTown	Rest 	(0.00, 0.00, 0.00)
+CTown	Rest 	(168.00, 0.00, 0.00)
+CTown	Hand 	(144.00, -8.00, 0.00)
+CTown	Chest city.hourglass	(55.00, 11.00, 0.00)
+CTown	Dial roof	(99.00, 7.20, 0.00)
+CTown	Rest 	(94.00, 0.00, 0.00)
+CTown	Hand 	(137.00, -8.00, 0.00)
+CTown	Chest city.silver-thread	(157.00, -8.00, 0.00)
+CTown	Dial crypt	(150.00, -8.00, 0.00)
+CTown	Phase 	(45.00, 7.20, 0.00)
+CTown	Hand 	(130.00, -8.00, 0.00)
+CTown	Dial market	(34.00, 0.00, 0.00)
+CTown	Npc 	(5.00, 0.00, 0.00)
+CTown	Exit 	(229.00, 0.00, 0.00)
+ZeroHour	Clock watchman zero-procession-281	(281.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Glass moth zero-1-2	(129.00, 4.81, 0.00)	HP=65	boss=False
+ZeroHour	Clock watchman zero-1-0	(115.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-1-3	(136.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-0-0	(50.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-procession-263	(263.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-2-0	(180.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-0-3	(71.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Prototype trial warden 2	(222.00, 0.00, 0.00)	HP=620	boss=True
+ZeroHour	Glass moth zero-0-2	(64.00, 4.81, 0.00)	HP=65	boss=False
+ZeroHour	Clock watchman zero-0-1	(57.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-procession-290	(290.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-procession-272	(272.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Glass moth zero-2-2	(194.00, 4.81, 0.00)	HP=65	boss=False
+ZeroHour	Clock watchman zero-2-1	(187.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Clock watchman zero-1-1	(122.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	Prototype trial warden 0	(92.00, 0.00, 0.00)	HP=420	boss=True
+ZeroHour	Prototype trial warden 1	(157.00, 0.00, 0.00)	HP=520	boss=True
+ZeroHour	Clock watchman zero-2-3	(201.25, 1.37, 0.00)	HP=95	boss=False
+ZeroHour	FinalExit 	(339.00, 0.00, 0.00)
+ZeroHour	Rest 	(240.00, 0.00, 0.00)
+ZeroHour	Rest 	(106.00, 0.00, 0.00)
+ZeroHour	Rest 	(0.00, 0.00, 0.00)

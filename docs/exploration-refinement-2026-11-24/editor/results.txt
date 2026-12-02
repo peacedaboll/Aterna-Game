@@ -1,0 +1,32 @@
+PASS Player has twelve connected technique and weapon frames
+PASS Fresh character must discover techniques separately from focus
+PASS Hook changes the held sprite but does not automatically teach cleave
+PASS Moving with the hook uses dedicated armed running frames instead of sliding an idle pose
+PASS Actual island rune pickup unlocks cleave through exploration
+PASS Discovered cleave casts with resource available
+PASS Heavy windup displays its own body pose
+PASS Keeper meeting permanently teaches restoration
+PASS Dialogue page fits Russian 0
+PASS Dialogue page fits Russian 1
+PASS Dialogue page fits Russian 2
+PASS Dialogue page fits English 0
+PASS Dialogue page fits English 1
+PASS Dialogue page fits English 2
+PASS Safe grounded rest begins
+PASS Completed lantern rest replenishes focus for exploration
+PASS Healing needs two focus rather than a full meter
+PASS Healing displays a dedicated kneeling pose instead of a sword stance
+PASS Equipping thornshoot replaces the sword with a held launcher
+PASS Keeper refuge rejects a free protected projectile attack
+PASS Launcher fires normally after leaving the refuge
+PASS Firing selects its own recoil frame
+PASS Underground sanctuary lantern remains usable after the boss
+PASS Rootways replaces surface sky and forest with a vaulted sanctuary backdrop
+PASS Stretched masonry wallpaper no longer covers the underground chambers
+PASS Optional Seed Core vault is initially sealed by physical dry brambles
+PASS Cleave can start on the alcove approach step
+PASS Actual cleave opens and persistently records the exploration passage
+PASS Raised vault has enough headroom for a real jump
+PASS Physical jump through the opened vault reaches the real Seed Core
+PASS Learned techniques and cut brambles survive reload
+PASS Version-two saves retain a cleave already granted by the previous design

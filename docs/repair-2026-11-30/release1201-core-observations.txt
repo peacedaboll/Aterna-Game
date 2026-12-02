@@ -1,0 +1,59 @@
+Release 1201 fixtures: temporary profiles, isolated combat and setup placements. Not a complete manual playthrough.
+PASS Fresh front guard really parries without HP loss
+PASS Held guard spends one point rather than parrying forever
+PASS Three held blocks exhaust the guard
+PASS Next strike breaks exhausted guard and deals real damage
+PASS Rear hit bypasses directional guard
+PASS Real sword hit has finished while recovery drawing remains
+PASS Guard immediately cancels only the finished sword recovery
+PASS Arama has real thornshoot HUD
+PASS Thornshoot growth stays inside its frame
+PASS Real final arena engages 0
+PASS HP really reaches zero without awarding death at phase 1 boss 0
+PASS Next full health bar starts phase 2 boss 0
+PASS Phase health preserves original total budget 0
+PASS Distinct opening pattern for phase 2 boss 0 move=5
+PASS HP really reaches zero without awarding death at phase 2 boss 0
+PASS Next full health bar starts phase 3 boss 0
+PASS Phase health preserves original total budget 0
+PASS Distinct opening pattern for phase 3 boss 0 move=6
+PASS Only third empty bar awards death 0
+PASS Final body disappears 0
+PASS Real final arena engages 1
+PASS HP really reaches zero without awarding death at phase 1 boss 1
+PASS Next full health bar starts phase 2 boss 1
+PASS Phase health preserves original total budget 1
+PASS Distinct opening pattern for phase 2 boss 1 move=7
+PASS HP really reaches zero without awarding death at phase 2 boss 1
+PASS Next full health bar starts phase 3 boss 1
+PASS Phase health preserves original total budget 1
+PASS Distinct opening pattern for phase 3 boss 1 move=8
+PASS Only third empty bar awards death 1
+PASS Final body disappears 1
+PASS Real final arena engages 2
+PASS HP really reaches zero without awarding death at phase 1 boss 2
+PASS Next full health bar starts phase 2 boss 2
+PASS Phase health preserves original total budget 2
+PASS Distinct opening pattern for phase 2 boss 2 move=9
+PASS HP really reaches zero without awarding death at phase 2 boss 2
+PASS Next full health bar starts phase 3 boss 2
+PASS Phase health preserves original total budget 2
+PASS Distinct opening pattern for phase 3 boss 2 move=10
+PASS Only third empty bar awards death 2
+PASS Final body disappears 2
+PASS Real final arena engages 3
+PASS HP really reaches zero without awarding death at phase 1 boss 3
+PASS Next full health bar starts phase 2 boss 3
+PASS Phase health preserves original total budget 3
+PASS Distinct opening pattern for phase 2 boss 3 move=7
+PASS HP really reaches zero without awarding death at phase 2 boss 3
+PASS Next full health bar starts phase 3 boss 3
+PASS Phase health preserves original total budget 3
+PASS Distinct opening pattern for phase 3 boss 3 move=11
+PASS Only third empty bar awards death 3
+PASS Final body disappears 3
+PASS Edition 2 cliffhanger runs before credits
+PASS Final requested credits present verbatim
+PASS Edition 2 credits return to map and release control
+PASS Vesper inventory renders actual statistic cards
+PROFILE EXACT RESTORE=True training=True

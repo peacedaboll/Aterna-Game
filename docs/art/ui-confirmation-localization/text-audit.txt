@@ -1,0 +1,128 @@
+SCENE Assets/Scenes/Arama.unity
+TMP | PauseCanvas/SettingsMenu/Language Label | Язык
+TMP | PauseCanvas/SettingsMenu/Window Label | Оконный режим
+TMP | PauseCanvas/SettingsMenu/Volume Value | 100%
+TMP | PauseCanvas/SettingsMenu/Volume Label | Громкость
+TMP | PauseCanvas/SettingsMenu/Resolution Label | Разрешение
+TMP | PauseCanvas/SettingsMenu/SettingsText | НАСТРОЙКИ
+TMP | PauseCanvas/SettingsMenu/ExitSettings/Label | НАЗАД
+TMP | PauseCanvas/SettingsMenu/LaguageDropdown/Aterna Arrow | v
+TMP | PauseCanvas/SettingsMenu/LaguageDropdown/Template/Viewport/Content/Item/Item Label | 
+TMP | PauseCanvas/SettingsMenu/LaguageDropdown/Label | 
+TMP | PauseCanvas/SettingsMenu/ResolutionDropdown/Aterna Arrow | v
+TMP | PauseCanvas/SettingsMenu/ResolutionDropdown/Template/Viewport/Content/Item/Item Label | 
+TMP | PauseCanvas/SettingsMenu/ResolutionDropdown/Label | 
+TMP | PauseCanvas/ConfirmationPanel/CancelButton/Label | ОТМЕНА
+TMP | PauseCanvas/ConfirmationPanel/NoButton/NoButtonLabel | НЕТ
+TMP | PauseCanvas/ConfirmationPanel/YesButton/YesButtonLabel | ДА
+TMP | PauseCanvas/ConfirmationPanel/ConfirmationPrompt | Сохранить изменения настроек?
+TMP | TabCanvasPlayer/PlayerPanel/Character Title | ПЕРСОНАЖ
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Row 0/Text | 
+TMP | TabCanvasPlayer/StatText | ABILITIES
+TMP | WorldCanvas/CharacterPanel/CharacterInfo | Name:
+TMP | Arama — Moonlit Briarwood/2 / LMB / SPACE | 2 / LMB / SPACE
+TMP | PauseCanvas/ConfirmExitPanel/YesButton/YesButtonLabel | ДА
+TMP | TabCanvasPlayer/PlayerPanel/Close Hint | TAB — закрыть
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/GameOverTitle | ПОРАЖЕНИЕ
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/Defeat Message | Путь ещё не окончен.\nПопробуй снова или вернись в главное меню.
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Row 2/Text | 
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/ContinueButton/ContinueButtonLabel | ПОПРОБОВАТЬ СНОВА
+TMP | PauseCanvas/PauseMenuPanel/QuitButton/QuitButtonLabel | ВЫЙТИ ИЗ ИГРЫ
+TMP | Arama — Moonlit Briarwood/E | E
+TMP | PauseCanvas/ConfirmExitPanel/NoButton/NoButtonLabel | НЕТ
+TMP | PauseCanvas/PauseMenuPanel/SettingsButton/SettingsButtonLabel | НАСТРОЙКИ
+TMP | PauseCanvas/PauseMenuPanel/TitleText | ПАУЗА
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/SurrenderButton/SurrenderButtonLabel | ГЛАВНОЕ МЕНЮ
+TMP | PauseCanvas/PauseMenuPanel/MainMenuButton/MainMenuButtonLabel | ГЛАВНОЕ МЕНЮ
+TMP | TabCanvasPlayer/PlayerPanel/CharackterInfo | 
+TMP | PauseCanvas/PauseMenuPanel/ResumeButton/ResumeButtonLabel | ПРОДОЛЖИТЬ
+TMP | PauseCanvas/SettingsMenu/WindowToggle/Label | Оконный режим
+TMP | NotificationCanvas/NotificationPanel/Notification Message | 
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Title | СНАРЯЖЕНИЕ
+TMP | HealthCanvas/HealthText | 
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Row 1/Text | 
+TMP | PauseCanvas/ConfirmExitPanel/QuestionText | Выйти в главное меню?\nНесохранённый прогресс будет потерян.
+GAMEOVER | GameOverCanvas/GameOverPanel
+BUTTON | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/ContinueButton | RestartGame
+BUTTON | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/SurrenderButton | GoToMainMenu
+SCENE Assets/Scenes/Batava.unity
+SCENE Assets/Scenes/ChoiseCharacter.unity
+TMP | Canvas/ChoiceTitle | ВЫБЕРИ ПЕРСОНАЖА
+SCENE Assets/Scenes/CTown.unity
+SCENE Assets/Scenes/Load Scene.unity
+TMP | Canvas/BackGroundLoading/Text (Legacy) | Загрузка…
+TMP | Canvas/Seconds | 10
+SCENE Assets/Scenes/Map.unity
+TMP | Canvas/Map/CTownMap/CTownText | СИТАУН
+TMP | Canvas/Map/BatavaMap/BatavaText  | БАТАВА
+TMP | Canvas/Map/AramaMap/AramaText | АРАМА
+SCENE Assets/Scenes/Menu.unity
+TMP | CanvasMenu/SettingsMenu/Language Label | Язык
+TMP | CanvasMenu/SettingsMenu/Window Label | Оконный режим
+TMP | CanvasMenu/SettingsMenu/Volume Value | 100%
+TMP | CanvasMenu/SettingsMenu/Volume Label | Громкость
+TMP | CanvasMenu/SettingsMenu/Resolution Label | Разрешение
+TMP | CanvasMenu/SettingsMenu/SettingsText | НАСТРОЙКИ
+TMP | CanvasMenu/SettingsMenu/ExitSettings/Label | НАЗАД
+TMP | CanvasMenu/SettingsMenu/LaguageDropdown/Aterna Arrow | v
+TMP | CanvasMenu/SettingsMenu/LaguageDropdown/Template/Viewport/Content/Item/Item Label | 
+TMP | CanvasMenu/SettingsMenu/LaguageDropdown/Label | 
+TMP | CanvasMenu/SettingsMenu/ResolutionDropdown/Aterna Arrow | v
+TMP | CanvasMenu/SettingsMenu/ResolutionDropdown/Template/Viewport/Content/Item/Item Label | 
+TMP | CanvasMenu/SettingsMenu/ResolutionDropdown/Label | 
+TMP | CanvasMenu/ConfirmationPanel/ConfirmationPrompt | Сохранить изменения настроек?
+TMP | CanvasMenu/ConfirmationPanel/CancelButton/Label | ОТМЕНА
+TMP | CanvasMenu/Menu/StartButton/Label | НОВАЯ ИГРА
+TMP | CanvasMenu/Menu/ExitButton/Label | ВЫХОД
+TMP | CanvasMenu/ConfirmationPanel/YesButton/YesButtonLabel | ДА
+TMP | CanvasMenu/Menu/SettingsButton/Label | НАСТРОЙКИ
+TMP | CanvasMenu/Menu/Aterna Title | ATERNA
+TMP | CanvasMenu/ConfirmationPanel/NoButton/NoButtonLabel | НЕТ
+TMP | CanvasMenu/SettingsMenu/WindowToggle/Label | Оконный режим
+TEXT | CanvasMenu/Menu/MainMenuTitle | ATERNA
+SCENE Assets/Scenes/Traning.unity
+TMP | PauseCanvas/SettingsMenu/Language Label | Язык
+TMP | PauseCanvas/SettingsMenu/Window Label | Оконный режим
+TMP | PauseCanvas/SettingsMenu/Volume Value | 100%
+TMP | PauseCanvas/SettingsMenu/Volume Label | Громкость
+TMP | PauseCanvas/SettingsMenu/Resolution Label | Разрешение
+TMP | PauseCanvas/SettingsMenu/SettingsText | НАСТРОЙКИ
+TMP | PauseCanvas/SettingsMenu/ExitSettings/Label | НАЗАД
+TMP | PauseCanvas/SettingsMenu/LaguageDropdown/Aterna Arrow | v
+TMP | PauseCanvas/SettingsMenu/LaguageDropdown/Template/Viewport/Content/Item/Item Label | 
+TMP | PauseCanvas/SettingsMenu/LaguageDropdown/Label | 
+TMP | PauseCanvas/SettingsMenu/ResolutionDropdown/Aterna Arrow | v
+TMP | PauseCanvas/SettingsMenu/ResolutionDropdown/Template/Viewport/Content/Item/Item Label | 
+TMP | PauseCanvas/SettingsMenu/ResolutionDropdown/Label | 
+TMP | PauseCanvas/ConfirmationPanel/CancelButton/Label | ОТМЕНА
+TMP | PauseCanvas/ConfirmationPanel/NoButton/NoButtonLabel | НЕТ
+TMP | PauseCanvas/ConfirmationPanel/YesButton/YesButtonLabel | ДА
+TMP | PauseCanvas/ConfirmationPanel/ConfirmationPrompt | Сохранить изменения настроек?
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Title | СНАРЯЖЕНИЕ
+TMP | TraningCanvas/TutorialText | 
+TMP | PauseCanvas/ConfirmExitPanel/QuestionText | Выйти в главное меню?\nНесохранённый прогресс будет потерян.
+TMP | PauseCanvas/PauseMenuPanel/QuitButton/QuitButtonLabel | ВЫЙТИ ИЗ ИГРЫ
+TMP | PauseCanvas/PauseMenuPanel/TitleText | ПАУЗА
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/Defeat Message | Путь ещё не окончен.\nПопробуй снова или вернись в главное меню.
+TMP | PauseCanvas/PauseMenuPanel/MainMenuButton/MainMenuButtonLabel | ГЛАВНОЕ МЕНЮ
+TMP | PauseCanvas/ConfirmExitPanel/YesButton/YesButtonLabel | ДА
+TMP | TabCanvasPlayer/PlayerPanel/Character Title | ПЕРСОНАЖ
+TMP | HealthCanvas/HealthText | 
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Row 1/Text | 
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/GameOverTitle | ПОРАЖЕНИЕ
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/ContinueButton/ContinueButtonLabel | ПОПРОБОВАТЬ СНОВА
+TMP | PauseCanvas/PauseMenuPanel/ResumeButton/ResumeButtonLabel | ПРОДОЛЖИТЬ
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Row 2/Text | 
+TMP | TabCanvasPlayer/PlayerPanel/Close Hint | TAB — закрыть
+TMP | PauseCanvas/PauseMenuPanel/SettingsButton/SettingsButtonLabel | НАСТРОЙКИ
+TMP | TabCanvasPlayer/PlayerPanel/CharackterInfo | 
+TMP | TabCanvasPlayer/PlayerPanel/Equipment Row 0/Text | 
+TMP | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/SurrenderButton/SurrenderButtonLabel | ГЛАВНОЕ МЕНЮ
+TMP | PauseCanvas/ConfirmExitPanel/NoButton/NoButtonLabel | НЕТ
+TMP | PauseCanvas/SettingsMenu/WindowToggle/Label | Оконный режим
+TMP | TraningCanvas/NotifactionText | 
+TMP | TraningCanvas/Training Objective | 
+TMP | NotificationCanvas/NotificationPanel/Notification Message | 
+GAMEOVER | GameOverCanvas/GameOverPanel
+BUTTON | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/SurrenderButton | GoToMainMenu
+BUTTON | GameOverCanvas/GameOverPanel/Aterna Defeat Frame/ContinueButton | RestartGame

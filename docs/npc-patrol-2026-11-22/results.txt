@@ -1,0 +1,61 @@
+PASS Arama contains all expected regular enemies: 13
+PASS Arama ThornCrawler @ (8.06, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (8.06, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (32.87, 2.50, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (32.87, 2.50, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (36.56, 0.19, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (36.56, 0.19, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (39.56, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (39.56, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (76.87, 0.40, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (76.87, 0.40, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (116.56, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (116.56, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama Root Guard @ (118.65, -12.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.97, late=1.96, reversals=2
+PASS Arama Root Guard @ (118.65, -12.99, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (128.87, 0.00, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (128.87, 0.00, 0.00) stays on its traversable ground/flight lane
+PASS Arama Rootways garden wisp @ (151.87, -9.00, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama Rootways garden wisp @ (151.87, -9.00, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (163.87, -0.10, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (163.87, -0.10, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (171.56, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (171.56, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama Rootways drowned crawler @ (176.56, -13.01, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama Rootways drowned crawler @ (176.56, -13.01, 0.00) stays on its traversable ground/flight lane
+PASS Arama Root Guard @ (200.65, -11.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.01, late=2.04, reversals=2
+PASS Arama Root Guard @ (200.65, -11.99, 0.00) stays on its traversable ground/flight lane
+PASS Arama pause freezes every NPC
+PASS Traning contains all expected regular enemies: 10
+PASS Traning Enemy @ (-5.30, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy @ (-5.30, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (1) @ (-2.52, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (1) @ (-2.52, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (2) @ (4.72, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (2) @ (4.72, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (3) @ (8.29, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (3) @ (8.29, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (4) @ (13.38, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (4) @ (13.38, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (5) @ (19.57, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (5) @ (19.57, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (6) @ (24.12, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (6) @ (24.12, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (7) @ (29.13, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (7) @ (29.13, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (8) @ (38.70, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.61, late=3.61, reversals=8
+PASS Traning Enemy (8) @ (38.70, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning Enemy (9) @ (44.08, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=2.51, late=2.51, reversals=12
+PASS Traning Enemy (9) @ (44.08, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning pause freezes every NPC
+PASS ThornCrawler(Clone) leaves its patrol to pursue a visible player
+PASS ThornCrawler(Clone) deals its configured damage at actual collider contact
+PASS ThornCrawler(Clone) resumes its home patrol after losing the player
+PASS ThornCrawler(Clone) approaches a visible target but stops before the platform edge
+PASS LanternWisp(Clone) leaves its patrol to pursue a visible player
+PASS LanternWisp(Clone) deals its configured damage at actual collider contact
+PASS LanternWisp(Clone) resumes its home patrol after losing the player
+PASS Enemy(Clone) leaves its patrol to pursue a visible player
+PASS Enemy(Clone) deals its configured damage at actual collider contact
+PASS Enemy(Clone) resumes its home patrol after losing the player
+PASS Enemy(Clone) approaches a visible target but stops before the platform edge

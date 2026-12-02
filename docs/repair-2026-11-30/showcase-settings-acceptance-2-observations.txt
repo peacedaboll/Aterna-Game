@@ -1,0 +1,11 @@
+PASS Difficulty really persists and reloads
+PASS Real Trial setting starts heroine at 5/5 after scene load
+PASS Changing settings cannot alter a running chapter
+PASS Next chapter entry really applies Easy at 10/10
+PASS Real Normal setting starts Vesper at 50/50
+PASS Trial flank fixture has a real floor
+PASS Trial warning produces a real flank of 3–4 foes; count=3
+PASS Difficulty options really follow English language
+PASS Trial warning remains visible at 4:3
+SETTINGS EXACT RESTORE=True
+PROFILE EXACT RESTORE=True training=True

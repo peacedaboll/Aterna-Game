@@ -1,0 +1,8 @@
+PASS Isolated КОЛОКОЛЬНЫЙ МАРШАЛ duel uses unupgraded 10 HP heroine
+MEASURE КОЛОКОЛЬНЫЙ МАРШАЛ duration=19.6 hp=10 boss=0 parries=2 attacks=6
+PASS Unupgraded heroine wins КОЛОКОЛЬНЫЙ МАРШАЛ using real melee, guard and movement; no immunity or mid-fight teleports
+PASS Isolated ВДОВА ЦИФЕРБЛАТА duel uses unupgraded 10 HP heroine
+MEASURE ВДОВА ЦИФЕРБЛАТА duration=46.5 hp=10 boss=0 parries=4 attacks=14
+PASS Unupgraded heroine wins ВДОВА ЦИФЕРБЛАТА using real melee, guard and movement; no immunity or mid-fight teleports
+PASS No runtime exceptions
+PASS Exact original profile restored

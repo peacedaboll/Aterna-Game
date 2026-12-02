@@ -1,0 +1,10 @@
+FAIL Second frontal combo slash preserves the committed attack direction
+PASS Vesper uses the authored wall rebound frame in battle
+PASS Wall rebound drawing faces away from the wall
+PASS Personal eclipse starts for effect validation
+PASS Eclipse has its own visible windup instead of the heroine effect
+PASS Taking damage cancels the personal eclipse effect
+PASS Released eclipse shock ring remains visible after its damage is dealt
+PASS Eclipse effect cleans up after completion
+PASS No runtime exceptions
+PASS Exact original profile restored

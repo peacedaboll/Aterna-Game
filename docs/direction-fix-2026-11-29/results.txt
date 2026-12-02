@@ -1,0 +1,12 @@
+PASS Movement facing follows input after an external turn: -1 -> -1
+PASS Movement facing follows input after an external turn: -1 -> 1
+PASS Movement facing follows input after an external turn: 1 -> -1
+PASS Movement facing follows input after an external turn: 1 -> 1
+PASS Rebound moves and faces away from wall -1
+PASS Rebound strength is reduced on wall -1
+PASS Opposite input turns correctly after rebound -1
+PASS Rebound moves and faces away from wall 1
+PASS Rebound strength is reduced on wall 1
+PASS Opposite input turns correctly after rebound 1
+PASS No runtime exceptions
+PASS Exact original profile restored

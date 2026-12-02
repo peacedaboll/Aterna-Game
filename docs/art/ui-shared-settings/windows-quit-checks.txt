@@ -1,0 +1,3 @@
+PASS: quit button closed application in Arama
+PASS: quit button closed application in Menu
+PASS: quit button closed application in Traning

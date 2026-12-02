@@ -1,0 +1,8 @@
+Assets/Scenes/Menu.unity: 
+Assets/Scenes/ChoiseCharacter.unity: 
+Assets/Scenes/Traning.unity: 
+Assets/Scenes/Map.unity: 
+Assets/Scenes/Load Scene.unity: 
+Assets/Scenes/Arama.unity: Assets/Prefabs/Arama/ThornCrawler.prefab, Assets/Prefabs/Arama/LanternWisp.prefab, Assets/Scripts/Arama/AramaBoss.cs
+Assets/Scenes/Batava.unity: 
+Assets/Scenes/CTown.unity: 

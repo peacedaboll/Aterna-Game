@@ -1,0 +1,6 @@
+PASS Windows64 build: Succeeded errors=0
+PASS Native player displayed Menu with the new background
+PASS Exit confirmation accepted through native mouse input
+PASS Player closed normally
+PASS No exception/error/crash lines in player startup and shutdown log
+NOTE Startup/menu/exit smoke only; no continuous campaign completion in this player run.

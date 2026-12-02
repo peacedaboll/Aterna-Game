@@ -1,0 +1,137 @@
+PASS — 2022.3.62f1 — Windows Development Player
+PASS Boss has 350 HP; one original Arama scene
+PASS Exit cannot complete level before boss defeat
+PASS Real physics jump clears first gap
+PASS Jump does not move background vertically
+PASS Actual checkpoint trigger saves checkpoint
+PASS Actual pickup trigger unlocks and persists hook
+PASS Existing hunter cache also persists through its actual trigger
+PASS Thornshoot replaces saved Gun slot with three charges
+PASS Every enemy has exactly one damage reaction
+PASS Text fits: Label at 1920x1080
+PASS Text stays on screen: Label
+PASS Text fits: Label at 1280x960
+PASS Text stays on screen: Label
+PASS Held branch is not mirrored by player facing
+PASS A click-sized action fires a thorn seed
+PASS Rapid repeat is blocked by shot cooldown
+PASS Swept thorn seed hits real crawler once for 15 damage
+PASS Crawler performs hit reaction
+PASS Damage animation preserves collider size
+PASS Hit reaction recovers without changing collider
+PASS Second seed fires
+PASS Third seed fires
+PASS Empty weapon cannot fire a fourth seed
+PASS Pause freezes seed regeneration
+PASS Seed regrows automatically
+PASS Regrown charge can fire
+PASS Enemy death still destroys its GameObject
+PASS Pause blocks firing even with a regrown charge
+PASS Seed fires toward wisp
+PASS Seed hits trigger-based wisp and animates damage
+PASS Progress reload reads saved JSON
+PASS Death opens actual Game Over panel
+PASS Scene reload restores inventory, checkpoint, shortcut
+PASS Collected hook does not respawn
+PASS Arena activates encounter and boss HUD
+PASS Retreat resets boss without saving false victory
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss performs root strike and shockwave
+PASS Boss attacks damage actual player
+PASS Real sword overlap removes configured damage exactly once (30); HP before=350, after=320
+PASS Boss flashes red only after damage
+PASS Boss returns to neutral after hit flash
+PASS Boss death saves defeat and opens victory panel, not level completion
+PASS Boss defeat opens eastern seal
+PASS Victory panel is localized in Russian
+PASS Open victory panel switches to English
+PASS Text fits: Title at 1600x900
+PASS Text stays on screen: Title
+PASS Text fits: Description at 1600x900
+PASS Text stays on screen: Description
+PASS Text fits: Label at 1600x900
+PASS Text stays on screen: Label
+PASS Text fits: Label at 1600x900
+PASS Text stays on screen: Label
+PASS Text fits: Title at 1280x960
+PASS Text stays on screen: Title
+PASS Text fits: Description at 1280x960
+PASS Text stays on screen: Description
+PASS Text fits: Label at 1280x960
+PASS Text stays on screen: Label
+PASS Text fits: Label at 1280x960
+PASS Text stays on screen: Label
+PASS Continue button resumes exploration
+PASS Actual jump reaches new upper branch
+PASS Upper optional cache saves immediately
+PASS Text fits: CharackterInfo at 1600x900
+PASS Text stays on screen: CharackterInfo
+PASS Text fits: Character Title at 1600x900
+PASS Text stays on screen: Character Title
+PASS Text fits: Equipment Title at 1600x900
+PASS Text stays on screen: Equipment Title
+PASS Text fits: Text at 1600x900
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1600x900
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1600x900
+PASS Text stays on screen: Text
+PASS Text fits: Close Hint at 1600x900
+PASS Text stays on screen: Close Hint
+PASS Character panel displays collected seal
+PASS Exit displays localized E prompt when nearby
+PASS Forest exit records level completion
+PASS World-map button displays persistent completed badge
+PASS Completed Arama click opens message and stays on map
+PASS Completed message uses English
+PASS Completed message uses Russian
+PASS Text fits: Title at 1280x960
+PASS Text stays on screen: Title
+PASS Text fits: Description at 1280x960
+PASS Text stays on screen: Description
+PASS Text fits: Label at 1280x960
+PASS Text stays on screen: Label
+PASS Saved defeated boss does not restart after scene reload
+PASS Items and completion survive cache and scene reload
+PASS Thornshoot fires at legacy wall fixture
+PASS Thorn seed preserves legacy DestructibleWall behavior
+PASS Training without a ranged weapon has no orphan charge HUD

@@ -1,0 +1,6 @@
+PASS Windows x64 release build: Succeeded errors=0 (BuildOptions.None).
+PASS Native menu rendered without a Development Build banner.
+PASS Play on a fresh standalone profile opened initial character selection; no character was selected.
+PASS Test player closed normally; Unity returned to saved Menu in edit mode.
+PASS No Exception, NullReference, MissingReference, error CS or Crash entries found in this smoke run Player.log.
+NOTE This was a native startup smoke test, not a full standalone campaign playthrough.

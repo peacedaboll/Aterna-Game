@@ -1,0 +1,2 @@
+PASS: two shared transparent sliced sprites; 20 native UI prefabs; RU/EN glyphs present; label bounds checked.
+No localization engine or callbacks connected. No original scene opened or saved. Pause SettingsButton excluded.

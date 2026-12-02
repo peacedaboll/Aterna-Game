@@ -1,0 +1,6 @@
+QUIT EVENT
+route=Executed
+credits=True
+title=True
+threat=True
+elapsedAfterCreditsStart=48.81431

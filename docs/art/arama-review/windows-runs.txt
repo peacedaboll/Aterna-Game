@@ -1,0 +1,9 @@
+PASS revision exit=0
+PASS combat exit=0
+PASS ui exit=0
+PASS navigation exit=0
+PASS save-seed exit=0
+PASS save-read exit=0
+PASS quit-menu exit=0
+PASS quit-traning exit=0
+PASS quit-arama exit=0

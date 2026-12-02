@@ -1,0 +1,25 @@
+EXTRAS: temporary item grants, setup teleports, isolated targets; mechanics verification, not a completion run.
+PASS Easy adds safe refuges in CTown; count=6
+PASS Heroine Z starts thorn fan
+PASS Three real thorn seeds hit for 45 total and consume one focus
+PASS Heroine uses unified guard animation
+PASS Unified drawing keeps physical wall jump
+PASS Heroine uses native wall-jump state
+PASS Vesper Z starts his own rift
+PASS Rift hits a real foe and spends onslaught
+PASS Vesper cannot use heroine thorn fan
+PASS Actual Trial cache collected showcase.thorn-arm Vesper=False
+PASS Actual Trial cache collected showcase.copper-arm Vesper=False
+PASS Trial armory respects own character equipment
+PASS Spear belongs only to heroine
+PASS Spear and unified guard coexist
+PASS Actual Trial cache collected showcase.thorn-arm Vesper=True
+PASS Actual Trial cache collected showcase.copper-arm Vesper=True
+PASS Trial armory respects own character equipment
+PASS Spear belongs only to heroine
+PASS Trial boss blocks ordinary sword outside recovery
+PASS Trial boss evades a projectile
+PASS First glaive hit meets guard
+PASS Second glaive hit meets guard
+PASS Third glaive hit breaks guard
+PROFILE EXACT RESTORE=True training=True

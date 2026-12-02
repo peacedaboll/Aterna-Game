@@ -1,0 +1,27 @@
+PASS Marshal targets and hits a stationary player on the upper roof
+PASS Can deliberately drop through the roof during a sealed battle
+PASS Drop-through reaches the lower arena without teleporting
+PASS First right-wall rebound False
+PASS Opposite wall permits rebound before landing False at=(-202.65, 25.18)
+PASS Fixture landed False
+PASS Landing rearms the same wall False
+PASS First right-wall rebound True
+PASS Opposite wall permits rebound before landing True at=(-202.65, 25.18)
+PASS Fixture landed True
+PASS Landing rearms the same wall True
+PASS Intro holds neutral cinematic control
+PASS Dialogue does not select the capture animation
+PASS Disabling encounter releases cinematic state
+PASS Death during intro resets encounter and its lock
+STORY hidden before approach=True
+STORY dialogue=True locked=True visible=True
+STORY combat released=True
+CHOICE visible=True locked=True state=Defeated
+RESOLVE spare=False first=True duplicate=False released=True hidden=True saved=True
+STORY hidden before approach=True
+STORY dialogue=True locked=True visible=True
+STORY combat released=True
+CHOICE visible=True locked=True state=Defeated
+RESOLVE spare=True first=True duplicate=False released=True hidden=True saved=True
+PASS Personal inventory opens
+PROFILE EXACT RESTORE=True training=True

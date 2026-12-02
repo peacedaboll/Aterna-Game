@@ -1,0 +1,17 @@
+PASS Menu Start opens character selection
+INCOMPLETE Character selection / SecretPlayer: no assigned action; scene remains ChoiseCharacter
+PASS Main character button opens Traning
+PASS Traning Resume button resumes gameplay
+PASS Traning Main Menu opens confirmation
+PASS Traning No returns to pause
+PASS Traning Yes returns to Menu
+PASS Arama Resume button resumes gameplay
+PASS Arama Main Menu opens confirmation
+PASS Arama No returns to pause
+PASS Arama Yes returns to Menu
+INCOMPLETE Map / BatavaMap: no assigned action; scene remains Map
+INCOMPLETE Map / CTownMap: no assigned action; scene remains Map
+PASS Arama map button opens loading scene
+PASS Loading countdown enters actual Arama
+PASS Boss victory Main Menu button routes correctly
+PASS Level completion Main Menu button routes correctly

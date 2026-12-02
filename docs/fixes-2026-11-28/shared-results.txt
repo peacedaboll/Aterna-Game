@@ -1,0 +1,61 @@
+PASS Fresh profile can choose Batava without completing Arama
+PASS Every listed chapter and training is selectable
+PASS CTown opens an honest unfinished preview rather than a silent lock
+PASS Preview returns to the map
+PASS Batava-first entry grants no fake Arama victory or gear
+PASS Batava has a real locally obtainable hook with permanent ownership
+PASS Mechanic can teach healing on a Batava-first run
+PASS All Batava pools use the painted atlas and depth material
+PASS No water pool is represented by a LineRenderer
+PASS Painted water surface advances through animation frames
+PASS Pause freezes water animation
+PASS Four distinct collapse frames: Sentinel
+PASS Collapse displays a death frame with contact disabled: Sentinel
+PASS Four distinct collapse frames: Jumper
+PASS Collapse displays a death frame with contact disabled: Jumper
+PASS Ordinary enemy deaths leave no silhouette
+PASS Batava-first traversal has no unearned double jump
+PASS Independent route jump starts at 28
+PASS Single jump reaches 33 without an Arama movement reward
+PASS Independent route jump starts at 33
+PASS Single jump reaches 40 without an Arama movement reward
+PASS Independent route jump starts at 47
+PASS Single jump reaches 54 without an Arama movement reward
+PASS Training hook is a real persistent item
+PASS Learned training healing persists
+PASS Training crossing uses the actual hook
+PASS Course completion demonstrates its learned cleave
+PASS Actual completed training exit records completion
+PASS Completion keeps learned skills and optional health reward
+PASS Training completion does not mark other levels complete
+PASS Next chapter restores learned gear, healing and maximum health
+PASS Generic weapon unlock persists ownership, not only current selection
+PASS First pump activates on an independent Batava run
+PASS Ferryman has a native animation controller
+PASS Ferryman preparation uses its native windup clip
+PASS Long melee range is represented by a travelling water wave
+PASS Water attack travels across its visible range
+PASS Pause freezes the travelling attack
+PASS Pause freezes native boss animation
+PASS Boss death plays a collapse clip and immediately disables contact
+PASS Ferryman death leaves no standing silhouette
+PASS Independent route jump starts at 81
+PASS Single jump reaches 85 without an Arama movement reward
+PASS Independent route jump starts at 85
+PASS Single jump reaches 89 without an Arama movement reward
+PASS Independent route jump starts at 89
+PASS Single jump reaches 95 without an Arama movement reward
+PASS Chapter route pulls the actual heavy valve
+PASS Upper pump keeps independent chapter progression
+PASS All pumps can be completed without Arama victory
+PASS Spear reward is acquired in the chosen chapter
+PASS Abbot enters its later tidal pattern
+PASS Abbot wave uses painted animated assets rather than a line
+PASS Abbot native death removes its silhouette
+PASS True Batava exit records the completed selected level
+PASS Batava completion is independent of Arama and remains saved
+PASS Returning to Arama retains earned weapons and Batava reward support
+PASS Inventory retains the spear and Dive in another chapter
+PASS Revisiting training keeps the same earned loadout
+PASS Scene changes preserve each chapter completion separately
+NOTE Isolated API/physics regression with profile restoration, not a full manual balanced playthrough.

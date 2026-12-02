@@ -1,0 +1,23 @@
+CORE CHECK: public API, setup teleports only; player immune to isolate mechanics; movement uses loaded MoveSpeed. Not a completion playthrough.
+PHYSICS walk=5 jump=7 Heroine gravityScale=1 gravity=(0.00, -9.81)
+NORMAL JUMP False tap=False started=True rise=2.43
+NORMAL JUMP False tap=True started=True rise=1.08
+WALL Heroine same-wall jumps=1 rise=1.08 over3.2s; simulated KeyUp cut=True; public API, no teleport after start
+PHYSICS walk=5 jump=7 Vesper gravityScale=1 gravity=(0.00, -9.81)
+NORMAL JUMP True tap=False started=True rise=2.43
+NORMAL JUMP True tap=True started=True rise=1.08
+WALL Vesper same-wall jumps=1 rise=1.08 over3.2s; simulated KeyUp cut=True; public API, no teleport after start
+CHAIN cast=True launchVy=3 anchor=27.78418 peak=26.81 overshoot=-0.97 hasGrappleHook=False
+REAL VESPER MELEE Marshal before=300 after=274.8 finished=False
+REAL VESPER ECLIPSE Widow before=640 after=480 cast=True finished=False
+STORY hidden before approach=True
+STORY dialogue=True locked=True visible=True
+STORY combat released=True
+CHOICE visible=True locked=True state=Defeated
+RESOLVE spare=False first=True duplicate=False released=True hidden=True saved=True
+STORY hidden before approach=True
+STORY dialogue=True locked=True visible=True
+STORY combat released=True
+CHOICE visible=True locked=True state=Defeated
+RESOLVE spare=True first=True duplicate=False released=True hidden=True saved=True
+PROFILE EXACT RESTORE=True training=True

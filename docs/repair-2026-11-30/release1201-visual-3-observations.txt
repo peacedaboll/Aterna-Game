@@ -1,0 +1,3 @@
+Visual samples use setup placements and immune player. Gallery checks imported sprite rectangles, not a completion run.
+PASS Hero animation library retains all imported states and sprite references; unique=89
+PROFILE EXACT RESTORE=True training=True

@@ -1,0 +1,5 @@
+PASS Duel uses unupgraded 10 HP heroine with no progression items
+MEASURE duel seconds=85.1 health=2 boss=0 parries=3 attacks=25
+PASS Unupgraded heroine wins using real attacks, parries and movement without immunity or mid-fight teleports
+PASS No runtime exceptions
+PASS Exact original profile restored

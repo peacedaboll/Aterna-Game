@@ -1,0 +1,117 @@
+PASS Generated parallax tree has ground at its painted roots: camera=-7 tree=5.433762 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=-7 tree=30.08691 foot=0.09999979
+PASS Generated parallax tree has ground at its painted roots: camera=-7 tree=55.10816 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=25 tree=-8.346116 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=25 tree=16.67514 foot=-1.500001
+PASS Generated parallax tree has ground at its painted roots: camera=25 tree=41.32829 foot=0.09999979
+PASS Generated parallax tree has ground at its painted roots: camera=25 tree=66.34953 foot=-6.300001
+PASS Generated parallax tree has ground at its painted roots: camera=88 tree=38.67593 foot=0.09999979
+PASS Generated parallax tree has ground at its painted roots: camera=88 tree=63.32907 foot=-7.400001
+PASS Generated parallax tree has ground at its painted roots: camera=88 tree=88.35033 foot=-6.1
+PASS Generated parallax tree has ground at its painted roots: camera=88 tree=113.0035 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=88 tree=138.0247 foot=-3.800001
+PASS Generated parallax tree has ground at its painted roots: camera=151 tree=110.4004 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=151 tree=135.0535 foot=-6.1
+PASS Generated parallax tree has ground at its painted roots: camera=151 tree=160.0748 foot=-3
+PASS Generated parallax tree has ground at its painted roots: camera=151 tree=184.7279 foot=-3
+PASS Generated parallax tree has ground at its painted roots: camera=151 tree=209.7492 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=218 tree=158.5024 foot=-3
+PASS Generated parallax tree has ground at its painted roots: camera=218 tree=183.5236 foot=-3
+PASS Generated parallax tree has ground at its painted roots: camera=218 tree=208.1768 foot=-3
+PASS Generated parallax tree has ground at its painted roots: camera=218 tree=233.198 foot=0.09999979
+PASS Generated parallax tree has ground at its painted roots: camera=218 tree=257.8512 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=300 tree=261.6898 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=300 tree=286.3429 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=300 tree=311.3642 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=300 tree=336.0173 foot=-4.5
+PASS Generated parallax tree has ground at its painted roots: camera=300 tree=361.0386 foot=-4.5
+STORY loaded scene=ZeroHour ending=True unlocked=True boss=True
+PASS Authored ending component exists
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Vesper friend dialogue has no contradictory murder line
+PASS Full Vesper dialogue animates and reaches credits
+PASS Special friend scene starts after authored credits delay
+PASS E cannot dismiss an unfinished special scene
+PASS Special ending finishes and unlocks second cycle
+PROFILE EXACT RESTORE=True secondCycle=True training=True

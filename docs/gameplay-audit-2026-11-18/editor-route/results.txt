@@ -1,0 +1,44 @@
+PASS 2022.3.62f1
+PASS Fresh game cannot equip an uncollected hook
+PASS First gap starts with the same grounded jump action as Space
+PASS Ordinary jump clears first gap without hook
+PASS Hook pickup is present and visible on fresh Arama save
+PASS Actual pickup trigger unlocks and saves hook
+PASS Hook pickup shows fitting instructions for equip, attach and release
+PASS Shared number-2 action equips collected hook after switching to sword
+PASS Next anchor is visible and mouse-clickable at x=64.5
+PASS Hook catches real trigger anchor at x=64.5; enabled=True; selected=GrappleHook; owned=True; locked=False; queries=True; target=(64.50, 2.50, 0.00)
+PASS Real pull reaches anchor and restores gravity at x=64.5
+PASS Next anchor is visible and mouse-clickable at x=70
+PASS Hook catches real trigger anchor at x=70; enabled=True; selected=GrappleHook; owned=True; locked=False; queries=True; target=(70.00, 2.90, 0.00)
+PASS Real pull reaches anchor and restores gravity at x=70
+PASS Two real grapples cross the first ravine and land on root island
+PASS Pause blocks grapple firing and equipment changes
+PASS Pause freezes real traversal physics
+PASS Player can walk across root island to next grapple launch point
+PASS Next anchor is visible and mouse-clickable at x=84.5
+PASS Hook catches real trigger anchor at x=84.5; enabled=True; selected=GrappleHook; owned=True; locked=False; queries=True; target=(84.50, 2.80, 0.00)
+PASS Real pull reaches anchor and restores gravity at x=84.5
+PASS Next anchor is visible and mouse-clickable at x=89.5
+PASS Hook catches real trigger anchor at x=89.5; enabled=True; selected=GrappleHook; owned=True; locked=False; queries=True; target=(89.50, 2.70, 0.00)
+PASS Real pull reaches anchor and restores gravity at x=89.5
+PASS Two more real grapples cross second ravine to far landing
+PASS Next anchor is visible and mouse-clickable at x=140
+PASS Hook catches real trigger anchor at x=140; enabled=True; selected=GrappleHook; owned=True; locked=False; queries=True; target=(140.00, 2.30, 0.00)
+PASS Real pull reaches anchor and restores gravity at x=140
+PASS Next anchor is visible and mouse-clickable at x=150
+PASS Hook catches real trigger anchor at x=150; enabled=True; selected=GrappleHook; owned=True; locked=False; queries=True; target=(150.00, 2.30, 0.00)
+PASS Real pull reaches anchor and restores gravity at x=150
+PASS Last crumbling platform provides a valid jump before collapsing
+PASS Grapples and grounded jump cross crumbling bridge to stable Bellwood bank
+PASS Hook can be fired again after completing route
+PASS Sword selection works during a pull
+PASS Switching equipment cancels pull and restores gravity
+PASS Boss remains ungrappleable even on the anchor layer
+PASS Scene restart restores collected hook and number-2 selection
+PASS Saved hook stays in inventory while its collected pickup stays hidden
+PASS In-level progress reset restarts at entrance with visible hook and consistent fresh inventory
+PASS Pausing closes character panel so it cannot cover pause controls
+PASS Player death closes character panel before Game Over
+PASS Training cannot be skipped by L while paused
+PASS Unpaused training skip loads usable world map

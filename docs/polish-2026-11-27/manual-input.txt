@@ -1,0 +1,7 @@
+Alpha4 | inventory=False map=False spear=True animation=SpearIdle focus=3 hp=8
+R | inventory=False map=False spear=True animation=SpearHeavy focus=2 hp=8
+Q | inventory=False map=False spear=True animation=Heal focus=0 hp=8
+Tab | inventory=True map=False spear=True animation=SpearIdle focus=0 hp=10
+Tab | inventory=False map=False spear=True animation=SpearIdle focus=0 hp=10
+M | inventory=False map=True spear=True animation=SpearIdle focus=0 hp=10
+Escape | inventory=False map=False spear=True animation=SpearIdle focus=0 hp=10

@@ -1,0 +1,1 @@
+PASS actual Traning quit button closes player

@@ -1,0 +1,3 @@
+PASS: rebuilt Assets/Scenes/Arama.unity
+24 solid platforms; 9 enemies; 16 trap/obstacle instances.
+One boss; 6 checkpoints; grappling relic; optional gun cache; upper shortcut. HP values and ending not implemented.

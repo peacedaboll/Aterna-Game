@@ -1,0 +1,9 @@
+PASS Warden prepares the committed left-facing attack
+PASS Moving behind the Warden does not reverse the announced attack drawing
+PASS Vesper prepares the committed left-facing attack
+PASS Vesper does not visually retarget an attack after its warning
+PASS Vesper painted feet align with the physical body instead of transparent frame padding
+PASS Vesper retains the earned ranged weapon
+PASS Vesper's casting pose faces the actual shot rather than the movement direction
+PASS Original profile restored after verification
+PASS No runtime exceptions during this scenario

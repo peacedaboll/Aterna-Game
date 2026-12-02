@@ -1,0 +1,29 @@
+PASS Initial rebound works; Vesper=False
+PASS Cannot stack impulses in the same contact; Vesper=False
+PASS Rebound keeps ordinary jump impulse; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+PASS Repeat rebound occurs before landing; Vesper=False
+Same-wall airborne rebounds=9; Vesper=False. Only initial setup teleport; ordinary speed, no mid-test repositioning.
+PASS Returning to the same wall rearms multiple rebounds; Vesper=False
+PASS Opposite-wall rebound still works; Vesper=False
+PASS Initial rebound works; Vesper=True
+PASS Cannot stack impulses in the same contact; Vesper=True
+PASS Rebound keeps ordinary jump impulse; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+PASS Repeat rebound occurs before landing; Vesper=True
+Same-wall airborne rebounds=9; Vesper=True. Only initial setup teleport; ordinary speed, no mid-test repositioning.
+PASS Returning to the same wall rearms multiple rebounds; Vesper=True
+PASS Opposite-wall rebound still works; Vesper=True
+PROFILE EXACT RESTORE=True training=True

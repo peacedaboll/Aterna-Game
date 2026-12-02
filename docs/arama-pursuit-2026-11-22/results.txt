@@ -1,0 +1,9 @@
+PASS Crawler reaches and damages a touching player once after its windup (10 -> 9)
+PASS Crawler waits below an elevated aligned target without left/right oscillation
+PASS Crawler cannot bite a player out of vertical reach
+PASS Boss advances during recovery within its four-unit leash
+PASS Boss remains stationary during its attack tell
+PASS Normal ground slam takes two HP from full health, without an instant kill
+PASS Enraged slam takes three HP from full health without an instant kill
+PASS An enraged three-HP slam is lethal at two remaining HP
+PASS One sustained body overlap does not escalate to repeated four/six-HP offences

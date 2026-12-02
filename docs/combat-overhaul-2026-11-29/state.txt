@@ -1,0 +1,12 @@
+Sentinel gallery-a (126.00, 0.70, 0.00)
+Sentinel tower-a (92.00, 0.70, 0.00)
+Jumper reed-a (40.00, 0.70, 0.00)
+Expansion Jumper (100.00, 0.70, 0.00)
+Sentinel mine-a (135.00, 0.70, 0.00)
+Expansion Sentinel (120.00, 6.10, 0.00)
+Jumper dock (12.00, 0.70, 0.00)
+Jumper tower-upper (112.00, 6.10, 0.00)
+Leech leech-a (46.00, 2.10, 0.00)
+Leech leech-b (118.00, 2.10, 0.00)
+Retired diver (22.86, 4.00, 0.00) closest=Jumper dock distance=11.35207
+Pressure keeper (134.92, 4.00, 0.00) closest=Sentinel mine-a distance=3.300989

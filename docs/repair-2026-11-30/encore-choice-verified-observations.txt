@@ -1,0 +1,30 @@
+PASS Locked character remains anonymous and unavailable
+PASS Back returns to menu without choosing a character
+PASS Unlocked character has his visible name
+PASS Character selection displays its Escape navigation
+PASS Returning to menu preserves choice and unlock
+PASS Character card still starts personal training
+PASS Long stereo epic theme imported: False phase 1
+PASS Long stereo epic theme imported: False phase 2
+PASS Long stereo epic theme imported: False phase 3
+PASS Long stereo epic theme imported: True phase 1
+PASS Long stereo epic theme imported: True phase 2
+PASS Long stereo epic theme imported: True phase 3
+PASS Unique effect imported: False warn
+PASS Unique effect imported: False strike
+PASS Unique effect imported: False cast
+PASS Unique effect imported: False grab
+PASS Unique effect imported: False death
+PASS Unique effect imported: False hurt
+PASS Unique effect imported: True warn
+PASS Unique effect imported: True strike
+PASS Unique effect imported: True cast
+PASS Unique effect imported: True grab
+PASS Unique effect imported: True death
+PASS Unique effect imported: True hurt
+PASS Actual final encounter routes epic phase 1
+PASS Actual final encounter routes epic phase 2
+PASS Actual final encounter routes epic phase 3
+PASS Final teleport executes with its new casting effect
+PASS Secret entrance routes its different epic theme and warning
+PROFILE EXACT RESTORE=True secondCycle=True training=True

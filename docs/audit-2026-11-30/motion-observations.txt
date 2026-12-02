@@ -1,0 +1,10 @@
+PHYSICS walk=5 jump=7 Heroine gravityScale=1 gravity=(0.00, -9.81)
+NORMAL JUMP False tap=False started=True rise=2.43
+NORMAL JUMP False tap=True started=True rise=1.08
+WALL Heroine same-wall jumps=12 rise=22.66 over3.2s; simulated KeyUp cut=True; public API, no teleport after start
+PHYSICS walk=5 jump=7 Vesper gravityScale=1 gravity=(0.00, -9.81)
+NORMAL JUMP True tap=False started=True rise=2.43
+NORMAL JUMP True tap=True started=True rise=1.08
+WALL Vesper same-wall jumps=12 rise=23.18 over3.2s; simulated KeyUp cut=True; public API, no teleport after start
+CHAIN cast=True launchVy=24 anchor=27.78418 peak=55.50 overshoot=27.72 hasGrappleHook=True
+PROFILE EXACT RESTORE=True training=True

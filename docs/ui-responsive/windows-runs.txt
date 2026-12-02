@@ -1,0 +1,3 @@
+PASS responsive exit=0
+PASS settings exit=0
+PASS navigation exit=0

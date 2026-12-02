@@ -1,0 +1,16 @@
+FAIL Physical route reaches 29 height -20
+PASS Physical route reaches 31 height 3
+PASS Physical route reaches 35 height 4.8
+PASS Physical route reaches 39 height 6.6
+PASS Physical route reaches 43 height 8.4
+PASS Physical route reaches 99 height 8.4
+PASS Roof route needs neither hook nor double jump
+PASS Physical route reaches 109 height -20
+PASS Physical route reaches 140 height -6.8
+PASS Physical route reaches 156 height -4.8
+PASS Physical route reaches 161 height -2.8
+PASS Physical route reaches 165 height -0.8
+PASS Physical route reaches 168 height 1.2
+PASS Physical route reaches 172 height 1.2
+PASS No runtime exceptions
+PASS Exact original profile restored

@@ -1,0 +1,71 @@
+SHOWCASE: isolated mechanics/phase fixtures, not a difficulty completion playthrough. Temporary difficulty overrides; settings are not persisted.
+PASS Difficulty HP Easy Vesper=False HP=10
+PASS Rest count Easy=3
+PASS Enemy knockback policy Easy False
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Easy False
+PASS Difficulty HP Easy Vesper=True HP=100
+PASS Rest count Easy=3
+PASS Enemy knockback policy Easy True
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Easy True
+PASS Difficulty HP Normal Vesper=False HP=10
+PASS Rest count Normal=3
+PASS Enemy knockback policy Normal False
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Normal False
+PASS Difficulty HP Normal Vesper=True HP=50
+PASS Rest count Normal=3
+PASS Enemy knockback policy Normal True
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Normal True
+PASS Difficulty HP Trial Vesper=False HP=5
+PASS Rest count Trial=2
+PASS Enemy knockback policy Trial False
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Trial False
+PASS Difficulty HP Trial Vesper=True HP=25
+PASS Rest count Trial=2
+PASS Enemy knockback policy Trial True
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Trial True
+PASS Normal refuge accepts a real rest
+PASS Completed rest persists chapter spawn
+PASS Death restarts the same chapter at last rest, never training
+PASS Hook cannot launch sword animation, hit or sword sound
+PASS Training keeps soft combat on Normal
+PASS Settings expose three difficulty options
+PASS Trial requires visible warning
+PASS Final encounter enters 0
+PASS Large damage cannot skip first phase 0
+PASS Second phase starts 0
+PASS Large damage cannot skip second phase 0
+PASS Third phase starts 0
+FINAL DAMAGE kind=0 amount=28.8 cap=28.8 boss=True
+PASS Final Vesper Eclipse cannot bypass duel 0
+PASS Boss collapses and clears 0
+PASS Final encounter enters 1
+PASS Large damage cannot skip first phase 1
+PASS Second phase starts 1
+PASS Large damage cannot skip second phase 1
+PASS Third phase starts 1
+FINAL DAMAGE kind=1 amount=35.2 cap=35.2 boss=True
+PASS Final Vesper Eclipse cannot bypass duel 1
+PASS Boss collapses and clears 1
+PASS Final encounter enters 2
+PASS Large damage cannot skip first phase 2
+PASS Second phase starts 2
+PASS Large damage cannot skip second phase 2
+PASS Third phase starts 2
+FINAL DAMAGE kind=2 amount=32 cap=32 boss=True
+PASS Final Vesper Eclipse cannot bypass duel 2
+PASS Boss collapses and clears 2
+PASS Final encounter enters 3
+PASS Large damage cannot skip first phase 3
+PASS Second phase starts 3
+PASS Large damage cannot skip second phase 3
+PASS Third phase starts 3
+FINAL DAMAGE kind=3 amount=75 cap=112 boss=True
+PASS Final Vesper Eclipse cannot bypass duel 3
+PASS Boss collapses and clears 3
+PROFILE EXACT RESTORE=True training=True

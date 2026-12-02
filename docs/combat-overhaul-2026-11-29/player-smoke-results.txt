@@ -1,0 +1,5 @@
+PASS Windows x64 build: Succeeded errors=0
+PASS Native player displayed its main menu
+PASS Exit button displayed its confirmation
+PASS Confirmed exit closed the created player process
+PASS Startup/exit log contains no exception, crash or load failure

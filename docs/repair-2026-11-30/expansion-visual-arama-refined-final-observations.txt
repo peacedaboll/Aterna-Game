@@ -1,0 +1,3 @@
+PASS Oversized tree layer is absent; distant forest parallax remains
+PASS Small camera movement produces smooth background movement without terrain snapping
+PROFILE EXACT RESTORE=True secondCycle=True training=True

@@ -1,0 +1,50 @@
+[
+  {
+    "File": "Backgrounds/Arama_Sky.png",
+    "Width": 1800,
+    "Height": 874,
+    "Sprites": 1,
+    "TransparentSamples": 0,
+    "PartialAlphaSamples": 0
+  },
+  {
+    "File": "Backgrounds/Arama_Forest_Mid.png",
+    "Width": 1774,
+    "Height": 887,
+    "Sprites": 1,
+    "TransparentSamples": 12724,
+    "PartialAlphaSamples": 11918
+  },
+  {
+    "File": "Backgrounds/Arama_Forest_Near.png",
+    "Width": 1774,
+    "Height": 887,
+    "Sprites": 1,
+    "TransparentSamples": 13999,
+    "PartialAlphaSamples": 10640
+  },
+  {
+    "File": "Decor/Arama_Decor_Sheet.png",
+    "Width": 1254,
+    "Height": 1254,
+    "Sprites": 6,
+    "TransparentSamples": 15121,
+    "PartialAlphaSamples": 9511
+  },
+  {
+    "File": "Effects/Arama_Effects_Sheet.png",
+    "Width": 1254,
+    "Height": 1254,
+    "Sprites": 4,
+    "TransparentSamples": 14916,
+    "PartialAlphaSamples": 9731
+  },
+  {
+    "File": "Terrain/Arama_Terrain_Sheet.png",
+    "Width": 1254,
+    "Height": 1254,
+    "Sprites": 4,
+    "TransparentSamples": 15577,
+    "PartialAlphaSamples": 9057
+  }
+]

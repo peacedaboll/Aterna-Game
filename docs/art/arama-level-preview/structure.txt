@@ -1,0 +1,1 @@
+PASS: one original Arama scene, no demo, nine enemies, one boss, six checkpoints, no missing scripts.

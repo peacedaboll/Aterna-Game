@@ -1,0 +1,45 @@
+PASS Actual visual review viewport is 1920x1080
+PASS Visible UI fits: ferryman / Boss vitality value
+PASS Visible UI fits: ferryman / Boss identity
+PASS Visible UI fits: ferryman / Focus value
+PASS Visible UI fits: ferryman / Health value
+PASS Visible UI fits: ferryman / Label
+PASS Ferryman uses exactly one shared health panel
+PASS Visible UI fits: abbot / Boss vitality value
+PASS Visible UI fits: abbot / Boss identity
+PASS Visible UI fits: abbot / Focus value
+PASS Visible UI fits: abbot / Health value
+PASS Visible UI fits: abbot / Label
+PASS Abbot uses exactly one shared health panel
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Inventory text fits: Label
+PASS Visible UI fits: dive-tunnel / Focus value
+PASS Visible UI fits: dive-tunnel / Health value
+PASS Visible UI fits: dive-tunnel / Label
+PASS Visible UI fits: regent / Boss vitality value
+PASS Visible UI fits: regent / Boss identity
+PASS Visible UI fits: regent / Focus value
+PASS Visible UI fits: regent / Health value
+PASS Visible UI fits: regent / Label
+PASS Regent uses exactly one shared health panel
+PASS Visible UI fits: mother / Boss vitality value
+PASS Visible UI fits: mother / Boss identity
+PASS Visible UI fits: mother / Focus value
+PASS Visible UI fits: mother / Health value
+PASS Visible UI fits: mother / Label
+PASS Visible UI fits: mother / Notification Message
+PASS Mother uses exactly one shared health panel
+PASS Unfinished CTown redirects safely to the map

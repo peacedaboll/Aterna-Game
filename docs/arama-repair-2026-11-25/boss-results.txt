@@ -1,0 +1,18 @@
+PASS 2022.3.62f1
+PASS First body intrusion gives only a one-HP warning and knockback
+PASS One contact is not counted again every physics frame
+PASS Retreat cannot erase the already-used warning
+PASS Second intrusion above the crown loses four HP and queues the counterattack
+PASS Third brazen intrusion is lethal after the first two mistakes
+PASS A genuine death and scene restart grants a fresh attempt
+PASS Honest sword-range attacks remain possible without intrusion punishment
+PASS Enraged first and second intrusions punish for two then five HP
+PASS Repeat intrusion produces a visible warning before the full-height response
+PASS Enraged counterattack launches the seven-thorn upper fan for four damage
+PASS Lethal damage starts a connected visible death animation and immediately saves victory
+PASS Victory immediately removes dangerous projectiles and hurtboxes
+PASS Disintegrating body and embers are harmless to a nearby player
+PASS Pause also freezes the death sequence
+PASS Death ends with every boss sprite disabled and no standing silhouette
+PASS Disabling and re-enabling components cannot resurrect the defeated sprite
+PASS Reloaded saved victory starts with no boss silhouette or repeated death animation

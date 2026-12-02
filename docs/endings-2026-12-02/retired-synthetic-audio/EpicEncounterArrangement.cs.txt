@@ -1,0 +1,76 @@
+using System;
+using System.IO;
+
+// Original layered arrangements, generated offline and streamed by the existing audio bank.
+public static class EpicEncounterArrangement
+{
+    const int Rate=22050;
+    public static void Music(double[] a,bool final,int phase,double bpm)
+    {
+        for(int i=0;i<a.Length;i++)a[i]*=.38;
+        double beat=60/bpm;int meter=final?4:3,bars=(int)Math.Round(a.Length/(double)Rate/beat/meter);
+        int[] roots=final?new[]{36,32,31,34,36,39,32,31}:new[]{45,41,43,40,45,48,41,40};
+        for(int bar=0;bar<bars;bar++){
+            int root=roots[bar%8];double at=bar*meter*beat;
+            foreach(int interval in new[]{0,7,12})Voice(a,at,meter*beat,root+interval,.065,2);
+            foreach(int interval in new[]{12,15,19})Voice(a,at,meter*beat,root+interval,final?.055:.023,3);
+            if(bar%2==0){Voice(a,at,(meter-.25)*beat,root+12+new[]{0,7,3,2}[bar/2%4],.15,1);Voice(a,at,(meter-.25)*beat,root+7,.05,1);}
+            if(final)Voice(a,at,(meter-.1)*beat,root+24,.10,4);
+            int count=meter*(phase==3?4:2);
+            for(int s=0;s<count;s++){
+                double time=at+s*meter*beat/count,duration=.8*meter*beat/count;
+                int note=root+12+new[]{0,7,12,7,3,7,10,7}[s%8];Voice(a,time,duration,note,final?.06:.11,0);
+                if(phase>1&&s%2==0)Voice(a,time,duration,note+12,.03,0);
+            }
+            for(int b=0;b<meter;b++){
+                double time=at+b*beat;Drum(a,time,.7,final?42:65,.32);Voice(a,time,.65*beat,root-12,.13,2);
+                if(b%2==1){Noise(a,time,.23,.14,bar*47+b);Drum(a,time,.2,170,.10);}
+                Noise(a,time+.5*beat,.075,phase==3?.05:.025,bar*11+b);
+            }
+            if(bar%4==0){Noise(a,at,1.3,.19,bar+81);Drum(a,at,1.2,31,.27);}
+            if(bar%4==3)for(int roll=0;roll<4;roll++)Drum(a,at+(meter-1+roll*.25)*beat,.2,95,.08+roll*.025);
+        }
+        Room(a,final?.34:.19,final?.25:.17,true);
+    }
+    public static void Effect(double[] a,bool final,string action)
+    {
+        int root=final?29:45;
+        if(action=="warn"){
+            Voice(a,0,1.1,root+12,.24,final?3:1);Voice(a,.1,1,root+19,.12,1);Sweep(a,.05,.8,final?70:180,final?220:850,.18);Drum(a,.85,.5,final?34:60,.4);
+        }else if(action=="cast"){
+            Sweep(a,0,.7,final?1000:350,final?85:1500,.28);Voice(a,.2,.9,root+24,.15,4);Noise(a,.65,.3,.2,final?91:81);Drum(a,.65,.4,55,.3);
+        }else if(action=="grab"){
+            Sweep(a,0,.3,final?330:900,final?45:130,.28);Noise(a,.08,.28,.25,final?11:53);Drum(a,.16,.7,final?32:55,.45);Voice(a,.15,.7,root+7,.2,1);
+        }else if(action=="death"){
+            Drum(a,0,1.3,final?30:48,.55);Noise(a,0,1.5,.4,final?199:79);foreach(int step in new[]{0,7,12,15})Voice(a,.05,2.8,root+step,.12,final?3:1);Sweep(a,.1,2.4,final?210:650,28,.2);
+        }else{
+            Noise(a,0,.22,.33,final?153:45);Drum(a,.025,.5,final?35:70,.45);Voice(a,.02,.5,root+(action=="hurt"?12:0),.18,1);Sweep(a,0,.18,final?470:1600,final?60:180,.22);
+        }
+        Room(a,final?.23:.11,.24,false);
+    }
+    static void Voice(double[] a,double at,double duration,int note,double gain,int instrument)
+    {
+        int start=(int)(at*Rate),len=(int)(duration*Rate);double frequency=440*Math.Pow(2,(note-69)/12.0);
+        for(int j=0;j<len&&start+j<a.Length;j++){
+            double t=j/(double)Rate,p=j/(double)len,x=2*Math.PI*frequency*t+.018*Math.Sin(2*Math.PI*5*t),wave=0;
+            if(instrument==0)for(int h=1;h<=8;h++)wave+=(Math.Sin(x*h)+.3*Math.Sin(x*h*1.003))/(h*(1+h*.24));
+            if(instrument==1){for(int h=1;h<=7;h++)wave+=Math.Sin(x*h)/(h*(1+h*.15));wave=Math.Tanh(wave*1.7)*.8;}
+            if(instrument==2)wave=Math.Sin(x)+.27*Math.Sin(x*2)+.10*Math.Sin(x*3);
+            if(instrument==3)for(int h=1;h<=12;h++){double hz=frequency*h,vowel=.12+Math.Exp(-Math.Pow((hz-700)/260,2))+.4*Math.Exp(-Math.Pow((hz-1200)/350,2));wave+=Math.Sin(x*h)*vowel/h;}
+            if(instrument==4)wave=Math.Sin(x)*Math.Exp(-t*1.8)+.4*Math.Sin(x*2.71)*Math.Exp(-t*3)+.2*Math.Sin(x*4.07)*Math.Exp(-t*5);
+            double attack=instrument==3?.22:instrument==1?.065:.018,envelope=Math.Min(1,t/attack)*Math.Min(1,(1-p)*duration/(instrument==3?.35:.10));if(instrument==0)envelope*=Math.Exp(-p*1.5);
+            a[start+j]+=wave*envelope*gain;
+        }
+    }
+    static void Drum(double[] a,double at,double duration,double hz,double gain){int start=(int)(at*Rate);for(int j=0;j<duration*Rate&&start+j<a.Length;j++){double t=j/(double)Rate;double skin=Math.Sin(2*Math.PI*(hz*t+1.6*(1-Math.Exp(-t*28))));a[start+j]+=(skin+.19*Math.Sin(2*Math.PI*hz*1.58*t))*Math.Exp(-t*7)*Math.Min(1,t/.003)*gain;}}
+    static void Noise(double[] a,double at,double duration,double gain,int seed){var random=new Random(seed);int start=(int)(at*Rate);double previous=0;for(int j=0;j<duration*Rate&&start+j<a.Length;j++){double t=j/(double)Rate,v=random.NextDouble()*2-1;previous=previous*.75+v*.25;a[start+j]+=(v*.3+previous)*Math.Exp(-t*5)*gain;}}
+    static void Sweep(double[] a,double at,double duration,double from,double to,double gain){int start=(int)(at*Rate);double x=0;for(int j=0;j<duration*Rate&&start+j<a.Length;j++){double p=j/(duration*Rate);x+=2*Math.PI*from*Math.Pow(to/from,p)/Rate;a[start+j]+=Math.Sin(x)*Math.Sin(Math.PI*p)*gain;}}
+    static void Room(double[] a,double seconds,double amount,bool wrap){var dry=(double[])a.Clone();int delay=(int)(Rate*seconds);for(int i=0;i<a.Length;i++)for(int tap=1;tap<=3;tap++){int at=i-delay*tap;if(at<0&&!wrap)continue;at=(at%a.Length+a.Length)%a.Length;a[i]+=dry[at]*Math.Pow(amount,tap);}}
+    public static void Write(string path,double[] a,bool loop)
+    {
+        double peak=0;for(int i=0;i<a.Length;i++){a[i]=Math.Tanh(a[i]*1.3);peak=Math.Max(peak,Math.Abs(a[i]));}double normal=.84/Math.Max(.01,peak);
+        using(var w=new BinaryWriter(File.Create(path))){int bytes=a.Length*4;w.Write(System.Text.Encoding.ASCII.GetBytes("RIFF"));w.Write(36+bytes);w.Write(System.Text.Encoding.ASCII.GetBytes("WAVEfmt "));w.Write(16);w.Write((short)1);w.Write((short)2);w.Write(Rate);w.Write(Rate*4);w.Write((short)4);w.Write((short)16);w.Write(System.Text.Encoding.ASCII.GetBytes("data"));w.Write(bytes);
+            for(int i=0;i<a.Length;i++){double edge=loop?Math.Min(1,Math.Min(i/(Rate*.008),(a.Length-1-i)/(Rate*.008))):Math.Min(1,(a.Length-1-i)/(Rate*.09));int dl=i-331,dr=i-617;double l=(a[i]*.88+(dl>=0?a[dl]:loop?a[(dl+a.Length)%a.Length]:0)*.12)*normal*edge,r=(a[i]*.88+(dr>=0?a[dr]:loop?a[(dr+a.Length)%a.Length]:0)*.12)*normal*edge;w.Write((short)(l*32760));w.Write((short)(r*32760));}
+        }
+    }
+}

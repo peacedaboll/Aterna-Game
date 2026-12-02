@@ -1,0 +1,30 @@
+PASS Peaceful balcony separated from enemies: Retired diver
+PASS Peaceful balcony separated from enemies: Pressure keeper
+PASS Quiet marsh uses animated painted water assets
+PASS Heroine uses dedicated guard sprite
+PASS Arena vault physically stops a high wall rebound without teleporting player to the floor
+PASS Sluice Warden seals the lower chamber
+PASS Warden cannot be escaped by crossing its old trigger
+PASS Warden victory releases its boundaries
+PASS Abbot seals the mine
+PASS Abbot boundary prevents retreat
+PASS Vesper catches the player through the real grab pattern
+PASS Grab releases player after throw
+PASS Regent seals both sides of the grove
+PASS Regent cannot be reset through retreat
+PASS Regent victory releases the arena
+PASS Mother seals the final grove
+PASS Mother cannot be reset through retreat
+PASS Mother naturally summons counterable seed hearts
+PASS A real heroine sword hit breaks the seed heart and exposes Mother
+PASS Mother victory releases the arena
+PASS Vesper uses a personal anchor leap rather than heroine grapple motion
+PASS Personal chain satisfies training traversal without a softlock (position=(59.16, 10.37), hook=True, anchor=(52.00, 6.50))
+PASS Vesper can use his personal R during training
+PASS Personal R satisfies the training technique goal
+PASS Personal inventory opens in Russian
+PASS Personal ability text fits in Russian
+PASS Personal inventory opens in English
+PASS Personal ability text fits in English
+PASS No runtime exceptions
+PASS Exact original profile restored

@@ -1,0 +1,2 @@
+Visual inspection: setup teleports onto sampled solid surfaces; player immune, bosses disabled, no completion claim.
+PROFILE EXACT RESTORE=True training=True

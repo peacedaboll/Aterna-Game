@@ -1,0 +1,9 @@
+PASS Real edition asset enables extended ending
+PASS Full extended dialogue reaches credits; Vesper=False
+PASS Edition 3 post-credit scene remains cinematic; Vesper=False
+PASS Edition 3 releases control on map; Vesper=False
+PASS Real edition asset enables extended ending
+PASS Full extended dialogue reaches credits; Vesper=True
+PASS Edition 3 post-credit scene remains cinematic; Vesper=True
+PASS Edition 3 releases control on map; Vesper=True
+PROFILE EXACT RESTORE=True training=True

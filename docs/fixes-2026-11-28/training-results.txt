@@ -1,0 +1,50 @@
+PASS Training contains five core sentinels and two optional opponents
+PASS All sentinels have twelve walk, attack and death frames
+PASS Practice starts without importing Arama unlocks
+PASS New courtyard background and bounded camera are installed
+PASS Practice rope has a saved material rather than a missing-shader fallback
+PASS Exit cannot be activated remotely or before objectives
+PASS Player lands on the first practice step
+PASS Real controller jump starts from the training platform
+PASS Actual jump gains enough height for the next practice step
+PASS Second practice step supports the player
+PASS Sentinel patrols without waiting for contact
+PASS Nearby sentinel starts an animated readable windup
+PASS Windup does not deal immediate contact damage
+PASS A committed sentinel strike deals exactly one health
+PASS Sentinel can attack again after recovery
+PASS Leaving the attack range during its tell avoids damage
+PASS Normal sword attack damages the new sentinel through its real hitbox
+PASS Death registers once, starts animation and removes the standing collider
+PASS Death advances to the collapsed frame
+PASS Dead sentinel disappears after its death sequence
+PASS Actual practice stand grants hook and cleave locally
+PASS Learned training equipment is stored in the shared profile
+PASS Actual jump begins the approach to the hook launch ledge
+PASS Normal jump and horizontal movement reach the launch ledge without teleporting
+PASS New ring can be targeted by the actual hook from the launch ledge
+PASS Actual hook pulls the player across the first half of the gap
+PASS Hook releases safely near the ring
+PASS Actual hook and continued horizontal motion reach the far bank
+PASS Falling restores the far-bank checkpoint instead of softlocking the course
+PASS Training lantern heals and unlocks local restoration
+PASS Practice healing can actually be cast
+PASS Practice restoration heals exactly two health
+PASS Practice cleave is usable on the final courtyard floor
+PASS Actual heavy strike opens the dry bramble training passage
+PASS Five core deaths and a crossing complete the course; optional kills are separate
+PASS Optional upper-ruins victories grant a real session-only health reward
+PASS Completion keeps the player in the courtyard until they choose to leave
+PASS Course UI fits Russian (1920, 1080)
+PASS Course UI fits Russian (1280, 960)
+PASS Course UI fits English (1920, 1080)
+PASS Course UI fits English (1280, 960)
+PASS Paused inventory cannot trigger course interactions
+PASS Practice inventory and session-only footer fit Russian at 4:3
+PASS Practice inventory and session-only footer fit English at 4:3
+PASS Training skills persist without falsely completing Arama
+PASS Exit accepts E-equivalent interaction after the course
+PASS Course exit loads the real map with completion saved
+PASS Player death still opens a usable restart screen
+PASS Restart resets course opponents and keeps earned equipment
+PASS Death and restart preserve earned campaign progress

@@ -1,0 +1,9 @@
+PASS New process reads all collected items
+PASS New process reads completed state without a stale checkpoint
+PASS Completed level restores inventory and starts at entrance
+PASS New process restores the permanent sword upgrade
+PASS New process keeps boss defeated
+PASS New process hides previously collected items
+PASS New process displays completion on map
+PASS New process blocks completed-level re-entry
+PASS original user progress restored

@@ -1,0 +1,7 @@
+POLISH: isolated NPC fixtures and UI inspection, not a full chapter playthrough. Setup teleports; hunter observation holds player body stationary.
+FAIL Training exit does not promise unavailable interaction
+CHECK ERROR System.Exception: Training exit does not promise unavailable interaction
+  at CampaignRepairProbe1130.Check (System.Boolean ok, System.String label) [0x00025] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:78 
+  at CampaignRepairProbe1130+<Polish>d__47.MoveNext () [0x00137] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:252 
+  at CampaignRepairProbe1130+<Start>d__22.MoveNext () [0x00367] in C:\MyGameAterna\Gam For Unity\Assets\Editor\CampaignRepairReview1130.cs:39 
+PROFILE EXACT RESTORE=True training=True

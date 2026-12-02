@@ -1,0 +1,65 @@
+PASS Arama contains all expected regular enemies: 18
+PASS Arama ThornCrawler @ (8.06, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (8.06, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (32.87, 2.50, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (32.87, 2.50, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (36.57, 0.19, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (36.57, 0.19, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (39.57, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.24, late=3.47, reversals=2
+PASS Arama ThornCrawler @ (39.57, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (76.87, 0.40, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (76.87, 0.40, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (116.57, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (116.57, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama Root Guard @ (118.65, -12.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.98, late=1.98, reversals=2
+PASS Arama Root Guard @ (118.65, -12.99, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (128.87, 0.00, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (128.87, 0.00, 0.00) stays on its traversable ground/flight lane
+PASS Arama Rootways garden wisp @ (151.87, -9.00, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama Rootways garden wisp @ (151.87, -9.00, 0.00) stays on its traversable ground/flight lane
+PASS Arama LanternWisp @ (163.87, -0.10, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama LanternWisp @ (163.87, -0.10, 0.00) stays on its traversable ground/flight lane
+PASS Arama ThornCrawler @ (171.56, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama ThornCrawler @ (171.56, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama Rootways drowned crawler @ (176.56, -13.01, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.52, late=3.12, reversals=2
+PASS Arama Rootways drowned crawler @ (176.56, -13.01, 0.00) stays on its traversable ground/flight lane
+PASS Arama Root Guard @ (200.65, -11.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.01, late=2.04, reversals=2
+PASS Arama Root Guard @ (200.65, -11.99, 0.00) stays on its traversable ground/flight lane
+PASS Arama Node guardian west @ (276.96, -4.30, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.80, late=2.15, reversals=1
+PASS Arama Node guardian west @ (276.96, -4.30, 0.00) stays on its traversable ground/flight lane
+PASS Arama Heart garden bramble crawler @ (282.53, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.00, reversals=3
+PASS Arama Heart garden bramble crawler @ (282.53, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama Node guardian crown @ (298.96, -0.10, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.80, late=2.15, reversals=1
+PASS Arama Node guardian crown @ (298.96, -0.10, 0.00) stays on its traversable ground/flight lane
+PASS Arama Heart garden pollen wisp @ (308.87, -1.50, 0.00) patrols without player and keeps moving after reaching an endpoint; span=4.54, late=3.96, reversals=3
+PASS Arama Heart garden pollen wisp @ (308.87, -1.50, 0.00) stays on its traversable ground/flight lane
+PASS Arama Node guardian heart @ (320.96, -4.30, 0.00) patrols without player and keeps moving after reaching an endpoint; span=3.80, late=2.15, reversals=1
+PASS Arama Node guardian heart @ (320.96, -4.30, 0.00) stays on its traversable ground/flight lane
+PASS Arama pause freezes every NPC
+PASS Traning contains all expected regular enemies: 7
+PASS Traning Moss sentinel 16 @ (16.27, 5.36, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.92, late=1.68, reversals=2
+PASS Traning Moss sentinel 16 @ (16.27, 5.36, 0.00) stays on its traversable ground/flight lane
+PASS Traning Moss sentinel 23 @ (23.46, 4.36, 0.00) patrols without player and keeps moving after reaching an endpoint; span=2.31, late=2.31, reversals=4
+PASS Traning Moss sentinel 23 @ (23.46, 4.36, 0.00) stays on its traversable ground/flight lane
+PASS Traning Moss sentinel 28 @ (28.44, 1.17, 0.00) patrols without player and keeps moving after reaching an endpoint; span=2.52, late=1.46, reversals=3
+PASS Traning Moss sentinel 28 @ (28.44, 1.17, 0.00) stays on its traversable ground/flight lane
+PASS Traning Moss sentinel 74 @ (74.51, 1.17, 0.00) patrols without player and keeps moving after reaching an endpoint; span=2.51, late=2.51, reversals=4
+PASS Traning Moss sentinel 74 @ (74.51, 1.17, 0.00) stays on its traversable ground/flight lane
+PASS Traning Moss sentinel 80 @ (80.32, 1.17, 0.00) patrols without player and keeps moving after reaching an endpoint; span=2.53, late=1.86, reversals=2
+PASS Traning Moss sentinel 80 @ (80.32, 1.17, 0.00) stays on its traversable ground/flight lane
+PASS Traning Moss sentinel 87 @ (87.56, 1.17, 0.00) patrols without player and keeps moving after reaching an endpoint; span=2.52, late=2.38, reversals=4
+PASS Traning Moss sentinel 87 @ (87.56, 1.17, 0.00) stays on its traversable ground/flight lane
+PASS Traning Moss sentinel 93 @ (93.37, 1.17, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.93, late=1.68, reversals=3
+PASS Traning Moss sentinel 93 @ (93.37, 1.17, 0.00) stays on its traversable ground/flight lane
+PASS Traning pause freezes every NPC
+PASS ThornCrawler(Clone) leaves its patrol to pursue a visible player
+PASS ThornCrawler(Clone) deals its configured damage at actual collider contact
+PASS ThornCrawler(Clone) resumes its home patrol after losing the player
+PASS ThornCrawler(Clone) approaches a visible target but stops before the platform edge
+PASS LanternWisp(Clone) leaves its patrol to pursue a visible player
+PASS LanternWisp(Clone) deals its configured damage at actual collider contact
+PASS LanternWisp(Clone) resumes its home patrol after losing the player
+PASS Enemy(Clone) leaves its patrol to pursue a visible player
+PASS Enemy(Clone) deals its configured damage at actual collider contact
+PASS Enemy(Clone) resumes its home patrol after losing the player
+PASS Enemy(Clone) approaches a visible target but stops before the platform edge

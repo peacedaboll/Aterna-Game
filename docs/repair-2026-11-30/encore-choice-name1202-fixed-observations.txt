@@ -1,0 +1,14 @@
+PASS Locked character remains anonymous and unavailable
+PASS Back returns to menu without choosing a character
+PASS Unlocked character has his visible name
+PASS Character selection displays its Escape navigation
+PASS Returning to menu preserves choice and unlock
+PASS Character card still starts personal training
+PASS Selected orchestral recording imported: VesperDuel
+PASS Selected orchestral recording imported: NamelessHour
+PASS Final encounter retains selected recording in phase 1
+PASS Final encounter retains selected recording in phase 2
+PASS Final encounter retains selected recording in phase 3
+PASS Final teleport executes
+PASS Secret entrance routes its different epic theme and warning
+PROFILE EXACT RESTORE=True secondCycle=True training=True

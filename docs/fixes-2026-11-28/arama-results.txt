@@ -1,0 +1,75 @@
+PASS Legacy exit completion migrates to miniboss victory without skipping final boss
+PASS Migration preserves items, checkpoint and grants earned miniboss mastery
+PASS Separate final boss has six imported poses and a connected HUD
+PASS Former x249 exit is disabled in the authored scene
+PASS Only the true ending owns an exit component, including inactive objects
+PASS Miniboss victory cannot complete the chapter at the old arch
+PASS Final boss refuses combat before all three nodes are cleansed
+PASS Three-node gate blocks entry before the objective
+PASS Earned Rootstep crosses the new eastern seal without teleporting into geometry
+PASS A living node guardian cannot be bypassed with E
+PASS Actual guardian death awards persistent XP once and rejects duplicate farming
+PASS Pause prevents cleansing
+PASS Node interaction rejects a distant player
+PASS Nearby defeated node cleanses once and saves its seal
+PASS Physical staircase jump begins grounded toward 289
+PASS Ordinary jump accepted toward 289
+PASS Physical staircase jump lands toward 289
+PASS Physical staircase jump begins grounded toward 292.5
+PASS Ordinary jump accepted toward 292.5
+PASS Physical staircase jump lands toward 292.5
+PASS Physical staircase jump begins grounded toward 296
+PASS Ordinary jump accepted toward 296
+PASS Physical staircase jump lands toward 296
+PASS Upper node is reachable before the final movement reward
+PASS Upper guardian also protects its objective
+PASS Upper branch node cleanses after a real staircase route
+PASS Compulsory guardian victories unlock dash and improved healing without farming
+PASS All three objective seals persist
+PASS Third node opens the final-boss gate
+PASS New pre-boss lantern saves a stable checkpoint
+PASS Mastery healing begins through the learned Q cast
+PASS Mastery III makes learned healing restore three HP
+PASS Reload preserves cleansed nodes and does not resurrect their guardians
+PASS Reload returns to the new pre-boss lantern
+PASS Unlocked dash starts through the real controller
+PASS Dash respects the solid root seal instead of clipping through it
+PASS Dash cannot be used on pause
+PASS Final arena starts the separate Mother encounter
+PASS Arena framing keeps the boss and player inside the viewport
+PASS Final encounter switches exploration music to the boss score
+PASS Arena framing also fits the player and Mother at 4:3
+PASS Normal sword reaches the Mother from outside her contact hurtbox
+PASS Mother executes wave, seed fan and fixed-target blossom rain
+PASS Mother projectile hits real player collider for two HP instead of an instant kill
+PASS Mother enters the second phase at reduced HP
+PASS Mother enters her last stand at quarter HP
+PASS Retreat resets final boss health and removes all owned attacks
+PASS Final victory saves immediately, removes hurtbox and does not skip the ending
+PASS True exit waits for the death animation before opening the epilogue
+PASS Final death fades completely and unlocks Sprout
+PASS Saved final victory cannot resurrect a standing boss silhouette
+PASS Sprout test begins with an ordinary grounded jump
+PASS Final reward enables one genuine midair jump
+PASS Sprout cannot create unlimited midair jumps
+PASS Landing restores the jump cycle
+PASS Dawn secret begins with the ordinary first jump
+PASS Sprout supplies the extra height for the optional Dawn ledge
+PASS Real double jump reaches and collects the new post-boss secret
+PASS New movement reward is accessible in the paged inventory
+PASS Inventory renders the selected skill beyond the first three cards
+PASS Extended chapter map opens
+PASS True exit prompt appears only beyond the defeated final boss
+PASS Dawn Arch records the true completed chapter
+PASS Final epilogue text fits in Russian: Title
+PASS Final epilogue text fits in Russian: Description
+PASS Final epilogue text fits in Russian: Label
+PASS Final epilogue text fits in Russian: Label
+PASS Final epilogue text fits in Russian: Label
+PASS Final epilogue text fits in English: Title
+PASS Final epilogue text fits in English: Description
+PASS Final epilogue text fits in English: Label
+PASS Final epilogue text fits in English: Label
+PASS Final epilogue text fits in English: Label
+PASS Exploration remains possible after the true ending
+PASS Only the final chapter ending returns to the world map as complete

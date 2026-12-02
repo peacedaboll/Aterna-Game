@@ -1,0 +1,1 @@
+INTERRUPTED after reproducible sector/recovery conflicts; do not treat as passed. Original profile restoration is verified in Temp/showcase-recovery.result.

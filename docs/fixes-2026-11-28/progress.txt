@@ -1,0 +1,28 @@
+PASS Unified campaign reset clears every loaded chapter cache and character
+PASS Campaign reset preserves audio settings
+PASS Malformed Arama progress recovers from the atomic journal
+PASS Malformed Batava progress recovers independently
+PASS Explicit reset cannot resurrect the recovery journal
+PASS Delete progress opens an explicit confirmation
+PASS Delete confirmation can be cancelled
+PASS Confirmed deletion clears the isolated campaign and returns to Menu
+PASS Free chapter selection remains available
+PASS Shared health reward does not fabricate an Arama discovery
+PASS Local discovery counts independently of an already owned effect
+PASS Ferryman-only reward is visible in Arama before spear or Abbot
+PASS Root guards use their own eight-frame artwork
+PASS Batava-first hook hint points inside the chosen chapter
+PASS Mechanic teaches healing on the first conversation
+PASS Spear can be equipped when idle
+PASS Heavy spear keeps its melee identity during preparation
+PASS Both direct and common sword switching are blocked during a cast
+PASS Selecting Sword clears spear identity through the common slot
+PASS Hook selection is not overwritten by the melee driver
+PASS Ranged selection is not overwritten by the melee driver
+PASS Language changes preserve inventory selection and page
+PASS First boss entry uses the intended initial armor
+PASS Retreat and re-entry preserve the same armor
+PASS Failed contact against invulnerability does not escalate punishment
+PASS Warning contains the entire travelling attack on side -1
+PASS Warning contains the entire travelling attack on side 1
+PASS Batava map builds a route diagram with actual floor connections

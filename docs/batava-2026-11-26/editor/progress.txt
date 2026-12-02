@@ -1,0 +1,74 @@
+PASS Fresh profile requires character choice
+PASS Real Menu Play opens selection for a fresh profile
+PASS Choosing the hero saves choice and opens level selection
+PASS Returning Menu Play skips repeated character choice
+PASS Batava is freely selectable before Arama victory
+PASS Map Back button returns to the real Menu
+PASS Existing campaign migrates missing character selection once
+PASS Batava remains selectable after another chapter victory
+PASS Real Map Batava button loads the new chapter
+PASS Peaceful mechanic has breathing and dialogue drawings inside a protected niche
+PASS Batava restores campaign equipment without Arama checkpoint loader
+PASS Entry uses Batava's dock checkpoint
+PASS Entering Batava preserves the saved Arama lantern
+PASS Only actually owned equipment carries over
+PASS Learned Q and R carry into Batava
+PASS Earned movement abilities remain available
+PASS Inventory remains available and pauses Batava
+PASS Pump cannot be used remotely
+PASS Pump cannot be used on pause
+PASS First pump starts through the actual nearby interaction
+PASS Pump completion cannot be awarded twice
+PASS Route jump starts from real ground at 28
+PASS Real jump lands on the next route platform 28 → 33 at (32.90, 2.89)
+PASS Upper pumps require the Ferryman reward
+PASS Batava lantern starts a deliberate rest
+PASS Completed Batava rest persists its own checkpoint
+PASS New chapter checkpoint never overwrites Arama's lantern
+PASS Ordinary enemies patrol before seeing the player
+PASS Jumper prepares a real attack near the player
+PASS Enemy death disables collision immediately
+PASS Enemy collapse leaves no standing corpse
+PASS Copper leech clings above the floor rather than skating along it
+PASS Leech lunge uses its attack drawing, never the collapsed death drawing
+PASS Ferryman moves through a telegraphed attack pattern
+PASS Ferryman turns the warned platforms during his committed pattern
+PASS Retreat resets the Ferryman encounter
+PASS Ferryman saves the anchor reward and disappears after death
+PASS Route jump starts from real ground at 81
+PASS Real jump lands on the next route platform 81 → 85 at (84.90, 3.10)
+PASS Route jump starts from real ground at 85
+PASS Real jump lands on the next route platform 85 → 89 at (88.90, 4.90)
+PASS Route jump starts from real ground at 89
+PASS Real jump lands on the next route platform 89 → 95 at (94.80, 6.70)
+PASS Heavy rings become usable after the anchor reward
+PASS Existing hook physically catches a heavy Batava ring
+PASS Tower pump is reachable and interactable on its balcony
+PASS Three distinct pumps open the lower mine
+PASS Optional copper spear is collected on the upper bridge
+PASS Found copper spear equips through its gameplay API
+PASS Copper spear uses a dedicated native idle drawing
+PASS Copper spear plays a native windup and thrust clip
+PASS Spear reaches farther than the sword with the configured lower damage
+PASS Inventory supports switching weapons during a melee windup
+PASS Inventory spear selection cancels the pending old weapon attack
+PASS Pumps and anchor survive a save reload
+PASS Abbot engages only in the drained lower arena
+PASS Final arena framing keeps the player and full boss drawing visible
+PASS Batava bosses use the campaign combat music
+PASS Abbot changes the arena with a warned low-water flood in his later phase
+PASS Raised refuge protects the player from the Abbot flood
+PASS Flood deals bounded damage to a player who remains on the low floor
+PASS Batava hazards and boss damage stop on pause
+PASS Abbot death removes the silhouette and saves Dive
+PASS Dive switches to controlled underwater traversal
+PASS Swimming uses its own four-frame native clip
+PASS Leaving water restores normal gravity and animation
+PASS Reload preserves pumps and never resurrects defeated bosses
+PASS True exit accepts the player after final victory
+PASS Finished Batava returns to the world map with completion saved
+PASS Batava spear remains usable when revisiting Arama
+PASS Return to Arama loads the correct earned weapon drawings
+PASS Earlier chapter inventory retains the new ability records
+PASS Returning with Dive reveals a real new secret in Arama
+PASS Return secret persists independently of chapter checkpoints

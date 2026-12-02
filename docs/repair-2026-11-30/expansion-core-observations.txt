@@ -1,0 +1,87 @@
+Expansion fixtures: setup placements, temporary progress, real physics and damage. Not a complete manual playthrough.
+PASS Real Ctrl starts; Vesper=False
+PASS Heroine dash is repelled and takes actual damage
+PASS Real Ctrl starts; Vesper=True
+PASS Vesper charge crosses and damages enemy
+PASS Heroine sees no secret Vesper items or catalog spoilers
+PASS Vesper-only item has imported artwork in Arama
+PASS Item remains unlisted before discovery: Arama
+PASS Actual trigger collects item and reveals catalog: Arama
+PASS Vesper-only item has imported artwork in Batava
+PASS Item remains unlisted before discovery: Batava
+PASS Actual trigger collects item and reveals catalog: Batava
+PASS Discovered sickle equips independently of glaive
+PASS Sickle selection suppresses simultaneous glaive attack
+PASS Returning sickle launches outside a sanctuary
+PASS Sickle spends real onslaught and spawns projectile
+PASS Returning weapon cleans itself up
+PASS Vesper-only item has imported artwork in CTown
+PASS Item remains unlisted before discovery: CTown
+PASS Actual trigger collects item and reveals catalog: CTown
+PASS Vesper-only item has imported artwork in ZeroHour
+PASS Item remains unlisted before discovery: ZeroHour
+PASS Actual trigger collects item and reveals catalog: ZeroHour
+PASS Arena engages 0
+PASS Phase movement accelerates 0 / 1
+PASS Zero HP triggers real rage instead of victory 0 / 1
+PASS Next phase refills health 0 / 1
+PASS Phase movement accelerates 0 / 2
+PASS Breaking exposed mechanism staggers and damages warden 0 / 2
+PASS Zero HP triggers real rage instead of victory 0 / 2
+PASS Next phase refills health 0 / 2
+PASS Phase movement accelerates 0 / 3
+PASS Breaking exposed mechanism staggers and damages warden 0 / 3
+PASS All three phase attack sequences differ: 0 0,1,2,0,1 | 5,0,2,1,5 | 6,16,5,0,6
+PASS Death clears boss art and arena 0
+PASS No stale grab lock after death 0
+PASS Arena engages 1
+PASS Phase movement accelerates 1 / 1
+PASS Zero HP triggers real rage instead of victory 1 / 1
+PASS Next phase refills health 1 / 1
+PASS Phase movement accelerates 1 / 2
+PASS Breaking exposed mechanism staggers and damages warden 1 / 2
+PASS Zero HP triggers real rage instead of victory 1 / 2
+PASS Next phase refills health 1 / 2
+PASS Phase movement accelerates 1 / 3
+PASS Breaking exposed mechanism staggers and damages warden 1 / 3
+PASS All three phase attack sequences differ: 1 1,2,3,1,2 | 7,17,1,3,7 | 8,17,7,3,8
+PASS Death clears boss art and arena 1
+PASS No stale grab lock after death 1
+PASS Arena engages 2
+PASS Phase movement accelerates 2 / 1
+PASS Zero HP triggers real rage instead of victory 2 / 1
+PASS Next phase refills health 2 / 1
+PASS Phase movement accelerates 2 / 2
+PASS Breaking exposed mechanism staggers and damages warden 2 / 2
+PASS Zero HP triggers real rage instead of victory 2 / 2
+PASS Next phase refills health 2 / 2
+PASS Phase movement accelerates 2 / 3
+PASS Breaking exposed mechanism staggers and damages warden 2 / 3
+PASS All three phase attack sequences differ: 2 2,3,4,2,3 | 9,3,4,2,9 | 10,18,9,3,10
+PASS Death clears boss art and arena 2
+PASS No stale grab lock after death 2
+PASS Arena engages 3
+PASS Phase movement accelerates 3 / 1
+PASS Zero HP triggers real rage instead of victory 3 / 1
+PASS Next phase refills health 3 / 1
+PASS Phase movement accelerates 3 / 2
+PASS Zero HP triggers real rage instead of victory 3 / 2
+PASS Next phase refills health 3 / 2
+PASS Phase movement accelerates 3 / 3
+PASS All three phase attack sequences differ: 3 13,0,1,14,13 | 13,14,9,12,1 | 15,13,14,11,8
+PASS Final boss uses unique phase-three music
+PASS Death clears boss art and arena 3
+PASS No stale grab lock after death 3
+PASS Final boss actually teleports and warns grab; Vesper=False
+PASS Final boss catches either playable hero: False
+PASS Phase change releases captured hero immediately: False
+PASS Final boss actually teleports and warns grab; Vesper=True
+PASS Final boss catches either playable hero: True
+PASS Phase change releases captured hero immediately: True
+PASS Unique original music imported False / 1
+PASS Unique original music imported False / 2
+PASS Unique original music imported False / 3
+PASS Unique original music imported True / 1
+PASS Unique original music imported True / 2
+PASS Unique original music imported True / 3
+PROFILE EXACT RESTORE=True training=True

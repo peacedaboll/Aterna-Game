@@ -1,0 +1,7 @@
+PASS Final reveal starts with three chapter seals
+PASS Camera-canvas chapter positions remain distinct on the overlay canvas
+PASS Converging seals use the real chapter glyphs
+PASS Reveal converges, removes glyphs and persists completion
+PASS Revealed portal title opens the final foundation
+PASS No runtime exceptions
+PASS Exact original profile restored

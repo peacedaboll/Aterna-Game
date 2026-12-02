@@ -1,0 +1,57 @@
+PASS Underground architecture stays hidden from the outdoor route
+PASS Locked hero cannot be selected through the public API
+PASS Two distinct painted peaceful NPCs are installed
+PASS Batava contains ten regular actors alongside three ordinary boss encounters and the hidden duel
+PASS Lower sluice cannot be entered before balancing pressure
+PASS A wrong valve does not solve the puzzle
+PASS Adjacent-toggle puzzle has a repeatable two-move solution
+PASS Solved pressure puzzle cannot award duplicate experience
+PASS Pressure circuit persists after cache reload
+PASS Balanced pressure opens the authored lower chamber
+PASS Annex arrival stands over a physical floor
+PASS Sluice Warden engages inside its own arena
+PASS Pause freezes the Sluice Warden attack sequence
+PASS Warden death animates, removes the silhouette and persists its unique reward
+PASS Pressure Heart adds two health to the ordinary heroine
+PASS Side chamber has a working return to the main route
+PASS Secret mechanism does not reveal itself before the chapter boss is defeated
+PASS Wrong resonance order does not open the hidden chamber
+PASS Three actual melee hits in the hidden order open the secret entrance
+PASS Unlocked underwater reflection enters the secret chamber
+PASS Hidden duel accepts its explicit challenge
+PASS Secret opponent has its own 1800-health boss profile
+PASS Pause freezes the hidden duel
+PASS Reckoning can leave exactly one health without a hidden instant kill
+PASS Fourth committed pattern exposes the interruptible Reckoning
+PASS A strong hit interrupts Reckoning and opens a punish window
+PASS Retreat restores an undefeated duel without retaining damage or phase
+PASS Winning opens a mercy choice and does not unlock the hero automatically
+PASS Sparing the defeated opponent unlocks Vesper
+PASS Mercy and victory survive cache reload
+PASS A resolved mercy choice cannot be overwritten in the same encounter
+PASS Resolved secret opponent leaves no standing silhouette
+PASS Unlocked character card is available on the original choice screen
+PASS Unlocked Vesper can be selected and remembered
+PASS Selected Vesper loads with exactly 100 health
+PASS Vesper owns his personal techniques without collecting world unlock flags
+PASS Actual glaive combo hit deals 420 damage
+PASS Actual glaive combo hit deals 650 damage
+PASS Actual glaive combo hit deals 1100 damage
+PASS Personal Eclipse ability starts outside sanctuary
+PASS Eclipse delivers actual 3000 damage and respects cooldown
+PASS Vesper can channel his personal heal
+PASS Vesper's heal restores 25 health
+PASS Vesper inventory opens after heal recovery
+PASS Personal ability and glaive statistics appear in inventory
+PASS Chosen secret character survives chapter changes
+PASS Switching back restores ordinary heroine statistics and earned Heart
+PASS Rootstep treasury has a physical enclosure instead of a bypassable isolated wall
+PASS Peaceful Arama keeper remains visible and can be spoken to
+PASS Rootstep still crosses the western seal into the enclosed treasury
+PASS Relocated keeper remains visible and interactive in the sanctuary
+PASS Unresolved victory reloads into the mercy choice without requiring another kill
+PASS Execution branch saves the death and keeps the secret hero locked
+PASS Executed opponent cannot be selected after reloading
+NOTE Focused API/physics verification with restored profile; not a claim of a native-input no-damage victory.
+PASS Original profile restored after verification
+PASS No runtime exceptions during this scenario

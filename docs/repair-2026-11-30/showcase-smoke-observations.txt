@@ -1,0 +1,11 @@
+SHOWCASE: isolated mechanics/phase fixtures, not a difficulty completion playthrough. Temporary difficulty overrides; settings are not persisted.
+PASS Difficulty HP Easy Vesper=False HP=10
+PASS Rest count Easy=3
+PASS Enemy knockback policy Easy False
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Easy False
+PASS Difficulty HP Easy Vesper=True HP=100
+PASS Rest count Easy=3
+PASS Enemy knockback policy Easy True
+PASS Own rebound unaffected by knockback policy
+PASS Trap lethality Easy True

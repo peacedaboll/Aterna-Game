@@ -1,0 +1,45 @@
+PASS Player library contains separate four-frame dash and Sprout clips
+PASS Actual controller starts the learned dash
+PASS Dash no longer reuses a healing afterglow pose
+PASS Native dash advances to a distinct drawing
+PASS Pause freezes the dash animation
+PASS Dash artwork does not change the gameplay collider or player root scale
+PASS Real upward shot starts
+PASS Upward recoil keeps the firing snapshot even if live aim changes
+PASS Upward seed originates above the torso
+PASS Real downward shot starts
+PASS Downward shot has a dedicated aiming and recoil drawing
+PASS Muzzle placement cannot spawn a projectile beyond a thin wall
+PASS First jump starts on the motion floor
+PASS Actual Sprout midair impulse starts
+PASS Second jump uses its own airborne sequence
+PASS New dash also starts on the real level floor
+PASS Crawler owns a full walk, anticipation, strike, hit and death set
+PASS Crawler walks with changing leg drawings rather than a single rocking sprite
+PASS Crawler starts a readable close-range preparation
+PASS Crawler preparation uses its crouched drawing
+PASS A real hit interrupts a light enemy's preparation and selects recoil
+PASS Light enemy can prepare another attack after recovering
+PASS Passing behind a committed crawler strike avoids its forward hit
+PASS Crawler death has a collapsed frame and immediately loses collision
+PASS Crawler finishes its death without leaving a standing body
+PASS Wisp has separate floating, warning, flare and broken-lantern drawings
+PASS Shield guard still commits to a telegraphed strike
+PASS A light hit does not erase an armored guard's committed preparation
+PASS A strong hit during guard preparation cancels its pending strike
+PASS Guard stops safely at the edge while pursuing an unreachable target
+PASS Unreachable target cannot make the guard repeatedly reverse at the same ledge
+PASS Existing saved miniboss victory remains intact during the motion pass
+PASS Mother encounter uses twelve action drawings
+PASS Mother visibly advances through preparation, impact and exposed-heart drawings
+PASS Mother performs the new committed root lunge alongside the ranged pattern
+PASS Mother pressures the player with bounded grounded movement
+PASS Mother animation leaves its hurtbox size unchanged
+PASS Final boss cannot apply contact or scripted damage on pause
+PASS Mother's drawing sequence freezes on pause
+PASS Retreat restores the Mother's home and removes live attacks
+PASS Animation blending cannot resurrect a defeated boss or leave a ghost drawing
+PASS Peaceful Keeper keeps dialogue frames and its protected reading niche
+PASS Regent owns a dedicated four-drawing native pursuit clip
+PASS Actual Regent recovery advances root-leg frames while pursuing the player
+PASS Regent still resets cleanly after retreat

@@ -1,0 +1,177 @@
+PASS — 2022.3.62f1 — Editor
+PASS Boss has 350 HP; one original Arama scene
+PASS Exit cannot complete level before boss defeat
+PASS Real physics jump clears first gap
+PASS Jump does not move background vertically
+PASS Actual checkpoint trigger saves checkpoint
+PASS Actual pickup trigger unlocks and persists hook
+PASS Existing hunter cache also persists through its actual trigger
+PASS Thornshoot replaces saved Gun slot with three charges
+PASS Every enemy has exactly one damage reaction
+PASS Text fits: Label at 1920x1080
+PASS Text stays on screen: Label
+PASS Text fits: Label at 1280x960
+PASS Text stays on screen: Label
+PASS Equipped launcher uses the new painted holding pose
+PASS Painted launcher follows aim independently of movement facing
+PASS A click-sized action fires a thorn seed
+PASS Rapid repeat is blocked by shot cooldown
+PASS Swept thorn seed hits real crawler once for 15 damage
+PASS Crawler performs hit reaction
+PASS Damage animation preserves collider size
+PASS Hit reaction recovers without changing collider
+PASS Second seed fires
+PASS Third seed fires
+PASS Empty weapon cannot fire a fourth seed
+PASS Pause freezes seed regeneration
+PASS Seed regrows automatically
+PASS Regrown charge can fire
+PASS Lethal seed disables the enemy hurtbox during its death animation
+PASS Enemy death animation finishes and destroys its GameObject
+PASS Pause blocks firing even with a regrown charge
+PASS Seed fires toward wisp
+PASS Seed hits trigger-based wisp and animates damage
+PASS Progress reload reads saved JSON
+PASS Death opens Game Over even on an untagged support; position=(144.85, -5.21)
+PASS Scene reload restores inventory, checkpoint, shortcut
+PASS Collected hook does not respawn
+PASS Arena activates encounter and boss HUD
+PASS Player falls through boss hurtbox instead of standing on its head
+PASS Touching boss deals contact damage and physically knocks player away
+PASS Contact damage cannot repeat every physics frame
+PASS Retreat resets boss without saving false victory
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss keeps neutral color without taking damage
+PASS Boss performs root strike and shockwave
+PASS Boss attacks damage actual player
+PASS Third boss attack cannot teleport or kill a distant player
+PASS Third attack grabs a nearby player
+PASS Boss has connected native anticipation, lift and throw animation clips
+PASS Grab position does not embed player inside boss collider
+PASS Pause freezes boss grab
+PASS Animated hand lifts player while boss gameplay collider remains unchanged
+PASS Throw deals two HP rather than lethal 22 HP
+PASS Throw sprite starts on the actual release frame
+PASS Throw momentum survives ordinary movement update and releases controls
+PASS Grab throw carries the player significantly farther before control resumes
+PASS Sword is explicitly equipped after restoring saved equipment
+PASS Real sword overlap removes configured damage exactly once (30); HP before=350, after=320
+PASS Boss flashes red only after damage
+PASS Boss returns to neutral after hit flash
+PASS Fixed pattern reaches the new thorn volley
+PASS First phase casts three actual two-damage projectiles
+PASS Actual swept boss projectile hits player
+PASS Fixed pattern reaches sky rain
+PASS Sky rain marks lanes before spawning damaging thorns
+PASS Falling projectiles follow marked lanes instead of chasing a dodge; count=3
+PASS Pause freezes every boss projectile
+PASS Leaving marked lanes avoids sky rain damage
+PASS Fixed pattern reaches ground slam
+PASS A timed real jump clears the ground slam hitbox
+PASS Below half HP boss shortens readable tells and recovery
+PASS Rage transition and all four new native animation clips are connected
+PASS Last quarter HP remains above minimum fair warning time
+PASS Desperate phase still follows the fixed pattern
+PASS Low HP phase fires a faster five-thorn fan for three damage
+PASS Retreat clears every projectile and warning and resets rage
+PASS Mini-boss defeat opens the route without ending or pausing the level
+PASS Boss defeat opens eastern seal
+PASS Boss death finishes with no visible corpse silhouette in the level
+PASS Actual jump reaches new upper branch
+PASS Upper optional cache saves immediately
+PASS Text fits: CharackterInfo at 1600x900
+PASS Text stays on screen: CharackterInfo
+PASS Text fits: Character Title at 1600x900
+PASS Text stays on screen: Character Title
+PASS Text fits: Equipment Title at 1600x900
+PASS Text stays on screen: Equipment Title
+PASS Text fits: Text at 1600x900
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1600x900
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1600x900
+PASS Text stays on screen: Text
+PASS Text fits: Close Hint at 1600x900
+PASS Text stays on screen: Close Hint
+PASS Character panel displays collected seal
+PASS Text fits: CharackterInfo at 1280x960
+PASS Text stays on screen: CharackterInfo
+PASS Text fits: Character Title at 1280x960
+PASS Text stays on screen: Character Title
+PASS Text fits: Equipment Title at 1280x960
+PASS Text stays on screen: Equipment Title
+PASS Text fits: Text at 1280x960
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1280x960
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1280x960
+PASS Text stays on screen: Text
+PASS Text fits: Close Hint at 1280x960
+PASS Text stays on screen: Close Hint
+PASS Text fits: CharackterInfo at 1280x960
+PASS Text stays on screen: CharackterInfo
+PASS Text fits: Character Title at 1280x960
+PASS Text stays on screen: Character Title
+PASS Text fits: Equipment Title at 1280x960
+PASS Text stays on screen: Equipment Title
+PASS Text fits: Text at 1280x960
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1280x960
+PASS Text stays on screen: Text
+PASS Text fits: Text at 1280x960
+PASS Text stays on screen: Text
+PASS Text fits: Close Hint at 1280x960
+PASS Text stays on screen: Close Hint
+PASS Exit displays localized E prompt when nearby
+PASS Forest exit records level completion
+PASS World-map button displays persistent completed badge
+PASS Completed Arama remains accessible for exploration
+PASS Saved defeated boss does not restart after scene reload
+PASS Saved defeated boss has no ghost sprite after scene reload
+PASS Core items and completion survive cache and scene reload alongside optional discoveries
+PASS Thornshoot fires at legacy wall fixture
+PASS Thorn seed preserves legacy DestructibleWall behavior
+PASS Training without a ranged weapon has no orphan charge HUD
+PASS Death without any ground contact still opens restart menu
+PASS Training contains enough enemies to complete its objective
+PASS Actual training deaths register exactly once
+PASS Training no longer forces an automatic map transition after combat
+PASS Explicit training skip returns to the world map

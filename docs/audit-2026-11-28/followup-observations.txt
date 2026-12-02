@@ -1,0 +1,14 @@
+SCENE Arama missingScripts=0 players=1 audioListeners=1
+FERRY-ONLY reward visible in Arama catalog=False
+ARAMA secrets after shared training Moss Heart=1
+RESET simulation: deleted Batava key, cached abbot=True
+RESET simulation: next Save recreates deleted progress=True
+SCENE Batava missingScripts=0 players=1 audioListeners=1
+ABBOT early staircase engagement=True player=(147.00, -2.71, 0.00)
+SCENE Map missingScripts=0 players=0 audioListeners=1
+SCENE ChoiseCharacter missingScripts=0 players=0 audioListeners=1
+SCENE Traning missingScripts=0 players=1 audioListeners=1
+SCENE Arama missingScripts=0 players=1 audioListeners=1
+SCENE Batava missingScripts=0 players=1 audioListeners=1
+SPEAR same-slot equip Sword leaves spear held=True
+Follow-up completed; no destructive ClearCache call was made. Cached-reset hazard was isolated using a temporary Batava key.

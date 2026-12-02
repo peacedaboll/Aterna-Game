@@ -1,0 +1,39 @@
+PASS Real player lands on lower surface shelf 67
+PASS Lower shelf graphics remain visible outside Rootways 67
+PASS Real player lands on lower surface shelf 145
+PASS Lower shelf graphics remain visible outside Rootways 145
+PASS Grounded rest begins without instant healing
+PASS Rest anticipation cannot heal early
+PASS Pause freezes rest without granting healing
+PASS Completed safe rest heals and exits its animation
+PASS Actual jump starts at the lantern
+PASS Airborne rest is rejected without healing
+PASS Rest can start after landing
+PASS Movement cancels rest without granting its reward
+PASS Another grounded rest starts
+PASS Damage interrupts rest without later invisible healing
+PASS Cancelled rest never heals on its former completion time
+PASS Keeper owns a real patrol exclusion zone
+PASS Keeper conversation opens after real slow approach
+PASS Crawler cannot damage a player reading in the Keeper niche
+PASS Refuge cannot be used to make protected sword attacks
+PASS Refuge rejects offensive casts without spending focus
+PASS Refuge rejects protected shots without consuming ammunition
+PASS Enemies continue moving outside the sanctuary
+PASS Crawler has connected secondary motion and death animation
+PASS Lethal hit immediately removes enemy collision but preserves a fading death pose
+PASS Enemy death animation finishes and removes its body
+PASS Fork, notification and charge panels do not overlap at (1920, 1080)
+PASS Notification keeps the player visible at (1920, 1080)
+PASS Message panels stay inside the screen at (1920, 1080)
+PASS Fork, notification and charge panels do not overlap at (1600, 900)
+PASS Notification keeps the player visible at (1600, 900)
+PASS Message panels stay inside the screen at (1600, 900)
+PASS Fork, notification and charge panels do not overlap at (1280, 960)
+PASS Notification keeps the player visible at (1280, 960)
+PASS Message panels stay inside the screen at (1280, 960)
+FAIL Rootwell seal and its hint remain visible on the surface
+FAIL System.Exception: Rootwell seal and its hint remain visible on the surface at (219.00, -2.63)
+  at AramaRepairChecks.Check (System.Boolean ok, System.String label) [0x0003e] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\AramaRepairChecks.cs:21 
+  at AramaRepairChecks+<Run>d__21.MoveNext () [0x00d76] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\AramaRepairChecks.cs:58 
+  at AramaRepairChecks+<Start>d__20.MoveNext () [0x00085] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\AramaRepairChecks.cs:35 

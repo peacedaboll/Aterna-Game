@@ -1,0 +1,23 @@
+PASS Abbot can threaten a stationary ranged camper on the raised refuge without the ordinary arena guard
+PASS Raised-position punishment is bounded, not instant death
+PASS Leaving arena resets boss and hides health
+PASS Inventory opens
+PASS Spear equips from inventory
+PASS Spear is still winding up at 0.12 seconds
+PASS Spear hit resolves in extended pose, then recovers
+PASS Heavy spear technique starts
+PASS Heavy spear has a distinct harmless windup
+PASS Heavy spear damage resolves at the extended thrust
+PASS Heavy spear keeps its recovery instead of snapping to idle
+PASS Heavy spear recovery ends
+PASS Dive takes ownership of underwater motion
+PASS Water does not erase forced knockback
+PASS Swimming resumes after forced motion ends
+PASS Leaving water restores gravity
+PASS Batava rest begins at safe lantern
+PASS Rest does not heal instantly
+PASS Movement interrupts rest without healing or saving
+PASS Interrupted rest can be started again
+PASS Completed rest heals and saves checkpoint
+PASS Defeated Arama bosses do not resurrect their HUD
+NOTE: staged regression checks, not a complete manual playthrough.

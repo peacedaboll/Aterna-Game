@@ -1,0 +1,113 @@
+PASS Arama has the unified thirteen-entry inventory and abilities component
+PASS Opening inventory pauses the world
+PASS Repeated open requests preserve inventory pause ownership
+PASS Locked hook cannot be equipped from its card
+PASS Locked abilities cannot activate through the menu
+PASS Area map cannot open on top of inventory
+PASS Inventory text fits sword / Russian / (1920, 1080) 
+PASS Inventory text fits hook / Russian / (1920, 1080) 
+PASS Inventory text fits thornshoot / Russian / (1920, 1080) 
+PASS Inventory text fits cleave / Russian / (1920, 1080) 
+PASS Inventory text fits restore / Russian / (1920, 1080) 
+PASS Inventory text fits rootstep / Russian / (1920, 1080) 
+PASS Inventory text fits arama.moss-heart / Russian / (1920, 1080) 
+PASS Inventory text fits arama.seed-core / Russian / (1920, 1080) 
+PASS Inventory text fits arama.regent-seal / Russian / (1920, 1080) 
+PASS Inventory text fits rootdash / Russian / (1920, 1080) 
+PASS Inventory text fits livingmoss / Russian / (1920, 1080) 
+PASS Inventory text fits sprout / Russian / (1920, 1080) 
+PASS Inventory text fits arama.dawn-memory / Russian / (1920, 1080) 
+PASS Inventory text fits sword / Russian / (1280, 960) 
+PASS Inventory text fits hook / Russian / (1280, 960) 
+PASS Inventory text fits thornshoot / Russian / (1280, 960) 
+PASS Inventory text fits cleave / Russian / (1280, 960) 
+PASS Inventory text fits restore / Russian / (1280, 960) 
+PASS Inventory text fits rootstep / Russian / (1280, 960) 
+PASS Inventory text fits arama.moss-heart / Russian / (1280, 960) 
+PASS Inventory text fits arama.seed-core / Russian / (1280, 960) 
+PASS Inventory text fits arama.regent-seal / Russian / (1280, 960) 
+PASS Inventory text fits rootdash / Russian / (1280, 960) 
+PASS Inventory text fits livingmoss / Russian / (1280, 960) 
+PASS Inventory text fits sprout / Russian / (1280, 960) 
+PASS Inventory text fits arama.dawn-memory / Russian / (1280, 960) 
+PASS Inventory text fits sword / English / (1920, 1080) 
+PASS Inventory text fits hook / English / (1920, 1080) 
+PASS Inventory text fits thornshoot / English / (1920, 1080) 
+PASS Inventory text fits cleave / English / (1920, 1080) 
+PASS Inventory text fits restore / English / (1920, 1080) 
+PASS Inventory text fits rootstep / English / (1920, 1080) 
+PASS Inventory text fits arama.moss-heart / English / (1920, 1080) 
+PASS Inventory text fits arama.seed-core / English / (1920, 1080) 
+PASS Inventory text fits arama.regent-seal / English / (1920, 1080) 
+PASS Inventory text fits rootdash / English / (1920, 1080) 
+PASS Inventory text fits livingmoss / English / (1920, 1080) 
+PASS Inventory text fits sprout / English / (1920, 1080) 
+PASS Inventory text fits arama.dawn-memory / English / (1920, 1080) 
+PASS Inventory text fits sword / English / (1280, 960) 
+PASS Inventory text fits hook / English / (1280, 960) 
+PASS Inventory text fits thornshoot / English / (1280, 960) 
+PASS Inventory text fits cleave / English / (1280, 960) 
+PASS Inventory text fits restore / English / (1280, 960) 
+PASS Inventory text fits rootstep / English / (1280, 960) 
+PASS Inventory text fits arama.moss-heart / English / (1280, 960) 
+PASS Inventory text fits arama.seed-core / English / (1280, 960) 
+PASS Inventory text fits arama.regent-seal / English / (1280, 960) 
+PASS Inventory text fits rootdash / English / (1280, 960) 
+PASS Inventory text fits livingmoss / English / (1280, 960) 
+PASS Inventory text fits sprout / English / (1280, 960) 
+PASS Inventory text fits arama.dawn-memory / English / (1280, 960) 
+PASS Closing inventory restores gameplay time
+PASS A fresh hook no longer grants a technique without exploration
+PASS Finding the cleave rune permanently unlocks its technique
+PASS Owned equipment can be selected while the inventory itself is paused
+PASS Ordinary gameplay hotkeys cannot bypass pause
+PASS Saved equipment selection and ownership survive scene reload
+PASS Grapple starts before inventory equipment test
+PASS Equipping sword from paused inventory immediately releases the hook
+PASS Grounded cleave spends one focus and starts a committed windup
+PASS Inventory and equipment changes cannot interrupt a committed ability
+PASS Cleave damages a real crawler once for 150 percent sword damage
+PASS Cleave cooldown rejects repeat use without spending focus
+PASS A real basic sword hit restores one focus, including a lethal hit
+PASS Healing remains locked before the Keeper meeting
+PASS Keeper unlocks healing that spends two focus
+PASS Pause freezes healing before its completion
+PASS Resumed healing restores exactly two health
+PASS Healing cannot bypass its cooldown or focus cost
+PASS Learned healing remains available after reload
+PASS Incoming damage interrupts healing without refund or delayed healing
+PASS Cleave can start inside the actual boss arena
+PASS Ability windup does not grant invulnerability to boss damage
+PASS Inventory can reopen after interruption
+PASS Opening pause menu closes inventory without accidentally resuming the world
+PASS Death closes inventory and prevents reopening it
+PASS Dead players cannot use active abilities
+PASS Old saves derive all owned equipment, abilities and relics without deleting progress
+PASS Unlocked descriptions fit sword / Russian
+PASS Unlocked descriptions fit hook / Russian
+PASS Unlocked descriptions fit thornshoot / Russian
+PASS Unlocked descriptions fit cleave / Russian
+PASS Unlocked descriptions fit restore / Russian
+PASS Unlocked descriptions fit rootstep / Russian
+PASS Unlocked descriptions fit arama.moss-heart / Russian
+PASS Unlocked descriptions fit arama.seed-core / Russian
+PASS Unlocked descriptions fit arama.regent-seal / Russian
+PASS Unlocked descriptions fit rootdash / Russian
+PASS Unlocked descriptions fit livingmoss / Russian
+PASS Unlocked descriptions fit sprout / Russian
+PASS Unlocked descriptions fit arama.dawn-memory / Russian
+PASS Unlocked descriptions fit sword / English
+PASS Unlocked descriptions fit hook / English
+PASS Unlocked descriptions fit thornshoot / English
+PASS Unlocked descriptions fit cleave / English
+PASS Unlocked descriptions fit restore / English
+PASS Unlocked descriptions fit rootstep / English
+PASS Unlocked descriptions fit arama.moss-heart / English
+PASS Unlocked descriptions fit arama.seed-core / English
+PASS Unlocked descriptions fit arama.regent-seal / English
+PASS Unlocked descriptions fit rootdash / English
+PASS Unlocked descriptions fit livingmoss / English
+PASS Unlocked descriptions fit sprout / English
+PASS Unlocked descriptions fit arama.dawn-memory / English
+PASS Arama relics and learned powers do not leak into the training scene
+PASS The unified inventory also opens in Training

@@ -1,0 +1,42 @@
+PASS Arama contains all expected regular enemies: 9
+FAIL Arama ThornCrawler @ (8.06, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.70, late=0.00, reversals=0
+PASS Arama ThornCrawler @ (8.06, -4.41, 0.00) stays on its traversable ground/flight lane
+FAIL Arama LanternWisp @ (32.87, 2.50, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.40, late=0.00, reversals=0
+PASS Arama LanternWisp @ (32.87, 2.50, 0.00) stays on its traversable ground/flight lane
+FAIL Arama ThornCrawler @ (36.56, 0.19, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.70, late=0.00, reversals=0
+PASS Arama ThornCrawler @ (36.56, 0.19, 0.00) stays on its traversable ground/flight lane
+FAIL Arama ThornCrawler @ (39.56, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.70, late=0.00, reversals=0
+PASS Arama ThornCrawler @ (39.56, -4.41, 0.00) stays on its traversable ground/flight lane
+FAIL Arama LanternWisp @ (76.87, 0.40, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.40, late=0.00, reversals=0
+PASS Arama LanternWisp @ (76.87, 0.40, 0.00) stays on its traversable ground/flight lane
+FAIL Arama ThornCrawler @ (116.56, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.70, late=0.00, reversals=0
+PASS Arama ThornCrawler @ (116.56, -4.41, 0.00) stays on its traversable ground/flight lane
+FAIL Arama LanternWisp @ (128.87, 0.00, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.40, late=0.00, reversals=0
+PASS Arama LanternWisp @ (128.87, 0.00, 0.00) stays on its traversable ground/flight lane
+FAIL Arama LanternWisp @ (163.87, -0.10, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.40, late=0.00, reversals=0
+PASS Arama LanternWisp @ (163.87, -0.10, 0.00) stays on its traversable ground/flight lane
+FAIL Arama ThornCrawler @ (171.56, -4.41, 0.00) patrols without player and keeps moving after reaching an endpoint; span=1.70, late=0.00, reversals=0
+PASS Arama ThornCrawler @ (171.56, -4.41, 0.00) stays on its traversable ground/flight lane
+PASS Arama pause freezes every NPC
+PASS Traning contains all expected regular enemies: 10
+FAIL Traning Enemy @ (-6.95, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy @ (-6.95, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (1) @ (-4.17, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (1) @ (-4.17, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (2) @ (3.07, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (2) @ (3.07, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (3) @ (6.64, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (3) @ (6.64, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (4) @ (11.73, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (4) @ (11.73, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (5) @ (17.92, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (5) @ (17.92, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (6) @ (22.47, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (6) @ (22.47, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (7) @ (27.48, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (7) @ (27.48, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (8) @ (37.05, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (8) @ (37.05, -4.99, 0.00) stays on its traversable ground/flight lane
+FAIL Traning Enemy (9) @ (44.55, -4.99, 0.00) patrols without player and keeps moving after reaching an endpoint; span=0.00, late=0.00, reversals=0
+PASS Traning Enemy (9) @ (44.55, -4.99, 0.00) stays on its traversable ground/flight lane
+PASS Traning pause freezes every NPC

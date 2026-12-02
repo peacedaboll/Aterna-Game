@@ -1,0 +1,2 @@
+4:3 captures completed; original GameView size restored by cleanup.
+PROFILE EXACT RESTORE=True training=True

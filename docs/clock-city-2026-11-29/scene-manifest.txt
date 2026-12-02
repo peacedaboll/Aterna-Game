@@ -1,0 +1,9 @@
+Assets/Scenes/Menu.unity enabled=True
+Assets/Scenes/ChoiseCharacter.unity enabled=True
+Assets/Scenes/Traning.unity enabled=True
+Assets/Scenes/Map.unity enabled=True
+Assets/Scenes/Load Scene.unity enabled=True
+Assets/Scenes/Arama.unity enabled=True
+Assets/Scenes/Batava.unity enabled=True
+Assets/Scenes/CTown.unity enabled=True
+Assets/Scenes/ZeroHour.unity enabled=True

@@ -1,0 +1,8 @@
+PASS SettingsButton usable
+PASS SettingsButton callback assigned
+PASS fresh process restores settings window toggle matches saved mode
+PASS fresh process restores settings window checkmark visible
+PASS fresh process restores settings language
+PASS fresh process restores settings volume
+PASS fresh process restores settings dropdown resolution
+PASS fresh process restores settings actual resolution 1280x720

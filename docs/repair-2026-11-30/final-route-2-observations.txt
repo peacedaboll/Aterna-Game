@@ -1,0 +1,128 @@
+PASS V1 migration keeps old credit/XP separately and starts real trials at hub
+PASS Migrated record validates
+FINAL ROUTE: setup profile contains three completed chapters; actor immune and roaming enemies removed; prepared waves/bosses killed by fixture API after their real trigger. Geometry uses speed 5; NOT a fair-combat completion. Vesper=False
+PASS Four authored final encounters replace three prototypes
+PASS Choose root trial from hub
+PASS Physical route reaches 52.8 height 1.2 actual=(52.35, 1.35) grounded=True
+PASS Root first growth breaks through real melee
+PASS Physical route reaches 57 height 1.2 actual=(56.59, 1.35) grounded=True
+PASS Physical route reaches 59 height 3 actual=(59.00, 3.09) grounded=True
+PASS Physical route reaches 64 height 4.8 actual=(63.89, 4.90) grounded=True
+PASS Root second growth reached on branches
+PASS Physical route reaches 69 height 6.6 actual=(68.86, 6.69) grounded=True
+PASS Physical route reaches 74 height 8.4 actual=(73.86, 8.50) grounded=True
+PASS Physical route reaches 78 height 8.4 actual=(77.59, 8.50) grounded=True
+PASS Root puzzle preparation persists before boss
+PASS Physical route reaches 89 height 1.2 actual=(89.00, 1.34) grounded=True
+PASS Final boss 0 actually starts and seals arena
+PASS Final boss 0 death clears body and arena
+PASS Physical route reaches 42 height 1.2 actual=(42.44, 1.35) grounded=True
+PASS Root returns to hub
+PASS Physical route reaches 14 height 1.2 actual=(13.55, 1.35) grounded=True
+PASS Choose copper trial
+PASS Physical route reaches 127 height -14.8 actual=(126.55, -14.66) grounded=True
+PASS First pressure valve opens
+PASS Physical route reaches 131 height -13 actual=(130.95, -12.91) grounded=True
+PASS Physical route reaches 137 height -11.2 actual=(136.59, -11.10) grounded=True
+PASS Second pressure valve opens
+PASS Pressure valves start a finite wave before warden
+PASS Copper wave completion persists
+PASS Physical route reaches 160 height -14.8 actual=(159.61, -14.66) grounded=True
+PASS Final boss 1 actually starts and seals arena
+PASS Final boss 1 death clears body and arena
+PASS Physical route reaches 122 height -14.8 actual=(122.39, -14.66) grounded=True
+PASS Copper returns to hub
+PASS Physical route reaches 23 height 1.2 actual=(22.55, 1.35) grounded=True
+PASS Choose dial trial
+PASS Physical route reaches 195 height 17 actual=(194.97, 17.09) grounded=True
+PASS Physical route reaches 199 height 18.8 actual=(198.97, 18.90) grounded=True
+PASS First dial control reached
+PASS Heroine freezes final counterweight
+PASS Heroine jumps to final counterweight
+PASS Physical route reaches 206 height 20.4 actual=(205.60, 20.64) grounded=True
+PASS Leave dial counterweight
+PASS Physical route reaches 212 height 22.4 actual=(211.56, 22.50) grounded=True
+PASS Physical route reaches 217 height 24.2 actual=(216.78, 24.30) grounded=True
+PASS Upper dial control persists preparation
+PASS Physical route reaches 226 height 15.2 actual=(226.00, 15.34) grounded=True
+PASS Final boss 2 actually starts and seals arena
+PASS Final boss 2 death clears body and arena
+PASS Three wardens do not falsely finish the game
+PASS Physical route reaches 191 height 15.2 actual=(191.44, 15.35) grounded=True
+PASS Dial returns to hub
+PASS Physical route reaches 29 height 1.2 actual=(28.55, 1.35) grounded=True
+PASS Three seals open convergence hall
+PASS Physical route reaches 266 height 1.2 actual=(265.56, 1.35) grounded=True
+PASS Convergence starts its own finite mixed assault
+PASS Convergence clears separately from wardens
+PASS Physical route reaches 294 height 1.2 actual=(293.59, 1.35) grounded=True
+PASS Physical route reaches 304 height 1.2 actual=(303.61, 1.35) grounded=True
+PASS Nameless Hour begins only after convergence
+PASS Final boss reaches second phase
+PASS Final boss reaches third phase before death
+PASS Final death begins epilogue before completion flag
+PASS Credits save real final completion
+PASS Credits return to completed world map
+FINAL ROUTE: setup profile contains three completed chapters; actor immune and roaming enemies removed; prepared waves/bosses killed by fixture API after their real trigger. Geometry uses speed 5; NOT a fair-combat completion. Vesper=True
+PASS Four authored final encounters replace three prototypes
+PASS Choose root trial from hub
+PASS Physical route reaches 52.8 height 1.2 actual=(52.35, 1.35) grounded=True
+PASS Root first growth breaks through real melee
+PASS Physical route reaches 57 height 1.2 actual=(56.59, 1.35) grounded=True
+PASS Physical route reaches 59 height 3 actual=(59.00, 3.09) grounded=True
+PASS Physical route reaches 64 height 4.8 actual=(63.89, 4.90) grounded=True
+PASS Root second growth reached on branches
+PASS Physical route reaches 69 height 6.6 actual=(68.86, 6.69) grounded=True
+PASS Physical route reaches 74 height 8.4 actual=(73.86, 8.50) grounded=True
+PASS Physical route reaches 78 height 8.4 actual=(77.59, 8.50) grounded=True
+PASS Root puzzle preparation persists before boss
+PASS Physical route reaches 89 height 1.2 actual=(89.00, 1.34) grounded=True
+PASS Final boss 0 actually starts and seals arena
+PASS Final boss 0 death clears body and arena
+PASS Physical route reaches 42 height 1.2 actual=(42.44, 1.35) grounded=True
+PASS Root returns to hub
+PASS Physical route reaches 14 height 1.2 actual=(13.55, 1.35) grounded=True
+PASS Choose copper trial
+PASS Physical route reaches 127 height -14.8 actual=(126.55, -14.66) grounded=True
+PASS First pressure valve opens
+PASS Physical route reaches 131 height -13 actual=(130.95, -12.91) grounded=True
+PASS Physical route reaches 137 height -11.2 actual=(136.59, -11.10) grounded=True
+PASS Second pressure valve opens
+PASS Pressure valves start a finite wave before warden
+PASS Copper wave completion persists
+PASS Physical route reaches 160 height -14.8 actual=(159.61, -14.66) grounded=True
+PASS Final boss 1 actually starts and seals arena
+PASS Final boss 1 death clears body and arena
+PASS Physical route reaches 122 height -14.8 actual=(122.39, -14.66) grounded=True
+PASS Copper returns to hub
+PASS Physical route reaches 23 height 1.2 actual=(22.55, 1.35) grounded=True
+PASS Choose dial trial
+PASS Physical route reaches 195 height 17 actual=(194.97, 17.09) grounded=True
+PASS Physical route reaches 199 height 18.8 actual=(198.97, 18.90) grounded=True
+PASS First dial control reached
+PASS Vesper uses his own chain in final dial trial
+PASS Physical route reaches 206 height 20.4 actual=(206.00, 20.64) grounded=True
+PASS Leave dial counterweight
+PASS Physical route reaches 212 height 22.4 actual=(211.55, 22.49) grounded=True
+PASS Physical route reaches 217 height 24.2 actual=(216.77, 24.30) grounded=True
+PASS Upper dial control persists preparation
+PASS Physical route reaches 226 height 15.2 actual=(226.00, 15.34) grounded=True
+PASS Final boss 2 actually starts and seals arena
+PASS Final boss 2 death clears body and arena
+PASS Three wardens do not falsely finish the game
+PASS Physical route reaches 191 height 15.2 actual=(191.44, 15.35) grounded=True
+PASS Dial returns to hub
+PASS Physical route reaches 29 height 1.2 actual=(28.55, 1.35) grounded=True
+PASS Three seals open convergence hall
+PASS Physical route reaches 266 height 1.2 actual=(265.56, 1.35) grounded=True
+PASS Convergence starts its own finite mixed assault
+PASS Convergence clears separately from wardens
+PASS Physical route reaches 294 height 1.2 actual=(293.59, 1.35) grounded=True
+PASS Physical route reaches 304 height 1.2 actual=(303.61, 1.35) grounded=True
+PASS Nameless Hour begins only after convergence
+PASS Final boss reaches second phase
+PASS Final boss reaches third phase before death
+PASS Final death begins epilogue before completion flag
+PASS Credits save real final completion
+PASS Credits return to completed world map
+PROFILE EXACT RESTORE=True training=True

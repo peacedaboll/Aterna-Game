@@ -1,0 +1,55 @@
+PASS Rejected synthetic effects are absent from game Resources
+PASS Licensed stereo boss music imports: NamelessHour
+PASS Licensed stereo boss music imports: VaarperDuel
+PASS Final boss uses selected orchestral recording
+PASS Boss effects use the shared combat bank
+PASS Vaarper uses a different selected recording
+PASS Correct ending branch: Unmet
+PASS Credits cannot be skipped or escaped: Unmet
+PASS Repeated advance does not fast-forward credits: Unmet
+PASS Full credit duration precedes title: Unmet
+PASS Only centered continuation title remains: Unmet
+PASS Continuation title cannot be skipped: Unmet
+DIALOGUE Unmet ?: Рано или поздно ты поймёшь
+DIALOGUE Unmet СТРАННИЦА: Что?
+DIALOGUE Unmet ?: Тебе ещё предстоит это узнать
+PASS Exact dialogue and speakers: Unmet
+PASS Non-execution ending fades and returns to completed map: Unmet
+PASS Second cycle belongs only to Vaarper ending: Unmet
+PASS Correct ending branch: Spared
+PASS Credits cannot be skipped or escaped: Spared
+PASS Repeated advance does not fast-forward credits: Spared
+PASS Full credit duration precedes title: Spared
+PASS Only centered continuation title remains: Spared
+PASS Continuation title cannot be skipped: Spared
+DIALOGUE Spared ?: Ты осознаешь свой выбор?
+DIALOGUE Spared СТРАННИЦА: Ты про того, кто напал на меня?
+DIALOGUE Spared ?: Да
+DIALOGUE Spared СТРАННИЦА: Он тебе покажет!
+DIALOGUE Spared ?: Он со мной заодно
+PASS Exact dialogue and speakers: Spared
+PASS Non-execution ending fades and returns to completed map: Spared
+PASS Second cycle belongs only to Vaarper ending: Spared
+PASS Correct ending branch: Executed
+PASS Credits cannot be skipped or escaped: Executed
+PASS Repeated advance does not fast-forward credits: Executed
+PASS Full credit duration precedes title: Executed
+PASS Only centered continuation title remains: Executed
+PASS Continuation title cannot be skipped: Executed
+DIALOGUE Executed ?: Зря ты его убила... Ты за это заплатишь.
+PASS Exact dialogue and speakers: Executed
+PASS Execution ending requests application exit after threat and fade
+PASS Second cycle belongs only to Vaarper ending: Executed
+PASS Correct ending branch: Vaarper
+PASS Credits cannot be skipped or escaped: Vaarper
+PASS Repeated advance does not fast-forward credits: Vaarper
+PASS Full credit duration precedes title: Vaarper
+PASS Only centered continuation title remains: Vaarper
+PASS Continuation title cannot be skipped: Vaarper
+DIALOGUE Vaarper ?: Как в старые добрые?
+DIALOGUE Vaarper ВААРПЕР: Мы это ещё посмотрим!
+PASS Exact dialogue and speakers: Vaarper
+PASS Non-execution ending fades and returns to completed map: Vaarper
+PASS Second cycle belongs only to Vaarper ending: Vaarper
+SETTINGS EXACT RESTORE=True
+PROFILE EXACT RESTORE=True secondCycle=True training=True

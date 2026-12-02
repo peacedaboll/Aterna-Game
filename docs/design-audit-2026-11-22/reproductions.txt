@@ -1,0 +1,3 @@
+CONFIRMED Grapple acquires a trigger anchor through an intervening Ground-layer solid wall
+CONFIRMED Sword attack still deals damage after switching to hook during its hit delay: 50 -> 20
+CONFIRMED Two independent hazards can each damage the player in the same frame: 10 -> 8

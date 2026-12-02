@@ -1,0 +1,8 @@
+mechanics-results.txt PASS=32 FAIL=0
+followup-results.txt PASS=30 FAIL=0
+duel-results.txt PASS=4 FAIL=0
+training-regression.txt PASS=50 FAIL=0
+inventory-regression.txt PASS=168 FAIL=0
+poses-results.txt PASS=10 FAIL=0
+native-results.txt PASS=3 FAIL=0
+TOTAL PASS=297

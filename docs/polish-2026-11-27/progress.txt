@@ -1,0 +1,7 @@
+PASS Physics traversal reaches (184.30, -2.50); actual=(184.30, -2.44)
+PASS Physics traversal reaches (188.00, -2.50); actual=(187.98, -2.50)
+PASS Dive crosses beneath the solid culvert roof
+PASS Physics traversal reaches (191.40, -2.50); actual=(191.34, -2.50)
+PASS Physics traversal reaches (191.40, 1.50); actual=(191.40, 1.50)
+PASS Physics traversal reaches (194.50, 1.50); actual=(194.50, 1.50)
+PASS Exit shaft reaches real dry ground without teleporting or passing through terrain

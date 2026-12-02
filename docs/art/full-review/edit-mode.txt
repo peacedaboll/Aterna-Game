@@ -1,0 +1,153 @@
+PASS Menu: no missing scripts
+PASS Menu: localization key menu.start
+PASS Menu: localization key menu.settings
+PASS Menu: localization key menu.exit
+PASS Menu: localization key settings.back
+PASS Menu: localization key settings.title
+PASS Menu: localization key settings.windowed
+PASS Menu: localization key settings.windowed
+PASS Menu: localization key settings.resolution
+PASS Menu: localization key settings.volume
+PASS Menu: localization key settings.windowed
+PASS Menu: localization key settings.language
+PASS Menu: localization key settings.clear
+PASS Menu: localization key settings.clear_info
+PASS Menu: localization key settings.confirm
+PASS Menu: localization key yes
+PASS Menu: localization key no
+PASS Menu: localization key cancel
+PASS Menu: callback StartButton #0
+PASS Menu: callback SettingsButton #0
+PASS Menu: callback ExitButton #0
+PASS Menu: callback ExitSettings #0
+PASS Menu: callback ClearCacheButton #0
+PASS Menu: callback YesButton #0
+PASS Menu: callback NoButton #0
+PASS Menu: callback CancelButton #0
+INFO Menu: 76 objects, 131 scripts, 8 buttons
+PASS ChoiseCharacter: no missing scripts
+PASS ChoiseCharacter: localization key choice.title
+PASS ChoiseCharacter: callback MainPlayer #0
+INFO ChoiseCharacter: 8 objects, 15 scripts, 2 buttons
+PASS Traning: no missing scripts
+PASS Traning: localization key pause.title
+PASS Traning: localization key pause.resume
+PASS Traning: localization key menu.settings
+PASS Traning: localization key pause.main
+PASS Traning: localization key pause.quit
+PASS Traning: localization key pause.confirm
+PASS Traning: localization key yes
+PASS Traning: localization key no
+PASS Traning: localization key settings.back
+PASS Traning: localization key settings.title
+PASS Traning: localization key settings.windowed
+PASS Traning: localization key settings.windowed
+PASS Traning: localization key settings.resolution
+PASS Traning: localization key settings.volume
+PASS Traning: localization key settings.windowed
+PASS Traning: localization key settings.language
+PASS Traning: localization key settings.confirm
+PASS Traning: localization key yes
+PASS Traning: localization key no
+PASS Traning: localization key cancel
+PASS Traning: localization key character.title
+PASS Traning: localization key equipment.title
+PASS Traning: localization key character.close
+PASS Traning: localization key gameover.title
+PASS Traning: localization key gameover.message
+PASS Traning: localization key gameover.restart
+PASS Traning: localization key gameover.menu
+PASS Traning: callback ResumeButton #0
+PASS Traning: callback SettingsButton #0
+PASS Traning: callback MainMenuButton #0
+PASS Traning: callback QuitButton #0
+PASS Traning: callback YesButton #0
+PASS Traning: callback NoButton #0
+PASS Traning: callback ExitSettings #0
+PASS Traning: callback YesButton #0
+PASS Traning: callback NoButton #0
+PASS Traning: callback CancelButton #0
+PASS Traning: callback ContinueButton #0
+PASS Traning: callback SurrenderButton #0
+PASS Traning: no unavailable-weapon HUD
+INFO Traning: 147 objects, 237 scripts, 12 buttons
+PASS Map: no missing scripts
+PASS Map: localization key map.arama
+PASS Map: localization key arama.completed
+PASS Map: localization key map.arama
+PASS Map: localization key map.batava
+PASS Map: localization key map.batava
+PASS Map: localization key map.ctown
+PASS Map: localization key map.ctown
+PASS Map: localization key arama.already
+PASS Map: localization key arama.already_body
+PASS Map: localization key ok
+PASS Map: callback AramaMap #0
+PASS Map: callback OKButton #0
+INFO Map: 29 objects, 52 scripts, 4 buttons
+PASS Load Scene: no missing scripts
+PASS Load Scene: localization key loading.wait
+INFO Load Scene: 10 objects, 12 scripts, 0 buttons
+PASS Arama: no missing scripts
+PASS Arama: localization key character.name
+PASS Arama: localization key character.title
+PASS Arama: localization key equipment.title
+PASS Arama: localization key character.close
+PASS Arama: localization key character.abilities
+PASS Arama: localization key gameover.title
+PASS Arama: localization key gameover.message
+PASS Arama: localization key gameover.restart
+PASS Arama: localization key gameover.menu
+PASS Arama: localization key pause.title
+PASS Arama: localization key pause.resume
+PASS Arama: localization key menu.settings
+PASS Arama: localization key pause.main
+PASS Arama: localization key pause.quit
+PASS Arama: localization key pause.confirm
+PASS Arama: localization key yes
+PASS Arama: localization key no
+PASS Arama: localization key settings.back
+PASS Arama: localization key settings.title
+PASS Arama: localization key settings.windowed
+PASS Arama: localization key settings.windowed
+PASS Arama: localization key settings.resolution
+PASS Arama: localization key settings.volume
+PASS Arama: localization key settings.windowed
+PASS Arama: localization key settings.language
+PASS Arama: localization key settings.confirm
+PASS Arama: localization key yes
+PASS Arama: localization key no
+PASS Arama: localization key cancel
+PASS Arama: localization key hint.grapple
+PASS Arama: localization key arama.boss
+PASS Arama: localization key arama.level_victory
+PASS Arama: localization key arama.level_victory_body
+PASS Arama: localization key arama.map
+PASS Arama: localization key arama.save_menu
+PASS Arama: localization key arama.exit_hint
+PASS Arama: localization key arama.fork_hint
+PASS Arama: callback MapButton #0
+PASS Arama: callback SurrenderButton #0
+PASS Arama: callback ResumeButton #0
+PASS Arama: callback SettingsButton #0
+PASS Arama: callback MainMenuButton #0
+PASS Arama: callback QuitButton #0
+PASS Arama: callback YesButton #0
+PASS Arama: callback NoButton #0
+PASS Arama: callback ExitSettings #0
+PASS Arama: callback YesButton #0
+PASS Arama: callback NoButton #0
+PASS Arama: callback CancelButton #0
+PASS Arama: callback MapButton #0
+PASS Arama: callback MainMenuButton #0
+PASS Arama: callback ExitHint #0
+PASS Arama: boss HP and HUD references
+PASS Arama: one reaction per enemy
+PASS Arama: exit references
+PASS Arama: one charge HUD
+PASS Arama: old gun image hidden; living relic installed
+INFO Arama: 454 objects, 362 scripts, 15 buttons
+PASS Batava: no missing scripts
+INFO Batava: 1 objects, 0 scripts, 0 buttons
+PASS CTown: no missing scripts
+INFO CTown: 1 objects, 0 scripts, 0 buttons

@@ -1,0 +1,271 @@
+Traning	Upper optional trial	(22.00, 2.93, 0.00)	(8.00, 0.55, 0.00)	True
+Traning	Upper first step	(5.00, 1.23, 0.00)	(3.00, 0.55, 0.00)	True
+Traning	Exit dais	(102.00, -0.28, 0.00)	(12.00, 0.55, 0.00)	False
+Traning	Far bank	(78.00, -0.28, 0.00)	(44.00, 0.55, 0.00)	False
+Traning	Practice courtyard	(33.00, -0.28, 0.00)	(26.00, 0.55, 0.00)	False
+Traning	Entrance terrace	(6.00, -0.28, 0.00)	(28.00, 0.55, 0.00)	False
+Traning	Upper hook launch	(44.00, 1.73, 0.00)	(4.00, 0.55, 0.00)	True
+Traning	East boundary	(108.00, 4.00, 0.00)	(1.00, 16.00, 0.00)	False
+Traning	Upper landing	(59.00, 1.73, 0.00)	(5.00, 0.55, 0.00)	True
+Traning	Upper second step	(10.00, 2.73, 0.00)	(3.00, 0.55, 0.00)	True
+Traning	Upper overlook	(16.00, 3.93, 0.00)	(6.00, 0.55, 0.00)	True
+Traning	West boundary	(-8.00, 4.00, 0.00)	(1.00, 16.00, 0.00)	False
+Traning	Training dry brambles	(70.00, 1.80, 0.00)	(0.65, 3.60, 0.00)	False
+Arama	CrumblingPlatform	(137.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	BrambleBarrier	(166.00, -3.40, 0.00)	(1.30, 2.00, 0.00)	False
+Arama	BrambleBarrier	(21.00, -3.40, 0.00)	(1.30, 2.00, 0.00)	False
+Arama	CrumblingPlatform	(147.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	CrumblingPlatform	(152.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	CrumblingPlatform	(142.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	Upper trail step I	(11.50, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Hidden hunter cache	(145.00, -6.78, 0.00)	(4.00, 0.55, 0.00)	False
+Arama	Regent seal — opens after victory	(212.00, -0.20, 0.00)	(0.70, 9.00, 0.00)	False
+Arama	14 Heartward walk	(320.00, -4.68, 0.00)	(16.00, 0.55, 0.00)	False
+Arama	Upper briar gallery	(31.00, -0.08, 0.00)	(10.00, 0.55, 0.00)	True
+Arama	Upper western ruins	(23.00, -0.08, 0.00)	(5.00, 0.55, 0.00)	True
+Arama	Upper crown node balcony	(298.00, -0.48, 0.00)	(8.00, 0.55, 0.00)	True
+Arama	Upper aftermath step III	(229.50, -0.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper eastern ruins	(40.00, -0.08, 0.00)	(10.00, 0.55, 0.00)	True
+Arama	Final eastern forest edge	(393.00, -0.20, 0.00)	(1.00, 9.00, 0.00)	False
+Arama	Western vaulted ceiling	(108.00, -6.28, 0.00)	(56.00, 0.55, 0.00)	True
+Arama	Upper return step II	(47.00, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	08 Released roots	(218.00, -4.40, 0.00)	(0.00, 0.00, 0.00)	False
+Arama	Upper aftermath step I	(221.50, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Seed garden	(153.00, -12.28, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	Arena refuge east	(207.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Shield hall	(201.00, -12.28, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	Upper return step I	(51.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	06 Bellwood approach	(167.00, -4.68, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	02 Gap landing	(35.00, -4.68, 0.00)	(10.00, 0.55, 0.00)	False
+Arama	Mor’Grath — Root Devourer	(201.00, -2.60, 0.00)	(2.80, 3.60, 0.00)	False
+Arama	Upper Seed altar	(133.00, -9.78, 0.00)	(4.00, 0.55, 0.00)	True
+Arama	16 Mother arena	(358.00, -4.68, 0.00)	(36.00, 0.55, 0.00)	False
+Arama	Rootwell bridge	(212.50, -12.28, 0.00)	(2.00, 0.55, 0.00)	False
+Arama	04 Far ravine landing	(94.00, -4.68, 0.00)	(10.00, 0.55, 0.00)	False
+Arama	Upper return stair I	(60.00, -10.58, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	07 Hollow Regent arena	(194.50, -4.68, 0.00)	(35.00, 0.55, 0.00)	False
+Arama	Pendulum refuge	(116.50, -3.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper trail step III	(19.50, -0.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper gallery shortcut gate	(24.00, 1.70, 0.00)	(0.65, 3.00, 0.00)	False
+Arama	17 Dawn threshold	(384.00, -4.68, 0.00)	(16.00, 0.55, 0.00)	False
+Arama	Sanctuary bridge	(113.50, -12.78, 0.00)	(2.00, 0.55, 0.00)	False
+Arama	Seed garden dry brambles	(131.50, -8.30, 0.00)	(0.65, 3.40, 0.00)	False
+Arama	Upper treasury step	(22.00, 1.43, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	05 Clockwork roots	(116.00, -4.68, 0.00)	(34.00, 0.55, 0.00)	False
+Arama	12 Outer node garden	(278.00, -4.68, 0.00)	(16.00, 0.55, 0.00)	False
+Arama	Rootwell landing	(219.00, -12.28, 0.00)	(10.00, 0.55, 0.00)	False
+Arama	04 Root island	(76.00, -3.28, 0.00)	(8.00, 0.55, 0.00)	False
+Arama	Upper return stair III	(64.00, -7.58, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper return stair II	(62.00, -9.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	11 Root threshold	(263.00, -4.68, 0.00)	(14.00, 0.55, 0.00)	False
+Arama	01 Briar steps	(17.00, -4.68, 0.00)	(18.00, 0.55, 0.00)	False
+Arama	Upper Seed alcove step I	(125.00, -11.78, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	09 Lower thorn passage	(234.00, -4.68, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	Western return roots	(70.00, -12.08, 0.00)	(24.00, 0.55, 0.00)	False
+Arama	Underpass bridge	(140.50, -12.78, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Garden bridge	(166.00, -12.78, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Drowned steps	(178.00, -13.28, 0.00)	(18.00, 0.55, 0.00)	False
+Arama	Mother's eastern seal	(376.00, -0.20, 0.00)	(0.70, 11.00, 0.00)	False
+Arama	Western cliff	(-17.00, -0.20, 0.00)	(1.00, 9.00, 0.00)	False
+Arama	Upper root treasury	(28.00, 2.93, 0.00)	(8.00, 0.55, 0.00)	True
+Arama	Upper trail step II	(15.50, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper aftermath step II	(225.50, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	10 Forest threshold	(250.00, -4.68, 0.00)	(12.00, 0.55, 0.00)	False
+Arama	Upper dawn memory alcove	(382.00, -0.48, 0.00)	(4.00, 0.55, 0.00)	True
+Arama	Arena refuge west	(184.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper crown stair II	(292.50, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Eastern living root passage	(259.00, -0.20, 0.00)	(0.60, 10.00, 0.00)	False
+Arama	Eastern vaulted ceiling	(183.00, -6.28, 0.00)	(62.00, 0.55, 0.00)	True
+Arama	Ravine rescue ledge	(67.00, -6.48, 0.00)	(4.00, 0.55, 0.00)	False
+Arama	Bellwood balcony	(164.00, -1.58, 0.00)	(4.00, 0.55, 0.00)	True
+Arama	15 Quiet approach	(334.00, -4.68, 0.00)	(12.00, 0.55, 0.00)	False
+Arama	Lantern sanctuary	(99.00, -12.28, 0.00)	(24.00, 0.55, 0.00)	False
+Arama	Below the old bridge	(127.00, -13.28, 0.00)	(22.00, 0.55, 0.00)	False
+Arama	Return tide balcony collision	(387.00, 1.25, 0.00)	(4.00, 0.70, 0.00)	True
+Arama	Three feeding roots	(340.00, -0.20, 0.00)	(0.70, 11.00, 0.00)	False
+Arama	Upper Regent treasury	(235.00, -0.08, 0.00)	(8.00, 0.55, 0.00)	True
+Arama	Upper Seed alcove step II	(129.00, -10.28, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	13 Crown garden	(299.00, -4.68, 0.00)	(26.00, 0.55, 0.00)	False
+Arama	Upper crown stair I	(289.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Eastern Rootwell	(219.00, -4.15, 0.00)	(4.00, 0.45, 0.00)	False
+Arama	03 Relic grove	(50.50, -4.68, 0.00)	(21.00, 0.55, 0.00)	False
+Arama	Western return bridge	(84.50, -12.18, 0.00)	(2.00, 0.55, 0.00)	False
+Arama	Bellwood balcony step	(160.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Aftermath shaft east rim	(222.50, -4.68, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Aftermath shaft west rim	(214.50, -4.68, 0.00)	(5.00, 0.55, 0.00)	False
+Arama	Western sealed treasury	(26.00, 4.50, 0.00)	(0.60, 2.60, 0.00)	False
+Arama	01 Entrance — moss bank	(-4.00, -4.68, 0.00)	(24.00, 0.55, 0.00)	False
+Arama	Drowned bridge	(189.00, -12.78, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Under-cache ceiling	(144.00, -6.58, 0.00)	(16.00, 0.55, 0.00)	True
+Arama	CrumblingPlatform	(142.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	BrambleBarrier	(166.00, -3.40, 0.00)	(1.30, 2.00, 0.00)	False
+Arama	CrumblingPlatform	(147.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	CrumblingPlatform	(137.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	BrambleBarrier	(21.00, -3.40, 0.00)	(1.30, 2.00, 0.00)	False
+Arama	CrumblingPlatform	(152.00, -3.88, 0.00)	(2.70, 0.35, 0.00)	False
+Arama	Upper trail step I	(11.50, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Hidden hunter cache	(145.00, -6.78, 0.00)	(4.00, 0.55, 0.00)	False
+Arama	Regent seal — opens after victory	(212.00, -0.20, 0.00)	(0.00, 0.00, 0.00)	False
+Arama	14 Heartward walk	(320.00, -4.68, 0.00)	(16.00, 0.55, 0.00)	False
+Arama	Upper briar gallery	(31.00, -0.08, 0.00)	(10.00, 0.55, 0.00)	True
+Arama	Upper western ruins	(23.00, -0.08, 0.00)	(5.00, 0.55, 0.00)	True
+Arama	Upper crown node balcony	(298.00, -0.48, 0.00)	(8.00, 0.55, 0.00)	True
+Arama	Upper aftermath step III	(229.50, -0.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper eastern ruins	(40.00, -0.08, 0.00)	(10.00, 0.55, 0.00)	True
+Arama	Final eastern forest edge	(393.00, -0.20, 0.00)	(1.00, 9.00, 0.00)	False
+Arama	Western vaulted ceiling	(108.00, -6.28, 0.00)	(56.00, 0.55, 0.00)	True
+Arama	Upper return step II	(47.00, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	08 Released roots	(218.00, -4.40, 0.00)	(0.00, 0.00, 0.00)	False
+Arama	Upper aftermath step I	(221.50, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Seed garden	(153.00, -12.28, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	Arena refuge east	(207.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Shield hall	(201.00, -12.28, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	Upper return step I	(51.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	06 Bellwood approach	(167.00, -4.68, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	02 Gap landing	(35.00, -4.68, 0.00)	(10.00, 0.55, 0.00)	False
+Arama	Mor’Grath — Root Devourer	(201.00, -4.40, 0.00)	(0.00, 0.00, 0.00)	False
+Arama	Upper Seed altar	(133.00, -9.78, 0.00)	(4.00, 0.55, 0.00)	True
+Arama	16 Mother arena	(358.00, -4.68, 0.00)	(36.00, 0.55, 0.00)	False
+Arama	Rootwell bridge	(212.50, -12.28, 0.00)	(2.00, 0.55, 0.00)	False
+Arama	04 Far ravine landing	(94.00, -4.68, 0.00)	(10.00, 0.55, 0.00)	False
+Arama	Upper return stair I	(60.00, -10.58, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	07 Hollow Regent arena	(194.50, -4.68, 0.00)	(35.00, 0.55, 0.00)	False
+Arama	Pendulum refuge	(116.50, -3.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper trail step III	(19.50, -0.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper gallery shortcut gate	(24.00, 1.70, 0.00)	(0.65, 3.00, 0.00)	False
+Arama	17 Dawn threshold	(384.00, -4.68, 0.00)	(16.00, 0.55, 0.00)	False
+Arama	Sanctuary bridge	(113.50, -12.78, 0.00)	(2.00, 0.55, 0.00)	False
+Arama	Seed garden dry brambles	(131.50, -8.30, 0.00)	(0.65, 3.40, 0.00)	False
+Arama	Upper treasury step	(22.00, 1.43, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	05 Clockwork roots	(116.00, -4.68, 0.00)	(34.00, 0.55, 0.00)	False
+Arama	12 Outer node garden	(278.00, -4.68, 0.00)	(16.00, 0.55, 0.00)	False
+Arama	Rootwell landing	(219.00, -12.28, 0.00)	(10.00, 0.55, 0.00)	False
+Arama	04 Root island	(76.00, -3.28, 0.00)	(8.00, 0.55, 0.00)	False
+Arama	Upper return stair III	(64.00, -7.58, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper return stair II	(62.00, -9.08, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	11 Root threshold	(263.00, -4.68, 0.00)	(14.00, 0.55, 0.00)	False
+Arama	01 Briar steps	(17.00, -4.68, 0.00)	(18.00, 0.55, 0.00)	False
+Arama	Upper Seed alcove step I	(125.00, -11.78, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	09 Lower thorn passage	(234.00, -4.68, 0.00)	(20.00, 0.55, 0.00)	False
+Arama	Western return roots	(70.00, -12.08, 0.00)	(24.00, 0.55, 0.00)	False
+Arama	Underpass bridge	(140.50, -12.78, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Garden bridge	(166.00, -12.78, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Drowned steps	(178.00, -13.28, 0.00)	(18.00, 0.55, 0.00)	False
+Arama	Mother's eastern seal	(376.00, -0.20, 0.00)	(0.70, 11.00, 0.00)	False
+Arama	Western cliff	(-17.00, -0.20, 0.00)	(1.00, 9.00, 0.00)	False
+Arama	Upper root treasury	(28.00, 2.93, 0.00)	(8.00, 0.55, 0.00)	True
+Arama	Upper trail step II	(15.50, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper aftermath step II	(225.50, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	10 Forest threshold	(250.00, -4.68, 0.00)	(12.00, 0.55, 0.00)	False
+Arama	Upper dawn memory alcove	(382.00, -0.48, 0.00)	(4.00, 0.55, 0.00)	True
+Arama	Arena refuge west	(184.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Upper crown stair II	(292.50, -1.68, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Eastern living root passage	(259.00, -0.20, 0.00)	(0.60, 10.00, 0.00)	False
+Arama	Eastern vaulted ceiling	(183.00, -6.28, 0.00)	(62.00, 0.55, 0.00)	True
+Arama	Ravine rescue ledge	(67.00, -6.48, 0.00)	(4.00, 0.55, 0.00)	False
+Arama	Bellwood balcony	(164.00, -1.58, 0.00)	(4.00, 0.55, 0.00)	True
+Arama	15 Quiet approach	(334.00, -4.68, 0.00)	(12.00, 0.55, 0.00)	False
+Arama	Lantern sanctuary	(99.00, -12.28, 0.00)	(24.00, 0.55, 0.00)	False
+Arama	Below the old bridge	(127.00, -13.28, 0.00)	(22.00, 0.55, 0.00)	False
+Arama	Return tide balcony collision	(387.00, 1.25, 0.00)	(4.00, 0.70, 0.00)	True
+Arama	Three feeding roots	(340.00, -0.20, 0.00)	(0.00, 0.00, 0.00)	False
+Arama	Upper Regent treasury	(235.00, -0.08, 0.00)	(8.00, 0.55, 0.00)	True
+Arama	Upper Seed alcove step II	(129.00, -10.28, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	13 Crown garden	(299.00, -4.68, 0.00)	(26.00, 0.55, 0.00)	False
+Arama	Upper crown stair I	(289.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Eastern Rootwell	(219.00, -4.15, 0.00)	(4.00, 0.45, 0.00)	False
+Arama	03 Relic grove	(50.50, -4.68, 0.00)	(21.00, 0.55, 0.00)	False
+Arama	Western return bridge	(84.50, -12.18, 0.00)	(2.00, 0.55, 0.00)	False
+Arama	Bellwood balcony step	(160.00, -3.18, 0.00)	(3.00, 0.55, 0.00)	True
+Arama	Aftermath shaft east rim	(222.50, -4.68, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Aftermath shaft west rim	(214.50, -4.68, 0.00)	(5.00, 0.55, 0.00)	False
+Arama	Western sealed treasury	(26.00, 4.50, 0.00)	(0.60, 2.60, 0.00)	False
+Arama	01 Entrance — moss bank	(-4.00, -4.68, 0.00)	(24.00, 0.55, 0.00)	False
+Arama	Drowned bridge	(189.00, -12.78, 0.00)	(3.00, 0.55, 0.00)	False
+Arama	Under-cache ceiling	(144.00, -6.58, 0.00)	(16.00, 0.55, 0.00)	True
+Batava	Mine approach collision	(139.00, -0.35, 0.00)	(8.00, 0.70, 0.00)	False
+Batava	Reservoir bank collision	(42.00, -0.35, 0.00)	(14.00, 0.70, 0.00)	False
+Batava	Mine down II collision	(147.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Boundary	(205.00, 0.00, 0.00)	(1.00, 50.00, 0.00)	False
+Batava	First bell shore collision	(55.00, -0.35, 0.00)	(8.00, 0.70, 0.00)	False
+Batava	Reservoir stepping bridge collision	(33.00, 1.25, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	East shore collision	(180.00, -0.35, 0.00)	(10.00, 0.70, 0.00)	False
+Batava	Mine up II collision	(177.00, -2.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Tower upper collision	(97.00, 5.05, 0.00)	(10.00, 0.70, 0.00)	True
+Batava	Reservoir return shortcut collision	(39.00, 3.65, 0.00)	(0.00, 0.00, 0.00)	True
+Batava	Tower bridge collision	(110.00, 5.05, 0.00)	(10.00, 0.70, 0.00)	True
+Batava	Lower mine flood seal	(141.00, -2.00, 0.00)	(0.70, 24.00, 0.00)	False
+Batava	Abbot flood refuge west collision	(151.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Gallery hub return bridge collision	(65.00, 7.65, 0.00)	(0.00, 0.00, 0.00)	True
+Batava	Pump hub collision	(24.00, -0.35, 0.00)	(14.00, 0.70, 0.00)	False
+Batava	Abbot east seal	(175.00, -2.00, 0.00)	(0.70, 24.00, 0.00)	False
+Batava	Gallery floor collision	(119.00, -0.35, 0.00)	(38.00, 0.70, 0.00)	False
+Batava	Abbot flood refuge east collision	(169.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	First pump seal	(60.00, 4.00, 0.00)	(0.70, 24.00, 0.00)	False
+Batava	Tower step II collision	(89.00, 3.25, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Boundary	(-9.00, 0.00, 0.00)	(1.00, 50.00, 0.00)	False
+Batava	Dive tunnel bed collision	(188.00, -4.35, 0.00)	(12.00, 0.70, 0.00)	False
+Batava	Mine up I collision	(174.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Dock collision	(5.00, -0.35, 0.00)	(26.00, 0.70, 0.00)	False
+Batava	Tower base collision	(91.00, -0.35, 0.00)	(18.00, 0.70, 0.00)	False
+Batava	Tower step I collision	(85.00, 1.45, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Abbot mine collision	(159.00, -6.35, 0.00)	(30.00, 0.70, 0.00)	False
+Batava	Gallery upper collision	(122.00, 5.05, 0.00)	(10.00, 0.70, 0.00)	True
+Batava	Mine down I collision	(143.00, -2.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Anchor seal	(82.00, 4.00, 0.00)	(0.70, 24.00, 0.00)	False
+Batava	Ferryman east tipping deck collision	(76.00, 1.15, 0.00)	(3.00, 0.70, 0.00)	True
+Batava	Ferryman crossing collision	(70.00, -0.35, 0.00)	(22.00, 0.70, 0.00)	False
+Batava	Ferryman west tipping deck collision	(66.00, 1.15, 0.00)	(3.00, 0.70, 0.00)	True
+Batava	Gallery descent collision	(130.00, 2.65, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Dawn shore collision	(196.00, -0.35, 0.00)	(10.00, 0.70, 0.00)	False
+Batava	ENEMY Sentinel	(126.12, 0.71, 0.00)
+Batava	ENEMY Sentinel	(92.12, 0.71, 0.00)
+Batava	ENEMY Jumper	(40.28, 0.71, 0.00)
+Batava	ENEMY Sentinel	(153.12, -5.29, 0.00)
+Batava	ENEMY Jumper	(12.28, 0.71, 0.00)
+Batava	ENEMY Jumper	(112.28, 6.11, 0.00)
+Batava	ENEMY Leech	(46.00, 2.10, 0.00)
+Batava	ENEMY Leech	(118.00, 2.10, 0.00)
+Batava	Mine approach collision	(139.00, -0.35, 0.00)	(8.00, 0.70, 0.00)	False
+Batava	Reservoir bank collision	(42.00, -0.35, 0.00)	(14.00, 0.70, 0.00)	False
+Batava	Mine down II collision	(147.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Boundary	(205.00, 0.00, 0.00)	(1.00, 50.00, 0.00)	False
+Batava	First bell shore collision	(55.00, -0.35, 0.00)	(8.00, 0.70, 0.00)	False
+Batava	Reservoir stepping bridge collision	(33.00, 1.25, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	East shore collision	(180.00, -0.35, 0.00)	(10.00, 0.70, 0.00)	False
+Batava	Mine up II collision	(177.00, -2.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Tower upper collision	(97.00, 5.05, 0.00)	(10.00, 0.70, 0.00)	True
+Batava	Reservoir return shortcut collision	(39.00, 3.65, 0.00)	(14.00, 0.70, 0.00)	True
+Batava	Tower bridge collision	(110.00, 5.05, 0.00)	(10.00, 0.70, 0.00)	True
+Batava	Lower mine flood seal	(141.00, -2.00, 0.00)	(0.00, 0.00, 0.00)	False
+Batava	Abbot flood refuge west collision	(151.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Gallery hub return bridge collision	(65.00, 7.65, 0.00)	(64.00, 0.70, 0.00)	True
+Batava	Pump hub collision	(24.00, -0.35, 0.00)	(14.00, 0.70, 0.00)	False
+Batava	Abbot east seal	(175.00, -2.00, 0.00)	(0.70, 24.00, 0.00)	False
+Batava	Gallery floor collision	(119.00, -0.35, 0.00)	(38.00, 0.70, 0.00)	False
+Batava	Abbot flood refuge east collision	(169.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	First pump seal	(60.00, 4.00, 0.00)	(0.00, 0.00, 0.00)	False
+Batava	Tower step II collision	(89.00, 3.25, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Boundary	(-9.00, 0.00, 0.00)	(1.00, 50.00, 0.00)	False
+Batava	Dive tunnel bed collision	(188.00, -4.35, 0.00)	(12.00, 0.70, 0.00)	False
+Batava	Mine up I collision	(174.00, -4.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Dock collision	(5.00, -0.35, 0.00)	(26.00, 0.70, 0.00)	False
+Batava	Tower base collision	(91.00, -0.35, 0.00)	(18.00, 0.70, 0.00)	False
+Batava	Tower step I collision	(85.00, 1.45, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Abbot mine collision	(159.00, -6.35, 0.00)	(30.00, 0.70, 0.00)	False
+Batava	Gallery upper collision	(122.00, 5.05, 0.00)	(10.00, 0.70, 0.00)	True
+Batava	Mine down I collision	(143.00, -2.35, 0.00)	(4.00, 0.70, 0.00)	False
+Batava	Anchor seal	(82.00, 4.00, 0.00)	(0.00, 0.00, 0.00)	False
+Batava	Ferryman east tipping deck collision	(76.00, 1.15, 0.00)	(3.00, 0.70, 0.00)	True
+Batava	Ferryman crossing collision	(70.00, -0.35, 0.00)	(22.00, 0.70, 0.00)	False
+Batava	Ferryman west tipping deck collision	(66.00, 1.15, 0.00)	(3.00, 0.70, 0.00)	True
+Batava	Gallery descent collision	(130.00, 2.65, 0.00)	(4.00, 0.70, 0.00)	True
+Batava	Dawn shore collision	(196.00, -0.35, 0.00)	(10.00, 0.70, 0.00)	False
+Batava	ENEMY Sentinel	(126.28, 0.71, 0.00)
+Batava	ENEMY Sentinel	(92.28, 0.71, 0.00)
+Batava	ENEMY Jumper	(40.63, 0.71, 0.00)
+Batava	ENEMY Sentinel	(153.28, -5.29, 0.00)
+Batava	ENEMY Jumper	(12.63, 0.71, 0.00)
+Batava	ENEMY Jumper	(112.63, 6.11, 0.00)
+Batava	ENEMY Leech	(46.00, 2.10, 0.00)
+Batava	ENEMY Leech	(118.00, 2.10, 0.00)

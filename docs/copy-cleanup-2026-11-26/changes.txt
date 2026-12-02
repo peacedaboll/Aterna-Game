@@ -1,0 +1,17 @@
+Traning | short sign | ДВОР ХРАНИТЕЛЯ
+Traning | short sign | E · ОТДЫХ
+Traning | short sign | E · УЧЕБНЫЙ КРЮК
+Traning | short sign | E · КАРТА
+Arama | short sign | РАССВЕТНАЯ АРКА
+Arama | hidden | Наверх — знакомые зацепы
+Arama | short sign | СЕРДЦЕ ЛЕСА →
+Arama | short sign | Глубокая заводь
+Arama | hidden | Три очищенных узла откроют сердце
+Arama | short sign | КОРНЕВЫЕ РУИНЫ
+Arama | removed route commentary panel
+Batava | short sign | BATAVA · МЕДНЫЕ ТОПИ
+Batava | short sign | ШАХТА ↓
+Batava | hidden | 2 · крюк к тяжёлым кольцам
+Batava | hidden | Погружение: W / S в воде →
+Batava | short sign | ПЕРЕПРАВА →
+Batava | short sign | НАСОСНАЯ

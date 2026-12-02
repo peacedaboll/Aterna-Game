@@ -1,0 +1,31 @@
+PASS Boss has 350 HP; one original Arama scene
+PASS Exit cannot complete level before boss defeat
+PASS Real physics jump clears first gap
+PASS Jump does not move background vertically
+PASS Actual checkpoint trigger saves checkpoint
+PASS Actual pickup trigger unlocks and persists hook
+PASS Existing hunter cache also persists through its actual trigger
+PASS Thornshoot replaces saved Gun slot with three charges
+PASS Every enemy has exactly one damage reaction
+PASS Text fits: Label at 1920x1080
+PASS Text stays on screen: Label
+PASS Text fits: Label at 1280x960
+PASS Text stays on screen: Label
+PASS Equipped launcher uses the new painted holding pose
+PASS Painted launcher follows aim independently of movement facing
+PASS A click-sized action fires a thorn seed
+PASS Rapid repeat is blocked by shot cooldown
+PASS Swept thorn seed hits real crawler once for 15 damage
+PASS Crawler performs hit reaction
+PASS Damage animation preserves collider size
+PASS Hit reaction recovers without changing collider
+PASS Second seed fires
+PASS Third seed fires
+PASS Empty weapon cannot fire a fourth seed
+PASS Pause freezes seed regeneration
+PASS Seed regrows automatically
+PASS Regrown charge can fire
+FAIL System.Exception: Enemy death still destroys its GameObject
+  at Aterna.Arama.AramaProgressChecks.Check (System.Boolean value, System.String message) [0x00020] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\AramaProgressChecks.cs:38 
+  at Aterna.Arama.AramaProgressChecks+<Checks>d__14.MoveNext () [0x00a98] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\AramaProgressChecks.cs:95 
+  at Aterna.Arama.AramaProgressChecks+<Start>d__8.MoveNext () [0x00085] in C:\MyGameAterna\Gam For Unity\Assets\Scripts\Arama\AramaProgressChecks.cs:32 

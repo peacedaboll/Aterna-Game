@@ -1,0 +1,2 @@
+PASS Baseline samples at least three committed attacks
+OBSERVATION raised refuge HP 10 -> 8; attacks=5

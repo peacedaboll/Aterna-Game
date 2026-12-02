@@ -1,0 +1,17 @@
+PASS — Unity 2022.3.62f1
+PASS: Player starts on solid entrance floor
+PASS: Existing HP configuration preserved
+PASS: Actual physics jump clears first four-unit gap
+PASS: Lantern checkpoint records safe standing position
+PASS: Real relic trigger unlocks grapple
+PASS: Falling returns to last lantern without level transition
+PASS: Ravine anchor is within grapple ray distance and layer
+PASS: Grapple starts on real player
+PASS: Grapple releases automatically and restores gravity
+PASS: Grapple release does not launch player at pull speed
+PASS: Camera and background do not follow jump height
+PASS: Upper shortcut opens its real gate
+PASS: Entering actual arena activates boss
+PASS: Boss performs root strike and shockwave patterns
+PASS: Boss HP and defeat remain intentionally unfinished
+PASS: Leaving arena resets boss encounter

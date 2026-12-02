@@ -1,0 +1,154 @@
+PASS Audio bootstraps with its bank
+PASS Every sound event has an assigned cue
+PASS Hover clips are ready
+PASS Hover variants have calibrated gain
+PASS Click clips are ready
+PASS Click variants have calibrated gain
+PASS Adjust clips are ready
+PASS Adjust variants have calibrated gain
+PASS Pause clips are ready
+PASS Pause variants have calibrated gain
+PASS Resume clips are ready
+PASS Resume variants have calibrated gain
+PASS Step clips are ready
+PASS Step variants have calibrated gain
+PASS Jump clips are ready
+PASS Jump variants have calibrated gain
+PASS Land clips are ready
+PASS Land variants have calibrated gain
+PASS Sword clips are ready
+PASS Sword variants have calibrated gain
+PASS Hit clips are ready
+PASS Hit variants have calibrated gain
+PASS PlayerHurt clips are ready
+PASS PlayerHurt variants have calibrated gain
+PASS PlayerDeath clips are ready
+PASS PlayerDeath variants have calibrated gain
+PASS EnemyHurt clips are ready
+PASS EnemyHurt variants have calibrated gain
+PASS EnemyDeath clips are ready
+PASS EnemyDeath variants have calibrated gain
+PASS WispAttack clips are ready
+PASS WispAttack variants have calibrated gain
+PASS CrawlerAttack clips are ready
+PASS CrawlerAttack variants have calibrated gain
+PASS ThornFire clips are ready
+PASS ThornFire variants have calibrated gain
+PASS ThornHit clips are ready
+PASS ThornHit variants have calibrated gain
+PASS Grapple clips are ready
+PASS Grapple variants have calibrated gain
+PASS Equip clips are ready
+PASS Equip variants have calibrated gain
+PASS Pickup clips are ready
+PASS Pickup variants have calibrated gain
+PASS Upgrade clips are ready
+PASS Upgrade variants have calibrated gain
+PASS Checkpoint clips are ready
+PASS Checkpoint variants have calibrated gain
+PASS TrapWarning clips are ready
+PASS TrapWarning variants have calibrated gain
+PASS TrapRise clips are ready
+PASS TrapRise variants have calibrated gain
+PASS Crumble clips are ready
+PASS Crumble variants have calibrated gain
+PASS Break clips are ready
+PASS Break variants have calibrated gain
+PASS Gate clips are ready
+PASS Gate variants have calibrated gain
+PASS BossWarning clips are ready
+PASS BossWarning variants have calibrated gain
+PASS BossStrike clips are ready
+PASS BossStrike variants have calibrated gain
+PASS BossWave clips are ready
+PASS BossWave variants have calibrated gain
+PASS BossDeath clips are ready
+PASS BossDeath variants have calibrated gain
+PASS Victory clips are ready
+PASS Victory variants have calibrated gain
+PASS Menu has one persistent director
+PASS Menu has exactly one active listener
+PASS Menu selects ambient music
+MEASURE menu: RMS=0.024296 peak=0.10189 samples=480000
+PASS menu receives real DSP samples
+PASS menu has audible output
+PASS menu has no clipped samples
+PASS ClearCacheButton has UI audio
+PASS SettingsButton has UI audio
+PASS StartButton has UI audio
+PASS CancelButton has UI audio
+PASS ExitButton has UI audio
+PASS NoButton has UI audio
+PASS YesButton has UI audio
+PASS ExitSettings has UI audio
+PASS LaguageDropdown has UI audio
+PASS Scrollbar has UI audio
+PASS WindowToggle has UI audio
+PASS AudioSlider has UI audio
+PASS Item has UI audio
+PASS Item has UI audio
+PASS ResolutionDropdown has UI audio
+PASS Scrollbar has UI audio
+PASS Pointer hover produces sound
+MEASURE muted: RMS=0.000000 peak=0.00000 samples=57602
+PASS muted receives real DSP samples
+PASS muted is silent
+PASS muted has no clipped samples
+PASS Discard restores saved master volume
+PASS Map has one persistent director
+PASS Map has exactly one active listener
+PASS Map keeps the menu theme
+PASS ChoiseCharacter has one persistent director
+PASS ChoiseCharacter has exactly one active listener
+PASS Character selection keeps the menu theme
+PASS Traning has one persistent director
+PASS Traning has exactly one active listener
+PASS Training selects exploration music
+MEASURE training: RMS=0.023453 peak=0.10331 samples=384000
+PASS training receives real DSP samples
+PASS training has audible output
+PASS training has no clipped samples
+PASS Pause stops world voices and ducks music
+PASS Gameplay sounds blocked and interface audible on pause
+MEASURE pause: RMS=0.009615 peak=0.16134 samples=192000
+PASS pause receives real DSP samples
+PASS pause has audible output
+PASS pause has no clipped samples
+PASS Resume restores normal music gain
+PASS Arama has one persistent director
+PASS Arama has exactly one active listener
+PASS Arama starts in exploration music
+PASS Distant traps are inaudible
+PASS Exploration overlaps into its next loop
+PASS Music loop does not accumulate sources
+PASS Sword attack starts its sound
+PASS Step plays in the game mix
+PASS Jump plays in the game mix
+PASS Land plays in the game mix
+PASS Sword plays in the game mix
+PASS Hit plays in the game mix
+PASS ThornFire plays in the game mix
+PASS Grapple plays in the game mix
+PASS Pickup plays in the game mix
+PASS Upgrade plays in the game mix
+PASS Exploration and effects mix has output and headroom
+PASS Real player damage plays hurt sound
+PASS Entering arena crossfades to boss music
+MEASURE boss: RMS=0.043756 peak=0.40809 samples=576000
+PASS boss receives real DSP samples
+PASS boss has audible output
+PASS boss has no clipped samples
+PASS Boss death and victory cues play
+PASS Victory returns to quiet exploration music
+MEASURE victory: RMS=0.006946 peak=0.02945 samples=288000
+PASS victory receives real DSP samples
+PASS victory has audible output
+PASS victory has no clipped samples
+PASS Arama has one persistent director
+PASS Arama has exactly one active listener
+PASS Saved defeated boss never restarts boss music
+PASS Actual player death produces its sound
+PASS Game Over lowers soundtrack
+PASS Menu has one persistent director
+PASS Menu has exactly one active listener
+PASS Return to Menu restores its soundtrack

@@ -1,0 +1,881 @@
+PASS actual resolution (1280, 720) got 1280x720
+PASS Settings-Russian-1280x720 text fits Label
+PASS Settings-Russian-1280x720 bounds Label
+PASS Settings-Russian-1280x720 glyphs Label
+PASS Settings-Russian-1280x720 text fits Aterna Arrow
+PASS Settings-Russian-1280x720 bounds Aterna Arrow
+PASS Settings-Russian-1280x720 glyphs Aterna Arrow
+PASS Settings-Russian-1280x720 text fits Aterna Arrow
+PASS Settings-Russian-1280x720 bounds Aterna Arrow
+PASS Settings-Russian-1280x720 glyphs Aterna Arrow
+PASS Settings-Russian-1280x720 text fits Label
+PASS Settings-Russian-1280x720 bounds Label
+PASS Settings-Russian-1280x720 glyphs Label
+PASS Settings-Russian-1280x720 text fits Volume Label
+PASS Settings-Russian-1280x720 bounds Volume Label
+PASS Settings-Russian-1280x720 glyphs Volume Label
+PASS Settings-Russian-1280x720 text fits Resolution Label
+PASS Settings-Russian-1280x720 bounds Resolution Label
+PASS Settings-Russian-1280x720 glyphs Resolution Label
+PASS Settings-Russian-1280x720 text fits Window Label
+PASS Settings-Russian-1280x720 bounds Window Label
+PASS Settings-Russian-1280x720 glyphs Window Label
+PASS Settings-Russian-1280x720 text fits Language Label
+PASS Settings-Russian-1280x720 bounds Language Label
+PASS Settings-Russian-1280x720 glyphs Language Label
+PASS Settings-Russian-1280x720 text fits Volume Value
+PASS Settings-Russian-1280x720 bounds Volume Value
+PASS Settings-Russian-1280x720 glyphs Volume Value
+PASS Settings-Russian-1280x720 text fits Label
+PASS Settings-Russian-1280x720 bounds Label
+PASS Settings-Russian-1280x720 glyphs Label
+PASS Settings-Russian-1280x720 text fits SettingsText
+PASS Settings-Russian-1280x720 bounds SettingsText
+PASS Settings-Russian-1280x720 glyphs SettingsText
+PASS Confirm-Russian-1280x720 text fits ConfirmationPrompt
+PASS Confirm-Russian-1280x720 bounds ConfirmationPrompt
+PASS Confirm-Russian-1280x720 glyphs ConfirmationPrompt
+PASS Confirm-Russian-1280x720 text fits Label
+PASS Confirm-Russian-1280x720 bounds Label
+PASS Confirm-Russian-1280x720 glyphs Label
+PASS Confirm-Russian-1280x720 text fits Aterna Arrow
+PASS Confirm-Russian-1280x720 bounds Aterna Arrow
+PASS Confirm-Russian-1280x720 glyphs Aterna Arrow
+PASS Confirm-Russian-1280x720 text fits Aterna Arrow
+PASS Confirm-Russian-1280x720 bounds Aterna Arrow
+PASS Confirm-Russian-1280x720 glyphs Aterna Arrow
+PASS Confirm-Russian-1280x720 text fits Label
+PASS Confirm-Russian-1280x720 bounds Label
+PASS Confirm-Russian-1280x720 glyphs Label
+PASS Confirm-Russian-1280x720 text fits Volume Label
+PASS Confirm-Russian-1280x720 bounds Volume Label
+PASS Confirm-Russian-1280x720 glyphs Volume Label
+PASS Confirm-Russian-1280x720 text fits Resolution Label
+PASS Confirm-Russian-1280x720 bounds Resolution Label
+PASS Confirm-Russian-1280x720 glyphs Resolution Label
+PASS Confirm-Russian-1280x720 text fits YesButtonLabel
+PASS Confirm-Russian-1280x720 bounds YesButtonLabel
+PASS Confirm-Russian-1280x720 glyphs YesButtonLabel
+PASS Confirm-Russian-1280x720 text fits Window Label
+PASS Confirm-Russian-1280x720 bounds Window Label
+PASS Confirm-Russian-1280x720 glyphs Window Label
+PASS Confirm-Russian-1280x720 text fits Language Label
+PASS Confirm-Russian-1280x720 bounds Language Label
+PASS Confirm-Russian-1280x720 glyphs Language Label
+PASS Confirm-Russian-1280x720 text fits Volume Value
+PASS Confirm-Russian-1280x720 bounds Volume Value
+PASS Confirm-Russian-1280x720 glyphs Volume Value
+PASS Confirm-Russian-1280x720 text fits Label
+PASS Confirm-Russian-1280x720 bounds Label
+PASS Confirm-Russian-1280x720 glyphs Label
+PASS Confirm-Russian-1280x720 text fits NoButtonLabel
+PASS Confirm-Russian-1280x720 bounds NoButtonLabel
+PASS Confirm-Russian-1280x720 glyphs NoButtonLabel
+PASS Confirm-Russian-1280x720 text fits SettingsText
+PASS Confirm-Russian-1280x720 bounds SettingsText
+PASS Confirm-Russian-1280x720 glyphs SettingsText
+PASS discard language rollback
+PASS actual resolution (1024, 768) got 1024x768
+PASS Settings-Russian-1024x768 text fits Label
+PASS Settings-Russian-1024x768 bounds Label
+PASS Settings-Russian-1024x768 glyphs Label
+PASS Settings-Russian-1024x768 text fits Aterna Arrow
+PASS Settings-Russian-1024x768 bounds Aterna Arrow
+PASS Settings-Russian-1024x768 glyphs Aterna Arrow
+PASS Settings-Russian-1024x768 text fits Aterna Arrow
+PASS Settings-Russian-1024x768 bounds Aterna Arrow
+PASS Settings-Russian-1024x768 glyphs Aterna Arrow
+PASS Settings-Russian-1024x768 text fits Label
+PASS Settings-Russian-1024x768 bounds Label
+PASS Settings-Russian-1024x768 glyphs Label
+PASS Settings-Russian-1024x768 text fits Volume Label
+PASS Settings-Russian-1024x768 bounds Volume Label
+PASS Settings-Russian-1024x768 glyphs Volume Label
+PASS Settings-Russian-1024x768 text fits Resolution Label
+PASS Settings-Russian-1024x768 bounds Resolution Label
+PASS Settings-Russian-1024x768 glyphs Resolution Label
+PASS Settings-Russian-1024x768 text fits Window Label
+PASS Settings-Russian-1024x768 bounds Window Label
+PASS Settings-Russian-1024x768 glyphs Window Label
+PASS Settings-Russian-1024x768 text fits Language Label
+PASS Settings-Russian-1024x768 bounds Language Label
+PASS Settings-Russian-1024x768 glyphs Language Label
+PASS Settings-Russian-1024x768 text fits Volume Value
+PASS Settings-Russian-1024x768 bounds Volume Value
+PASS Settings-Russian-1024x768 glyphs Volume Value
+PASS Settings-Russian-1024x768 text fits Label
+PASS Settings-Russian-1024x768 bounds Label
+PASS Settings-Russian-1024x768 glyphs Label
+PASS Settings-Russian-1024x768 text fits SettingsText
+PASS Settings-Russian-1024x768 bounds SettingsText
+PASS Settings-Russian-1024x768 glyphs SettingsText
+PASS Confirm-Russian-1024x768 text fits ConfirmationPrompt
+PASS Confirm-Russian-1024x768 bounds ConfirmationPrompt
+PASS Confirm-Russian-1024x768 glyphs ConfirmationPrompt
+PASS Confirm-Russian-1024x768 text fits Label
+PASS Confirm-Russian-1024x768 bounds Label
+PASS Confirm-Russian-1024x768 glyphs Label
+PASS Confirm-Russian-1024x768 text fits Aterna Arrow
+PASS Confirm-Russian-1024x768 bounds Aterna Arrow
+PASS Confirm-Russian-1024x768 glyphs Aterna Arrow
+PASS Confirm-Russian-1024x768 text fits Aterna Arrow
+PASS Confirm-Russian-1024x768 bounds Aterna Arrow
+PASS Confirm-Russian-1024x768 glyphs Aterna Arrow
+PASS Confirm-Russian-1024x768 text fits Label
+PASS Confirm-Russian-1024x768 bounds Label
+PASS Confirm-Russian-1024x768 glyphs Label
+PASS Confirm-Russian-1024x768 text fits Volume Label
+PASS Confirm-Russian-1024x768 bounds Volume Label
+PASS Confirm-Russian-1024x768 glyphs Volume Label
+PASS Confirm-Russian-1024x768 text fits Resolution Label
+PASS Confirm-Russian-1024x768 bounds Resolution Label
+PASS Confirm-Russian-1024x768 glyphs Resolution Label
+PASS Confirm-Russian-1024x768 text fits YesButtonLabel
+PASS Confirm-Russian-1024x768 bounds YesButtonLabel
+PASS Confirm-Russian-1024x768 glyphs YesButtonLabel
+PASS Confirm-Russian-1024x768 text fits Window Label
+PASS Confirm-Russian-1024x768 bounds Window Label
+PASS Confirm-Russian-1024x768 glyphs Window Label
+PASS Confirm-Russian-1024x768 text fits Language Label
+PASS Confirm-Russian-1024x768 bounds Language Label
+PASS Confirm-Russian-1024x768 glyphs Language Label
+PASS Confirm-Russian-1024x768 text fits Volume Value
+PASS Confirm-Russian-1024x768 bounds Volume Value
+PASS Confirm-Russian-1024x768 glyphs Volume Value
+PASS Confirm-Russian-1024x768 text fits Label
+PASS Confirm-Russian-1024x768 bounds Label
+PASS Confirm-Russian-1024x768 glyphs Label
+PASS Confirm-Russian-1024x768 text fits NoButtonLabel
+PASS Confirm-Russian-1024x768 bounds NoButtonLabel
+PASS Confirm-Russian-1024x768 glyphs NoButtonLabel
+PASS Confirm-Russian-1024x768 text fits SettingsText
+PASS Confirm-Russian-1024x768 bounds SettingsText
+PASS Confirm-Russian-1024x768 glyphs SettingsText
+PASS discard language rollback
+PASS actual resolution (1920, 1080) got 1920x1080
+PASS Settings-Russian-1920x1080 text fits Label
+PASS Settings-Russian-1920x1080 bounds Label
+PASS Settings-Russian-1920x1080 glyphs Label
+PASS Settings-Russian-1920x1080 text fits Aterna Arrow
+PASS Settings-Russian-1920x1080 bounds Aterna Arrow
+PASS Settings-Russian-1920x1080 glyphs Aterna Arrow
+PASS Settings-Russian-1920x1080 text fits Aterna Arrow
+PASS Settings-Russian-1920x1080 bounds Aterna Arrow
+PASS Settings-Russian-1920x1080 glyphs Aterna Arrow
+PASS Settings-Russian-1920x1080 text fits Label
+PASS Settings-Russian-1920x1080 bounds Label
+PASS Settings-Russian-1920x1080 glyphs Label
+PASS Settings-Russian-1920x1080 text fits Volume Label
+PASS Settings-Russian-1920x1080 bounds Volume Label
+PASS Settings-Russian-1920x1080 glyphs Volume Label
+PASS Settings-Russian-1920x1080 text fits Resolution Label
+PASS Settings-Russian-1920x1080 bounds Resolution Label
+PASS Settings-Russian-1920x1080 glyphs Resolution Label
+PASS Settings-Russian-1920x1080 text fits Window Label
+PASS Settings-Russian-1920x1080 bounds Window Label
+PASS Settings-Russian-1920x1080 glyphs Window Label
+PASS Settings-Russian-1920x1080 text fits Language Label
+PASS Settings-Russian-1920x1080 bounds Language Label
+PASS Settings-Russian-1920x1080 glyphs Language Label
+PASS Settings-Russian-1920x1080 text fits Volume Value
+PASS Settings-Russian-1920x1080 bounds Volume Value
+PASS Settings-Russian-1920x1080 glyphs Volume Value
+PASS Settings-Russian-1920x1080 text fits Label
+PASS Settings-Russian-1920x1080 bounds Label
+PASS Settings-Russian-1920x1080 glyphs Label
+PASS Settings-Russian-1920x1080 text fits SettingsText
+PASS Settings-Russian-1920x1080 bounds SettingsText
+PASS Settings-Russian-1920x1080 glyphs SettingsText
+PASS Confirm-Russian-1920x1080 text fits ConfirmationPrompt
+PASS Confirm-Russian-1920x1080 bounds ConfirmationPrompt
+PASS Confirm-Russian-1920x1080 glyphs ConfirmationPrompt
+PASS Confirm-Russian-1920x1080 text fits Label
+PASS Confirm-Russian-1920x1080 bounds Label
+PASS Confirm-Russian-1920x1080 glyphs Label
+PASS Confirm-Russian-1920x1080 text fits Aterna Arrow
+PASS Confirm-Russian-1920x1080 bounds Aterna Arrow
+PASS Confirm-Russian-1920x1080 glyphs Aterna Arrow
+PASS Confirm-Russian-1920x1080 text fits Aterna Arrow
+PASS Confirm-Russian-1920x1080 bounds Aterna Arrow
+PASS Confirm-Russian-1920x1080 glyphs Aterna Arrow
+PASS Confirm-Russian-1920x1080 text fits Label
+PASS Confirm-Russian-1920x1080 bounds Label
+PASS Confirm-Russian-1920x1080 glyphs Label
+PASS Confirm-Russian-1920x1080 text fits Volume Label
+PASS Confirm-Russian-1920x1080 bounds Volume Label
+PASS Confirm-Russian-1920x1080 glyphs Volume Label
+PASS Confirm-Russian-1920x1080 text fits Resolution Label
+PASS Confirm-Russian-1920x1080 bounds Resolution Label
+PASS Confirm-Russian-1920x1080 glyphs Resolution Label
+PASS Confirm-Russian-1920x1080 text fits YesButtonLabel
+PASS Confirm-Russian-1920x1080 bounds YesButtonLabel
+PASS Confirm-Russian-1920x1080 glyphs YesButtonLabel
+PASS Confirm-Russian-1920x1080 text fits Window Label
+PASS Confirm-Russian-1920x1080 bounds Window Label
+PASS Confirm-Russian-1920x1080 glyphs Window Label
+PASS Confirm-Russian-1920x1080 text fits Language Label
+PASS Confirm-Russian-1920x1080 bounds Language Label
+PASS Confirm-Russian-1920x1080 glyphs Language Label
+PASS Confirm-Russian-1920x1080 text fits Volume Value
+PASS Confirm-Russian-1920x1080 bounds Volume Value
+PASS Confirm-Russian-1920x1080 glyphs Volume Value
+PASS Confirm-Russian-1920x1080 text fits Label
+PASS Confirm-Russian-1920x1080 bounds Label
+PASS Confirm-Russian-1920x1080 glyphs Label
+PASS Confirm-Russian-1920x1080 text fits NoButtonLabel
+PASS Confirm-Russian-1920x1080 bounds NoButtonLabel
+PASS Confirm-Russian-1920x1080 glyphs NoButtonLabel
+PASS Confirm-Russian-1920x1080 text fits SettingsText
+PASS Confirm-Russian-1920x1080 bounds SettingsText
+PASS Confirm-Russian-1920x1080 glyphs SettingsText
+PASS discard language rollback
+PASS Traning controller
+PASS Traning-1024x768-Pause-Russian text fits QuitButtonLabel
+PASS Traning-1024x768-Pause-Russian bounds QuitButtonLabel
+PASS Traning-1024x768-Pause-Russian glyphs QuitButtonLabel
+PASS Traning-1024x768-Pause-Russian text fits TitleText
+PASS Traning-1024x768-Pause-Russian bounds TitleText
+PASS Traning-1024x768-Pause-Russian glyphs TitleText
+PASS Traning-1024x768-Pause-Russian text fits MainMenuButtonLabel
+PASS Traning-1024x768-Pause-Russian bounds MainMenuButtonLabel
+PASS Traning-1024x768-Pause-Russian glyphs MainMenuButtonLabel
+PASS Traning-1024x768-Pause-Russian text fits ResumeButtonLabel
+PASS Traning-1024x768-Pause-Russian bounds ResumeButtonLabel
+PASS Traning-1024x768-Pause-Russian glyphs ResumeButtonLabel
+PASS Traning-1024x768-Pause-Russian text fits SettingsButtonLabel
+PASS Traning-1024x768-Pause-Russian bounds SettingsButtonLabel
+PASS Traning-1024x768-Pause-Russian glyphs SettingsButtonLabel
+PASS Traning-1024x768-Exit-Russian text fits QuestionText
+PASS Traning-1024x768-Exit-Russian bounds QuestionText
+PASS Traning-1024x768-Exit-Russian glyphs QuestionText
+PASS Traning-1024x768-Exit-Russian text fits YesButtonLabel
+PASS Traning-1024x768-Exit-Russian bounds YesButtonLabel
+PASS Traning-1024x768-Exit-Russian glyphs YesButtonLabel
+PASS Traning-1024x768-Exit-Russian text fits NoButtonLabel
+PASS Traning-1024x768-Exit-Russian bounds NoButtonLabel
+PASS Traning-1024x768-Exit-Russian glyphs NoButtonLabel
+PASS Traning-1024x768-Tab-Russian text fits Equipment Title
+PASS Traning-1024x768-Tab-Russian bounds Equipment Title
+PASS Traning-1024x768-Tab-Russian glyphs Equipment Title
+PASS Traning-1024x768-Tab-Russian text fits Character Title
+PASS Traning-1024x768-Tab-Russian bounds Character Title
+PASS Traning-1024x768-Tab-Russian glyphs Character Title
+PASS Traning-1024x768-Tab-Russian text fits Text
+PASS Traning-1024x768-Tab-Russian bounds Text
+PASS Traning-1024x768-Tab-Russian glyphs Text
+PASS Traning-1024x768-Tab-Russian text fits Text
+PASS Traning-1024x768-Tab-Russian bounds Text
+PASS Traning-1024x768-Tab-Russian glyphs Text
+PASS Traning-1024x768-Tab-Russian text fits Close Hint
+PASS Traning-1024x768-Tab-Russian bounds Close Hint
+PASS Traning-1024x768-Tab-Russian glyphs Close Hint
+PASS Traning-1024x768-Tab-Russian text fits CharackterInfo
+PASS Traning-1024x768-Tab-Russian bounds CharackterInfo
+PASS Traning-1024x768-Tab-Russian glyphs CharackterInfo
+PASS Traning-1024x768-Tab-Russian text fits Text
+PASS Traning-1024x768-Tab-Russian bounds Text
+PASS Traning-1024x768-Tab-Russian glyphs Text
+PASS Traning tab active
+PASS Traning return to Menu
+PASS Traning controller
+PASS Traning-1920x1080-Pause-Russian text fits QuitButtonLabel
+PASS Traning-1920x1080-Pause-Russian bounds QuitButtonLabel
+PASS Traning-1920x1080-Pause-Russian glyphs QuitButtonLabel
+PASS Traning-1920x1080-Pause-Russian text fits TitleText
+PASS Traning-1920x1080-Pause-Russian bounds TitleText
+PASS Traning-1920x1080-Pause-Russian glyphs TitleText
+PASS Traning-1920x1080-Pause-Russian text fits MainMenuButtonLabel
+PASS Traning-1920x1080-Pause-Russian bounds MainMenuButtonLabel
+PASS Traning-1920x1080-Pause-Russian glyphs MainMenuButtonLabel
+PASS Traning-1920x1080-Pause-Russian text fits ResumeButtonLabel
+PASS Traning-1920x1080-Pause-Russian bounds ResumeButtonLabel
+PASS Traning-1920x1080-Pause-Russian glyphs ResumeButtonLabel
+PASS Traning-1920x1080-Pause-Russian text fits SettingsButtonLabel
+PASS Traning-1920x1080-Pause-Russian bounds SettingsButtonLabel
+PASS Traning-1920x1080-Pause-Russian glyphs SettingsButtonLabel
+PASS Traning-1920x1080-Exit-Russian text fits QuestionText
+PASS Traning-1920x1080-Exit-Russian bounds QuestionText
+PASS Traning-1920x1080-Exit-Russian glyphs QuestionText
+PASS Traning-1920x1080-Exit-Russian text fits YesButtonLabel
+PASS Traning-1920x1080-Exit-Russian bounds YesButtonLabel
+PASS Traning-1920x1080-Exit-Russian glyphs YesButtonLabel
+PASS Traning-1920x1080-Exit-Russian text fits NoButtonLabel
+PASS Traning-1920x1080-Exit-Russian bounds NoButtonLabel
+PASS Traning-1920x1080-Exit-Russian glyphs NoButtonLabel
+PASS Traning-1920x1080-Tab-Russian text fits Equipment Title
+PASS Traning-1920x1080-Tab-Russian bounds Equipment Title
+PASS Traning-1920x1080-Tab-Russian glyphs Equipment Title
+PASS Traning-1920x1080-Tab-Russian text fits Character Title
+PASS Traning-1920x1080-Tab-Russian bounds Character Title
+PASS Traning-1920x1080-Tab-Russian glyphs Character Title
+PASS Traning-1920x1080-Tab-Russian text fits Text
+PASS Traning-1920x1080-Tab-Russian bounds Text
+PASS Traning-1920x1080-Tab-Russian glyphs Text
+PASS Traning-1920x1080-Tab-Russian text fits Text
+PASS Traning-1920x1080-Tab-Russian bounds Text
+PASS Traning-1920x1080-Tab-Russian glyphs Text
+PASS Traning-1920x1080-Tab-Russian text fits Close Hint
+PASS Traning-1920x1080-Tab-Russian bounds Close Hint
+PASS Traning-1920x1080-Tab-Russian glyphs Close Hint
+PASS Traning-1920x1080-Tab-Russian text fits CharackterInfo
+PASS Traning-1920x1080-Tab-Russian bounds CharackterInfo
+PASS Traning-1920x1080-Tab-Russian glyphs CharackterInfo
+PASS Traning-1920x1080-Tab-Russian text fits Text
+PASS Traning-1920x1080-Tab-Russian bounds Text
+PASS Traning-1920x1080-Tab-Russian glyphs Text
+PASS Traning tab active
+PASS Traning return to Menu
+PASS Arama controller
+PASS Arama-1024x768-Pause-Russian text fits QuitButtonLabel
+PASS Arama-1024x768-Pause-Russian bounds QuitButtonLabel
+PASS Arama-1024x768-Pause-Russian glyphs QuitButtonLabel
+PASS Arama-1024x768-Pause-Russian text fits SettingsButtonLabel
+PASS Arama-1024x768-Pause-Russian bounds SettingsButtonLabel
+PASS Arama-1024x768-Pause-Russian glyphs SettingsButtonLabel
+PASS Arama-1024x768-Pause-Russian text fits TitleText
+PASS Arama-1024x768-Pause-Russian bounds TitleText
+PASS Arama-1024x768-Pause-Russian glyphs TitleText
+PASS Arama-1024x768-Pause-Russian text fits MainMenuButtonLabel
+PASS Arama-1024x768-Pause-Russian bounds MainMenuButtonLabel
+PASS Arama-1024x768-Pause-Russian glyphs MainMenuButtonLabel
+PASS Arama-1024x768-Pause-Russian text fits ResumeButtonLabel
+PASS Arama-1024x768-Pause-Russian bounds ResumeButtonLabel
+PASS Arama-1024x768-Pause-Russian glyphs ResumeButtonLabel
+PASS Arama-1024x768-Exit-Russian text fits YesButtonLabel
+PASS Arama-1024x768-Exit-Russian bounds YesButtonLabel
+PASS Arama-1024x768-Exit-Russian glyphs YesButtonLabel
+PASS Arama-1024x768-Exit-Russian text fits NoButtonLabel
+PASS Arama-1024x768-Exit-Russian bounds NoButtonLabel
+PASS Arama-1024x768-Exit-Russian glyphs NoButtonLabel
+PASS Arama-1024x768-Exit-Russian text fits QuestionText
+PASS Arama-1024x768-Exit-Russian bounds QuestionText
+PASS Arama-1024x768-Exit-Russian glyphs QuestionText
+PASS Arama-1024x768-Tab-Russian text fits Character Title
+PASS Arama-1024x768-Tab-Russian bounds Character Title
+PASS Arama-1024x768-Tab-Russian glyphs Character Title
+PASS Arama-1024x768-Tab-Russian text fits Text
+PASS Arama-1024x768-Tab-Russian bounds Text
+PASS Arama-1024x768-Tab-Russian glyphs Text
+PASS Arama-1024x768-Tab-Russian text fits Close Hint
+PASS Arama-1024x768-Tab-Russian bounds Close Hint
+PASS Arama-1024x768-Tab-Russian glyphs Close Hint
+PASS Arama-1024x768-Tab-Russian text fits Text
+PASS Arama-1024x768-Tab-Russian bounds Text
+PASS Arama-1024x768-Tab-Russian glyphs Text
+PASS Arama-1024x768-Tab-Russian text fits CharackterInfo
+PASS Arama-1024x768-Tab-Russian bounds CharackterInfo
+PASS Arama-1024x768-Tab-Russian glyphs CharackterInfo
+PASS Arama-1024x768-Tab-Russian text fits Equipment Title
+PASS Arama-1024x768-Tab-Russian bounds Equipment Title
+PASS Arama-1024x768-Tab-Russian glyphs Equipment Title
+PASS Arama-1024x768-Tab-Russian text fits Text
+PASS Arama-1024x768-Tab-Russian bounds Text
+PASS Arama-1024x768-Tab-Russian glyphs Text
+PASS Arama tab active
+PASS Arama return to Menu
+PASS Arama controller
+PASS Arama-1920x1080-Pause-Russian text fits QuitButtonLabel
+PASS Arama-1920x1080-Pause-Russian bounds QuitButtonLabel
+PASS Arama-1920x1080-Pause-Russian glyphs QuitButtonLabel
+PASS Arama-1920x1080-Pause-Russian text fits SettingsButtonLabel
+PASS Arama-1920x1080-Pause-Russian bounds SettingsButtonLabel
+PASS Arama-1920x1080-Pause-Russian glyphs SettingsButtonLabel
+PASS Arama-1920x1080-Pause-Russian text fits TitleText
+PASS Arama-1920x1080-Pause-Russian bounds TitleText
+PASS Arama-1920x1080-Pause-Russian glyphs TitleText
+PASS Arama-1920x1080-Pause-Russian text fits MainMenuButtonLabel
+PASS Arama-1920x1080-Pause-Russian bounds MainMenuButtonLabel
+PASS Arama-1920x1080-Pause-Russian glyphs MainMenuButtonLabel
+PASS Arama-1920x1080-Pause-Russian text fits ResumeButtonLabel
+PASS Arama-1920x1080-Pause-Russian bounds ResumeButtonLabel
+PASS Arama-1920x1080-Pause-Russian glyphs ResumeButtonLabel
+PASS Arama-1920x1080-Exit-Russian text fits YesButtonLabel
+PASS Arama-1920x1080-Exit-Russian bounds YesButtonLabel
+PASS Arama-1920x1080-Exit-Russian glyphs YesButtonLabel
+PASS Arama-1920x1080-Exit-Russian text fits NoButtonLabel
+PASS Arama-1920x1080-Exit-Russian bounds NoButtonLabel
+PASS Arama-1920x1080-Exit-Russian glyphs NoButtonLabel
+PASS Arama-1920x1080-Exit-Russian text fits QuestionText
+PASS Arama-1920x1080-Exit-Russian bounds QuestionText
+PASS Arama-1920x1080-Exit-Russian glyphs QuestionText
+PASS Arama-1920x1080-Tab-Russian text fits Character Title
+PASS Arama-1920x1080-Tab-Russian bounds Character Title
+PASS Arama-1920x1080-Tab-Russian glyphs Character Title
+PASS Arama-1920x1080-Tab-Russian text fits Text
+PASS Arama-1920x1080-Tab-Russian bounds Text
+PASS Arama-1920x1080-Tab-Russian glyphs Text
+PASS Arama-1920x1080-Tab-Russian text fits Close Hint
+PASS Arama-1920x1080-Tab-Russian bounds Close Hint
+PASS Arama-1920x1080-Tab-Russian glyphs Close Hint
+PASS Arama-1920x1080-Tab-Russian text fits Text
+PASS Arama-1920x1080-Tab-Russian bounds Text
+PASS Arama-1920x1080-Tab-Russian glyphs Text
+PASS Arama-1920x1080-Tab-Russian text fits CharackterInfo
+PASS Arama-1920x1080-Tab-Russian bounds CharackterInfo
+PASS Arama-1920x1080-Tab-Russian glyphs CharackterInfo
+PASS Arama-1920x1080-Tab-Russian text fits Equipment Title
+PASS Arama-1920x1080-Tab-Russian bounds Equipment Title
+PASS Arama-1920x1080-Tab-Russian glyphs Equipment Title
+PASS Arama-1920x1080-Tab-Russian text fits Text
+PASS Arama-1920x1080-Tab-Russian bounds Text
+PASS Arama-1920x1080-Tab-Russian glyphs Text
+PASS Arama tab active
+PASS Arama return to Menu
+PASS actual resolution (1280, 720) got 1280x720
+PASS Settings-English-1280x720 text fits Label
+PASS Settings-English-1280x720 bounds Label
+PASS Settings-English-1280x720 glyphs Label
+PASS Settings-English-1280x720 text fits Aterna Arrow
+PASS Settings-English-1280x720 bounds Aterna Arrow
+PASS Settings-English-1280x720 glyphs Aterna Arrow
+PASS Settings-English-1280x720 text fits Aterna Arrow
+PASS Settings-English-1280x720 bounds Aterna Arrow
+PASS Settings-English-1280x720 glyphs Aterna Arrow
+PASS Settings-English-1280x720 text fits Label
+PASS Settings-English-1280x720 bounds Label
+PASS Settings-English-1280x720 glyphs Label
+PASS Settings-English-1280x720 text fits Volume Label
+PASS Settings-English-1280x720 bounds Volume Label
+PASS Settings-English-1280x720 glyphs Volume Label
+PASS Settings-English-1280x720 text fits Resolution Label
+PASS Settings-English-1280x720 bounds Resolution Label
+PASS Settings-English-1280x720 glyphs Resolution Label
+PASS Settings-English-1280x720 text fits Window Label
+PASS Settings-English-1280x720 bounds Window Label
+PASS Settings-English-1280x720 glyphs Window Label
+PASS Settings-English-1280x720 text fits Language Label
+PASS Settings-English-1280x720 bounds Language Label
+PASS Settings-English-1280x720 glyphs Language Label
+PASS Settings-English-1280x720 text fits Volume Value
+PASS Settings-English-1280x720 bounds Volume Value
+PASS Settings-English-1280x720 glyphs Volume Value
+PASS Settings-English-1280x720 text fits Label
+PASS Settings-English-1280x720 bounds Label
+PASS Settings-English-1280x720 glyphs Label
+PASS Settings-English-1280x720 text fits SettingsText
+PASS Settings-English-1280x720 bounds SettingsText
+PASS Settings-English-1280x720 glyphs SettingsText
+PASS Confirm-English-1280x720 text fits ConfirmationPrompt
+PASS Confirm-English-1280x720 bounds ConfirmationPrompt
+PASS Confirm-English-1280x720 glyphs ConfirmationPrompt
+PASS Confirm-English-1280x720 text fits Label
+PASS Confirm-English-1280x720 bounds Label
+PASS Confirm-English-1280x720 glyphs Label
+PASS Confirm-English-1280x720 text fits Aterna Arrow
+PASS Confirm-English-1280x720 bounds Aterna Arrow
+PASS Confirm-English-1280x720 glyphs Aterna Arrow
+PASS Confirm-English-1280x720 text fits Aterna Arrow
+PASS Confirm-English-1280x720 bounds Aterna Arrow
+PASS Confirm-English-1280x720 glyphs Aterna Arrow
+PASS Confirm-English-1280x720 text fits Label
+PASS Confirm-English-1280x720 bounds Label
+PASS Confirm-English-1280x720 glyphs Label
+PASS Confirm-English-1280x720 text fits Volume Label
+PASS Confirm-English-1280x720 bounds Volume Label
+PASS Confirm-English-1280x720 glyphs Volume Label
+PASS Confirm-English-1280x720 text fits Resolution Label
+PASS Confirm-English-1280x720 bounds Resolution Label
+PASS Confirm-English-1280x720 glyphs Resolution Label
+PASS Confirm-English-1280x720 text fits YesButtonLabel
+PASS Confirm-English-1280x720 bounds YesButtonLabel
+PASS Confirm-English-1280x720 glyphs YesButtonLabel
+PASS Confirm-English-1280x720 text fits Window Label
+PASS Confirm-English-1280x720 bounds Window Label
+PASS Confirm-English-1280x720 glyphs Window Label
+PASS Confirm-English-1280x720 text fits Language Label
+PASS Confirm-English-1280x720 bounds Language Label
+PASS Confirm-English-1280x720 glyphs Language Label
+PASS Confirm-English-1280x720 text fits Volume Value
+PASS Confirm-English-1280x720 bounds Volume Value
+PASS Confirm-English-1280x720 glyphs Volume Value
+PASS Confirm-English-1280x720 text fits Label
+PASS Confirm-English-1280x720 bounds Label
+PASS Confirm-English-1280x720 glyphs Label
+PASS Confirm-English-1280x720 text fits NoButtonLabel
+PASS Confirm-English-1280x720 bounds NoButtonLabel
+PASS Confirm-English-1280x720 glyphs NoButtonLabel
+PASS Confirm-English-1280x720 text fits SettingsText
+PASS Confirm-English-1280x720 bounds SettingsText
+PASS Confirm-English-1280x720 glyphs SettingsText
+PASS discard language rollback
+PASS actual resolution (1024, 768) got 1024x768
+PASS Settings-English-1024x768 text fits Label
+PASS Settings-English-1024x768 bounds Label
+PASS Settings-English-1024x768 glyphs Label
+PASS Settings-English-1024x768 text fits Aterna Arrow
+PASS Settings-English-1024x768 bounds Aterna Arrow
+PASS Settings-English-1024x768 glyphs Aterna Arrow
+PASS Settings-English-1024x768 text fits Aterna Arrow
+PASS Settings-English-1024x768 bounds Aterna Arrow
+PASS Settings-English-1024x768 glyphs Aterna Arrow
+PASS Settings-English-1024x768 text fits Label
+PASS Settings-English-1024x768 bounds Label
+PASS Settings-English-1024x768 glyphs Label
+PASS Settings-English-1024x768 text fits Volume Label
+PASS Settings-English-1024x768 bounds Volume Label
+PASS Settings-English-1024x768 glyphs Volume Label
+PASS Settings-English-1024x768 text fits Resolution Label
+PASS Settings-English-1024x768 bounds Resolution Label
+PASS Settings-English-1024x768 glyphs Resolution Label
+PASS Settings-English-1024x768 text fits Window Label
+PASS Settings-English-1024x768 bounds Window Label
+PASS Settings-English-1024x768 glyphs Window Label
+PASS Settings-English-1024x768 text fits Language Label
+PASS Settings-English-1024x768 bounds Language Label
+PASS Settings-English-1024x768 glyphs Language Label
+PASS Settings-English-1024x768 text fits Volume Value
+PASS Settings-English-1024x768 bounds Volume Value
+PASS Settings-English-1024x768 glyphs Volume Value
+PASS Settings-English-1024x768 text fits Label
+PASS Settings-English-1024x768 bounds Label
+PASS Settings-English-1024x768 glyphs Label
+PASS Settings-English-1024x768 text fits SettingsText
+PASS Settings-English-1024x768 bounds SettingsText
+PASS Settings-English-1024x768 glyphs SettingsText
+PASS Confirm-English-1024x768 text fits ConfirmationPrompt
+PASS Confirm-English-1024x768 bounds ConfirmationPrompt
+PASS Confirm-English-1024x768 glyphs ConfirmationPrompt
+PASS Confirm-English-1024x768 text fits Label
+PASS Confirm-English-1024x768 bounds Label
+PASS Confirm-English-1024x768 glyphs Label
+PASS Confirm-English-1024x768 text fits Aterna Arrow
+PASS Confirm-English-1024x768 bounds Aterna Arrow
+PASS Confirm-English-1024x768 glyphs Aterna Arrow
+PASS Confirm-English-1024x768 text fits Aterna Arrow
+PASS Confirm-English-1024x768 bounds Aterna Arrow
+PASS Confirm-English-1024x768 glyphs Aterna Arrow
+PASS Confirm-English-1024x768 text fits Label
+PASS Confirm-English-1024x768 bounds Label
+PASS Confirm-English-1024x768 glyphs Label
+PASS Confirm-English-1024x768 text fits Volume Label
+PASS Confirm-English-1024x768 bounds Volume Label
+PASS Confirm-English-1024x768 glyphs Volume Label
+PASS Confirm-English-1024x768 text fits Resolution Label
+PASS Confirm-English-1024x768 bounds Resolution Label
+PASS Confirm-English-1024x768 glyphs Resolution Label
+PASS Confirm-English-1024x768 text fits YesButtonLabel
+PASS Confirm-English-1024x768 bounds YesButtonLabel
+PASS Confirm-English-1024x768 glyphs YesButtonLabel
+PASS Confirm-English-1024x768 text fits Window Label
+PASS Confirm-English-1024x768 bounds Window Label
+PASS Confirm-English-1024x768 glyphs Window Label
+PASS Confirm-English-1024x768 text fits Language Label
+PASS Confirm-English-1024x768 bounds Language Label
+PASS Confirm-English-1024x768 glyphs Language Label
+PASS Confirm-English-1024x768 text fits Volume Value
+PASS Confirm-English-1024x768 bounds Volume Value
+PASS Confirm-English-1024x768 glyphs Volume Value
+PASS Confirm-English-1024x768 text fits Label
+PASS Confirm-English-1024x768 bounds Label
+PASS Confirm-English-1024x768 glyphs Label
+PASS Confirm-English-1024x768 text fits NoButtonLabel
+PASS Confirm-English-1024x768 bounds NoButtonLabel
+PASS Confirm-English-1024x768 glyphs NoButtonLabel
+PASS Confirm-English-1024x768 text fits SettingsText
+PASS Confirm-English-1024x768 bounds SettingsText
+PASS Confirm-English-1024x768 glyphs SettingsText
+PASS discard language rollback
+PASS actual resolution (1920, 1080) got 1920x1080
+PASS Settings-English-1920x1080 text fits Label
+PASS Settings-English-1920x1080 bounds Label
+PASS Settings-English-1920x1080 glyphs Label
+PASS Settings-English-1920x1080 text fits Aterna Arrow
+PASS Settings-English-1920x1080 bounds Aterna Arrow
+PASS Settings-English-1920x1080 glyphs Aterna Arrow
+PASS Settings-English-1920x1080 text fits Aterna Arrow
+PASS Settings-English-1920x1080 bounds Aterna Arrow
+PASS Settings-English-1920x1080 glyphs Aterna Arrow
+PASS Settings-English-1920x1080 text fits Label
+PASS Settings-English-1920x1080 bounds Label
+PASS Settings-English-1920x1080 glyphs Label
+PASS Settings-English-1920x1080 text fits Volume Label
+PASS Settings-English-1920x1080 bounds Volume Label
+PASS Settings-English-1920x1080 glyphs Volume Label
+PASS Settings-English-1920x1080 text fits Resolution Label
+PASS Settings-English-1920x1080 bounds Resolution Label
+PASS Settings-English-1920x1080 glyphs Resolution Label
+PASS Settings-English-1920x1080 text fits Window Label
+PASS Settings-English-1920x1080 bounds Window Label
+PASS Settings-English-1920x1080 glyphs Window Label
+PASS Settings-English-1920x1080 text fits Language Label
+PASS Settings-English-1920x1080 bounds Language Label
+PASS Settings-English-1920x1080 glyphs Language Label
+PASS Settings-English-1920x1080 text fits Volume Value
+PASS Settings-English-1920x1080 bounds Volume Value
+PASS Settings-English-1920x1080 glyphs Volume Value
+PASS Settings-English-1920x1080 text fits Label
+PASS Settings-English-1920x1080 bounds Label
+PASS Settings-English-1920x1080 glyphs Label
+PASS Settings-English-1920x1080 text fits SettingsText
+PASS Settings-English-1920x1080 bounds SettingsText
+PASS Settings-English-1920x1080 glyphs SettingsText
+PASS Confirm-English-1920x1080 text fits ConfirmationPrompt
+PASS Confirm-English-1920x1080 bounds ConfirmationPrompt
+PASS Confirm-English-1920x1080 glyphs ConfirmationPrompt
+PASS Confirm-English-1920x1080 text fits Label
+PASS Confirm-English-1920x1080 bounds Label
+PASS Confirm-English-1920x1080 glyphs Label
+PASS Confirm-English-1920x1080 text fits Aterna Arrow
+PASS Confirm-English-1920x1080 bounds Aterna Arrow
+PASS Confirm-English-1920x1080 glyphs Aterna Arrow
+PASS Confirm-English-1920x1080 text fits Aterna Arrow
+PASS Confirm-English-1920x1080 bounds Aterna Arrow
+PASS Confirm-English-1920x1080 glyphs Aterna Arrow
+PASS Confirm-English-1920x1080 text fits Label
+PASS Confirm-English-1920x1080 bounds Label
+PASS Confirm-English-1920x1080 glyphs Label
+PASS Confirm-English-1920x1080 text fits Volume Label
+PASS Confirm-English-1920x1080 bounds Volume Label
+PASS Confirm-English-1920x1080 glyphs Volume Label
+PASS Confirm-English-1920x1080 text fits Resolution Label
+PASS Confirm-English-1920x1080 bounds Resolution Label
+PASS Confirm-English-1920x1080 glyphs Resolution Label
+PASS Confirm-English-1920x1080 text fits YesButtonLabel
+PASS Confirm-English-1920x1080 bounds YesButtonLabel
+PASS Confirm-English-1920x1080 glyphs YesButtonLabel
+PASS Confirm-English-1920x1080 text fits Window Label
+PASS Confirm-English-1920x1080 bounds Window Label
+PASS Confirm-English-1920x1080 glyphs Window Label
+PASS Confirm-English-1920x1080 text fits Language Label
+PASS Confirm-English-1920x1080 bounds Language Label
+PASS Confirm-English-1920x1080 glyphs Language Label
+PASS Confirm-English-1920x1080 text fits Volume Value
+PASS Confirm-English-1920x1080 bounds Volume Value
+PASS Confirm-English-1920x1080 glyphs Volume Value
+PASS Confirm-English-1920x1080 text fits Label
+PASS Confirm-English-1920x1080 bounds Label
+PASS Confirm-English-1920x1080 glyphs Label
+PASS Confirm-English-1920x1080 text fits NoButtonLabel
+PASS Confirm-English-1920x1080 bounds NoButtonLabel
+PASS Confirm-English-1920x1080 glyphs NoButtonLabel
+PASS Confirm-English-1920x1080 text fits SettingsText
+PASS Confirm-English-1920x1080 bounds SettingsText
+PASS Confirm-English-1920x1080 glyphs SettingsText
+PASS discard language rollback
+PASS Traning controller
+PASS Traning-1024x768-Pause-English text fits QuitButtonLabel
+PASS Traning-1024x768-Pause-English bounds QuitButtonLabel
+PASS Traning-1024x768-Pause-English glyphs QuitButtonLabel
+PASS Traning-1024x768-Pause-English text fits TitleText
+PASS Traning-1024x768-Pause-English bounds TitleText
+PASS Traning-1024x768-Pause-English glyphs TitleText
+PASS Traning-1024x768-Pause-English text fits MainMenuButtonLabel
+PASS Traning-1024x768-Pause-English bounds MainMenuButtonLabel
+PASS Traning-1024x768-Pause-English glyphs MainMenuButtonLabel
+PASS Traning-1024x768-Pause-English text fits ResumeButtonLabel
+PASS Traning-1024x768-Pause-English bounds ResumeButtonLabel
+PASS Traning-1024x768-Pause-English glyphs ResumeButtonLabel
+PASS Traning-1024x768-Pause-English text fits SettingsButtonLabel
+PASS Traning-1024x768-Pause-English bounds SettingsButtonLabel
+PASS Traning-1024x768-Pause-English glyphs SettingsButtonLabel
+PASS Traning-1024x768-Exit-English text fits QuestionText
+PASS Traning-1024x768-Exit-English bounds QuestionText
+PASS Traning-1024x768-Exit-English glyphs QuestionText
+PASS Traning-1024x768-Exit-English text fits YesButtonLabel
+PASS Traning-1024x768-Exit-English bounds YesButtonLabel
+PASS Traning-1024x768-Exit-English glyphs YesButtonLabel
+PASS Traning-1024x768-Exit-English text fits NoButtonLabel
+PASS Traning-1024x768-Exit-English bounds NoButtonLabel
+PASS Traning-1024x768-Exit-English glyphs NoButtonLabel
+PASS Traning-1024x768-Tab-English text fits Equipment Title
+PASS Traning-1024x768-Tab-English bounds Equipment Title
+PASS Traning-1024x768-Tab-English glyphs Equipment Title
+PASS Traning-1024x768-Tab-English text fits Character Title
+PASS Traning-1024x768-Tab-English bounds Character Title
+PASS Traning-1024x768-Tab-English glyphs Character Title
+PASS Traning-1024x768-Tab-English text fits Text
+PASS Traning-1024x768-Tab-English bounds Text
+PASS Traning-1024x768-Tab-English glyphs Text
+PASS Traning-1024x768-Tab-English text fits Text
+PASS Traning-1024x768-Tab-English bounds Text
+PASS Traning-1024x768-Tab-English glyphs Text
+PASS Traning-1024x768-Tab-English text fits Close Hint
+PASS Traning-1024x768-Tab-English bounds Close Hint
+PASS Traning-1024x768-Tab-English glyphs Close Hint
+PASS Traning-1024x768-Tab-English text fits CharackterInfo
+PASS Traning-1024x768-Tab-English bounds CharackterInfo
+PASS Traning-1024x768-Tab-English glyphs CharackterInfo
+PASS Traning-1024x768-Tab-English text fits Text
+PASS Traning-1024x768-Tab-English bounds Text
+PASS Traning-1024x768-Tab-English glyphs Text
+PASS Traning tab active
+PASS Traning return to Menu
+PASS Traning controller
+PASS Traning-1920x1080-Pause-English text fits QuitButtonLabel
+PASS Traning-1920x1080-Pause-English bounds QuitButtonLabel
+PASS Traning-1920x1080-Pause-English glyphs QuitButtonLabel
+PASS Traning-1920x1080-Pause-English text fits TitleText
+PASS Traning-1920x1080-Pause-English bounds TitleText
+PASS Traning-1920x1080-Pause-English glyphs TitleText
+PASS Traning-1920x1080-Pause-English text fits MainMenuButtonLabel
+PASS Traning-1920x1080-Pause-English bounds MainMenuButtonLabel
+PASS Traning-1920x1080-Pause-English glyphs MainMenuButtonLabel
+PASS Traning-1920x1080-Pause-English text fits ResumeButtonLabel
+PASS Traning-1920x1080-Pause-English bounds ResumeButtonLabel
+PASS Traning-1920x1080-Pause-English glyphs ResumeButtonLabel
+PASS Traning-1920x1080-Pause-English text fits SettingsButtonLabel
+PASS Traning-1920x1080-Pause-English bounds SettingsButtonLabel
+PASS Traning-1920x1080-Pause-English glyphs SettingsButtonLabel
+PASS Traning-1920x1080-Exit-English text fits QuestionText
+PASS Traning-1920x1080-Exit-English bounds QuestionText
+PASS Traning-1920x1080-Exit-English glyphs QuestionText
+PASS Traning-1920x1080-Exit-English text fits YesButtonLabel
+PASS Traning-1920x1080-Exit-English bounds YesButtonLabel
+PASS Traning-1920x1080-Exit-English glyphs YesButtonLabel
+PASS Traning-1920x1080-Exit-English text fits NoButtonLabel
+PASS Traning-1920x1080-Exit-English bounds NoButtonLabel
+PASS Traning-1920x1080-Exit-English glyphs NoButtonLabel
+PASS Traning-1920x1080-Tab-English text fits Equipment Title
+PASS Traning-1920x1080-Tab-English bounds Equipment Title
+PASS Traning-1920x1080-Tab-English glyphs Equipment Title
+PASS Traning-1920x1080-Tab-English text fits Character Title
+PASS Traning-1920x1080-Tab-English bounds Character Title
+PASS Traning-1920x1080-Tab-English glyphs Character Title
+PASS Traning-1920x1080-Tab-English text fits Text
+PASS Traning-1920x1080-Tab-English bounds Text
+PASS Traning-1920x1080-Tab-English glyphs Text
+PASS Traning-1920x1080-Tab-English text fits Text
+PASS Traning-1920x1080-Tab-English bounds Text
+PASS Traning-1920x1080-Tab-English glyphs Text
+PASS Traning-1920x1080-Tab-English text fits Close Hint
+PASS Traning-1920x1080-Tab-English bounds Close Hint
+PASS Traning-1920x1080-Tab-English glyphs Close Hint
+PASS Traning-1920x1080-Tab-English text fits CharackterInfo
+PASS Traning-1920x1080-Tab-English bounds CharackterInfo
+PASS Traning-1920x1080-Tab-English glyphs CharackterInfo
+PASS Traning-1920x1080-Tab-English text fits Text
+PASS Traning-1920x1080-Tab-English bounds Text
+PASS Traning-1920x1080-Tab-English glyphs Text
+PASS Traning tab active
+PASS Traning return to Menu
+PASS Arama controller
+PASS Arama-1024x768-Pause-English text fits QuitButtonLabel
+PASS Arama-1024x768-Pause-English bounds QuitButtonLabel
+PASS Arama-1024x768-Pause-English glyphs QuitButtonLabel
+PASS Arama-1024x768-Pause-English text fits SettingsButtonLabel
+PASS Arama-1024x768-Pause-English bounds SettingsButtonLabel
+PASS Arama-1024x768-Pause-English glyphs SettingsButtonLabel
+PASS Arama-1024x768-Pause-English text fits TitleText
+PASS Arama-1024x768-Pause-English bounds TitleText
+PASS Arama-1024x768-Pause-English glyphs TitleText
+PASS Arama-1024x768-Pause-English text fits MainMenuButtonLabel
+PASS Arama-1024x768-Pause-English bounds MainMenuButtonLabel
+PASS Arama-1024x768-Pause-English glyphs MainMenuButtonLabel
+PASS Arama-1024x768-Pause-English text fits ResumeButtonLabel
+PASS Arama-1024x768-Pause-English bounds ResumeButtonLabel
+PASS Arama-1024x768-Pause-English glyphs ResumeButtonLabel
+PASS Arama-1024x768-Exit-English text fits YesButtonLabel
+PASS Arama-1024x768-Exit-English bounds YesButtonLabel
+PASS Arama-1024x768-Exit-English glyphs YesButtonLabel
+PASS Arama-1024x768-Exit-English text fits NoButtonLabel
+PASS Arama-1024x768-Exit-English bounds NoButtonLabel
+PASS Arama-1024x768-Exit-English glyphs NoButtonLabel
+PASS Arama-1024x768-Exit-English text fits QuestionText
+PASS Arama-1024x768-Exit-English bounds QuestionText
+PASS Arama-1024x768-Exit-English glyphs QuestionText
+PASS Arama-1024x768-Tab-English text fits Character Title
+PASS Arama-1024x768-Tab-English bounds Character Title
+PASS Arama-1024x768-Tab-English glyphs Character Title
+PASS Arama-1024x768-Tab-English text fits Text
+PASS Arama-1024x768-Tab-English bounds Text
+PASS Arama-1024x768-Tab-English glyphs Text
+PASS Arama-1024x768-Tab-English text fits Close Hint
+PASS Arama-1024x768-Tab-English bounds Close Hint
+PASS Arama-1024x768-Tab-English glyphs Close Hint
+PASS Arama-1024x768-Tab-English text fits Text
+PASS Arama-1024x768-Tab-English bounds Text
+PASS Arama-1024x768-Tab-English glyphs Text
+PASS Arama-1024x768-Tab-English text fits CharackterInfo
+PASS Arama-1024x768-Tab-English bounds CharackterInfo
+PASS Arama-1024x768-Tab-English glyphs CharackterInfo
+PASS Arama-1024x768-Tab-English text fits Equipment Title
+PASS Arama-1024x768-Tab-English bounds Equipment Title
+PASS Arama-1024x768-Tab-English glyphs Equipment Title
+PASS Arama-1024x768-Tab-English text fits Text
+PASS Arama-1024x768-Tab-English bounds Text
+PASS Arama-1024x768-Tab-English glyphs Text
+PASS Arama tab active
+PASS Arama return to Menu
+PASS Arama controller
+PASS Arama-1920x1080-Pause-English text fits QuitButtonLabel
+PASS Arama-1920x1080-Pause-English bounds QuitButtonLabel
+PASS Arama-1920x1080-Pause-English glyphs QuitButtonLabel
+PASS Arama-1920x1080-Pause-English text fits SettingsButtonLabel
+PASS Arama-1920x1080-Pause-English bounds SettingsButtonLabel
+PASS Arama-1920x1080-Pause-English glyphs SettingsButtonLabel
+PASS Arama-1920x1080-Pause-English text fits TitleText
+PASS Arama-1920x1080-Pause-English bounds TitleText
+PASS Arama-1920x1080-Pause-English glyphs TitleText
+PASS Arama-1920x1080-Pause-English text fits MainMenuButtonLabel
+PASS Arama-1920x1080-Pause-English bounds MainMenuButtonLabel
+PASS Arama-1920x1080-Pause-English glyphs MainMenuButtonLabel
+PASS Arama-1920x1080-Pause-English text fits ResumeButtonLabel
+PASS Arama-1920x1080-Pause-English bounds ResumeButtonLabel
+PASS Arama-1920x1080-Pause-English glyphs ResumeButtonLabel
+PASS Arama-1920x1080-Exit-English text fits YesButtonLabel
+PASS Arama-1920x1080-Exit-English bounds YesButtonLabel
+PASS Arama-1920x1080-Exit-English glyphs YesButtonLabel
+PASS Arama-1920x1080-Exit-English text fits NoButtonLabel
+PASS Arama-1920x1080-Exit-English bounds NoButtonLabel
+PASS Arama-1920x1080-Exit-English glyphs NoButtonLabel
+PASS Arama-1920x1080-Exit-English text fits QuestionText
+PASS Arama-1920x1080-Exit-English bounds QuestionText
+PASS Arama-1920x1080-Exit-English glyphs QuestionText
+PASS Arama-1920x1080-Tab-English text fits Character Title
+PASS Arama-1920x1080-Tab-English bounds Character Title
+PASS Arama-1920x1080-Tab-English glyphs Character Title
+PASS Arama-1920x1080-Tab-English text fits Text
+PASS Arama-1920x1080-Tab-English bounds Text
+PASS Arama-1920x1080-Tab-English glyphs Text
+PASS Arama-1920x1080-Tab-English text fits Close Hint
+PASS Arama-1920x1080-Tab-English bounds Close Hint
+PASS Arama-1920x1080-Tab-English glyphs Close Hint
+PASS Arama-1920x1080-Tab-English text fits Text
+PASS Arama-1920x1080-Tab-English bounds Text
+PASS Arama-1920x1080-Tab-English glyphs Text
+PASS Arama-1920x1080-Tab-English text fits CharackterInfo
+PASS Arama-1920x1080-Tab-English bounds CharackterInfo
+PASS Arama-1920x1080-Tab-English glyphs CharackterInfo
+PASS Arama-1920x1080-Tab-English text fits Equipment Title
+PASS Arama-1920x1080-Tab-English bounds Equipment Title
+PASS Arama-1920x1080-Tab-English glyphs Equipment Title
+PASS Arama-1920x1080-Tab-English text fits Text
+PASS Arama-1920x1080-Tab-English bounds Text
+PASS Arama-1920x1080-Tab-English glyphs Text
+PASS Arama tab active
+PASS Arama return to Menu
+PASS borderless fullscreen applied
+PASS Settings-Fullscreen-English text fits Label
+PASS Settings-Fullscreen-English bounds Label
+PASS Settings-Fullscreen-English glyphs Label
+PASS Settings-Fullscreen-English text fits Aterna Arrow
+PASS Settings-Fullscreen-English bounds Aterna Arrow
+PASS Settings-Fullscreen-English glyphs Aterna Arrow
+PASS Settings-Fullscreen-English text fits Aterna Arrow
+PASS Settings-Fullscreen-English bounds Aterna Arrow
+PASS Settings-Fullscreen-English glyphs Aterna Arrow
+PASS Settings-Fullscreen-English text fits Label
+PASS Settings-Fullscreen-English bounds Label
+PASS Settings-Fullscreen-English glyphs Label
+PASS Settings-Fullscreen-English text fits Volume Label
+PASS Settings-Fullscreen-English bounds Volume Label
+PASS Settings-Fullscreen-English glyphs Volume Label
+PASS Settings-Fullscreen-English text fits Resolution Label
+PASS Settings-Fullscreen-English bounds Resolution Label
+PASS Settings-Fullscreen-English glyphs Resolution Label
+PASS Settings-Fullscreen-English text fits Window Label
+PASS Settings-Fullscreen-English bounds Window Label
+PASS Settings-Fullscreen-English glyphs Window Label
+PASS Settings-Fullscreen-English text fits Language Label
+PASS Settings-Fullscreen-English bounds Language Label
+PASS Settings-Fullscreen-English glyphs Language Label
+PASS Settings-Fullscreen-English text fits Volume Value
+PASS Settings-Fullscreen-English bounds Volume Value
+PASS Settings-Fullscreen-English glyphs Volume Value
+PASS Settings-Fullscreen-English text fits Label
+PASS Settings-Fullscreen-English bounds Label
+PASS Settings-Fullscreen-English glyphs Label
+PASS Settings-Fullscreen-English text fits SettingsText
+PASS Settings-Fullscreen-English bounds SettingsText
+PASS Settings-Fullscreen-English glyphs SettingsText
+PASS returned to windowed mode

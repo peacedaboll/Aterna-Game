@@ -1,0 +1,12 @@
+PASS Actual travelling-wave attack reaches its committed preparation
+PASS Outer warned wave range delivers exactly one real hit with normal HP
+PASS Retreat destroys the previous encounter attack even after immediate re-entry
+PASS Abbot has an independent committed projectile pattern
+PASS Pause freezes Abbot projectiles
+PASS Abbot ranged pattern reaches a distant stationary player with ordinary health
+PASS Abbot reset removes old projectiles before a restarted encounter
+PASS Selected spear restores across a chapter load
+PASS Dive return path grants the reservoir cache through the real trigger
+PASS Reservoir discovery is saved and cannot award experience twice
+PASS Repeated chapter transitions retain one listener and one regional ambience mixer
+MEASURE Editor allocated memory before=473907859 after=478145700 delta=4237841; six scene transitions, not a 30-minute hardware performance certification.

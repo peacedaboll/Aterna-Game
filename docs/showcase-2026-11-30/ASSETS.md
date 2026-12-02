@@ -1,0 +1,27 @@
+# Ассеты этого этапа
+
+Созданы встроенным image_gen, без CLI/API fallback. Рабочие копии включены в проект, ссылки на пользовательский каталог генерации в игре не используются.
+
+## FinalAtmospheres.png
+
+Путь: `Assets/Resources/Showcase/FinalAtmospheres.png`. Нативная нарезка Unity: 2×2, слева направо, сверху вниз. Используется `ShowcaseBackdrop`.
+
+Промпт:
+
+> Production environment background atlas for a polished dark gothic side scrolling 2D metroidvania Aterna. Create a precisely divided 2 columns x 2 rows atlas, FOUR distinct wide horizontal background paintings, no margins no gutters no borders no text no UI no characters no monsters. Each cell a panoramic side elevation, distant backdrop only, all foreground playable surfaces will be added in engine so leave lower third atmospheric and low detail. Consistent painterly detailed hand-painted game art, muted deep indigo, weathered stone, subtle highlights and atmospheric depth, readable silhouettes, no photorealism no pixel art. Top-left ROOT CANTOR arena: ancient underground cathedral swallowed by enormous twisting roots, emerald sap light, broken arches, drifting pollen. Top-right FURNACE WARDEN arena: vast copper foundry, riveted pressure vessels, immense cold machinery with restrained orange furnace glow, smoke, dark teal patina. Bottom-left DIAL SERAPH arena: abandoned celestial observatory high above ruined city, suspended brass astrolabe rings, indigo starry haze, pale cyan moonlight, distant spires. Bottom-right NAMELESS HOUR final throne: vast ruined clock cathedral with shattered suspended clockwheel, eclipsed pale sun behind it, immense ominous violet depth, torn banners, gravitas and scale. Distinct compositions for four rooms, harmonious same game art style. Exact equal quadrants, each fills its cell completely. High resolution landscape atlas ideally 3072x2048.
+
+## WandererDefenceV3.png
+
+Путь: `Assets/Art/PlayerUnified/WandererDefenceV3.png`. Референс — существующий `WandererCore.png`. Нативная нарезка 4×4; масштаб и опоры нормализуются тем же импортёром, что основной персонаж. Дополнены контроллеры WandererSet и BatavaPlayerSet. Кадры 1/3 с близким к краю остриём и последний противоположно ориентированный кадр отскока не включены в клипы.
+
+Промпт:
+
+> Create a NEW companion animation spritesheet using the attached heroine as strict identity/style reference. Same short brown hair female Wanderer, worn burgundy scarf/cape, dark leather and steel shoulder armor, same proportions, painterly dark gothic 2D game rendering. Exactly 16 separate full-body sprites in a regular 4x4 equal-cell grid, truly transparent background, no scenery, no text, no shadows or ground smears. All poses face RIGHT, entire sword and scarf inside each cell with generous margins. Keep identical body height and clothing across frames, no glow effects. Row1 FOUR guard poses: raise sword defensively, planted guard, absorb block with small recoil, return guard. Row2 FOUR airborne wall-cling/sliding poses facing right with hands toward unseen wall on right, bent knees, small cloak flutter. Row3 FOUR wall-jump poses launching LEFT away from unseen wall at right but head/body facing right then rotate toward LEFT naturally: compressed push, legs extending, airborne spread, recovery. Row4 FOUR parry/counter sword poses facing RIGHT: windup defensive, contact crossguard, controlled riposte, balanced recovery. Make animation meaningful changing limbs not just scarf. Preserve mature serious character face, avoid cartoon/chibi. Every figure complete, consistent clear alpha, exact grid, no cut-off weapons.
+
+## ShowcaseProps.png
+
+Путь: `Assets/Resources/Showcase/ShowcaseProps.png`. Отдельные опирающийся на камень фонарь, доковая опора, руина ограды и корневой завал. Подключены через нативно нарезанный ресурс `Props.asset` и `ShowcaseScenery`. Опоры Batava стоят под основным настилом; фонари привязаны к поверхности. Декоративные элементы не добавляют коллайдеров.
+
+Промпт:
+
+> Production 2D game environment prop spritesheet for painterly dark gothic metroidvania Aterna. Exactly FOUR complete standalone prop sprites in a strict equal 2x2 grid. Truly transparent background no background scenery, no floor planes, no lettering, no borders. Top left: a REST SHRINE, warm brass lantern solidly mounted on a short thick weathered blue-grey stone pilaster, broad heavy foot/base visibly touching the lowest point, dark ivy, restrained amber flame; NOT a hanging lantern, physically grounded freestanding object, roughly twice as tall as wide. Top right: a sturdy copper-and-black timber dock support pier with diagonal braces, a thick square stone footing and a broad steel top capital, tall narrow silhouette, full base and top visible, gothic riveted craftsmanship. Bottom left: broken low ruined stone balustrade with two heavy square pillars and short ivy-covered ironwork between, firmly grounded all feet on same baseline, not a closed fence blocking passage. Bottom right: gnarled dead forest tree-root mound and low broken rocks entwined in moss, grounded wide silhouette, blue slate and muted teal ivy. Consistent detailed painted game art, muted indigo stone, patinated copper, sharp readable silhouette at small game scale, mature gothic fantasy, same art family as hand-painted ruined cathedral platform game. All objects isolated with generous transparent margin; complete bases, no clipped details, no glow clouds, no detached pieces, no perspective floor.

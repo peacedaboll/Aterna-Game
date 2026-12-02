@@ -1,0 +1,6 @@
+Succeeded
+Errors=0 Warnings=0
+Bytes=263559804
+Duration=00:02:49.0845433
+Output=C:\Users\genst\Desktop\3\Aterna.exe
+ExtendedEnding=True

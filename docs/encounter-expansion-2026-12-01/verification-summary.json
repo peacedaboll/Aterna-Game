@@ -1,0 +1,37 @@
+[
+  {
+    "Mode": "expansion-core",
+    "Result": "PASS; original profile restored",
+    "RuntimeErrors": 0
+  },
+  {
+    "Mode": "expansion-traversal",
+    "Result": "PASS; original profile restored",
+    "RuntimeErrors": 0
+  },
+  {
+    "Mode": "expansion-story",
+    "Result": "PASS; original profile restored",
+    "RuntimeErrors": 0
+  },
+  {
+    "Mode": "expansion-visual",
+    "Result": "PASS; original profile restored",
+    "RuntimeErrors": 0
+  },
+  {
+    "Mode": "final-duels-normal-main-fast",
+    "Result": "PASS; original profile restored",
+    "RuntimeErrors": 0
+  },
+  {
+    "Mode": "final-duels-normal-copper-fast",
+    "Result": "PASS; original profile restored",
+    "RuntimeErrors": 0
+  },
+  {
+    "Mode": "expansion-visual-story-final",
+    "Result": "PASS; original profile restored",
+    "RuntimeErrors": 0
+  }
+]

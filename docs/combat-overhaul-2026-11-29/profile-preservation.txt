@@ -1,0 +1,2 @@
+PASS Editor campaign registry keys were absent at baseline and remain absent
+PASS In-process checks restored values and key absence after every temporary profile run

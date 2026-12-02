@@ -1,0 +1,7 @@
+PASS Actual 4 equips the copper spear (Game View and input log).
+PASS Actual R starts SpearHeavy and spends one focus: 3 -> 2.
+PASS Actual Q starts Heal and restores HP 8 -> 10, focus 2 -> 0.
+PASS Actual Tab opens and closes the inventory.
+PASS Actual Right arrow selects the Abilities category (visually observed).
+PASS Actual M opens the Batava area map.
+PASS Actual Escape closes the area map and resumes gameplay without opening pause.

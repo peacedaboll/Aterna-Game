@@ -1,0 +1,50 @@
+20:16:14 COUNTS enemy=11 guards=2 hazards=12 checkpoints=9 renderers=295
+20:16:14 READY command file Temp/arama-deep-audit.command; scene changes are runtime only.
+20:19:08 COMMAND move 47 -3.07
+20:19:09 position=(47.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(46.83, -1.10, -10.00)
+20:19:09 COMMAND talk
+20:19:09 TALK True
+20:19:09 position=(47.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(47.13, -1.10, -10.00)
+20:19:09 COMMAND damage 0
+20:19:09 position=(47.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(47.77, -1.10, -10.00)
+20:19:09 position=(47.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(47.77, -1.10, -10.00)
+20:19:09 COMMAND wait 6
+20:19:15 position=(47.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.50, -1.10, -10.00)
+20:19:15 COMMAND photo npc-danger-after-reading
+20:19:15 SHOT npc-danger-after-reading position=(47.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.50, -1.10, -10.00)
+20:19:16 position=(47.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.50, -1.10, -10.00)
+20:19:39 COMMAND fresh
+20:19:40 position=(-9.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(-9.00, -3.07, 0.00) boss=Idle camera=(-7.51, -1.10, -10.00)
+20:19:40 COMMAND move 41 -3.07
+20:19:41 position=(41.23, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(-9.00, -3.07, 0.00) boss=Idle camera=(41.28, -1.10, -10.00)
+20:19:41 COMMAND walk 1.2 5
+20:19:42 position=(47.33, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordRun safe=(49.00, -3.07, 0.00) boss=Idle camera=(47.74, -1.10, -10.00)
+20:19:43 COMMAND talk
+20:19:43 TALK True
+20:19:43 position=(47.33, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.17, -1.10, -10.00)
+20:19:43 COMMAND damage 0
+20:19:43 position=(47.33, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.45, -1.10, -10.00)
+20:19:43 position=(47.33, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.45, -1.10, -10.00)
+20:19:43 COMMAND wait 6
+20:19:49 position=(47.33, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.83, -1.10, -10.00)
+20:19:49 COMMAND photo npc-danger-after-approach
+20:19:49 SHOT npc-danger-after-approach position=(47.33, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.83, -1.10, -10.00)
+20:19:49 position=(47.33, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.83, -1.10, -10.00)
+20:20:48 COMMAND fresh
+20:20:49 position=(-9.00, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(-9.00, -3.07, 0.00) boss=Idle camera=(-7.51, -1.10, -10.00)
+20:20:49 COMMAND move 41 -3.07
+20:20:49 position=(41.29, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(-9.00, -3.07, 0.00) boss=Idle camera=(41.31, -1.10, -10.00)
+20:20:49 COMMAND walk 6 1
+20:20:55 position=(47.31, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordRun safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.59, -1.10, -10.00)
+20:20:55 COMMAND talk
+20:20:55 TALK True
+20:20:55 position=(47.31, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.65, -1.10, -10.00)
+20:20:56 COMMAND damage 0
+20:20:56 position=(47.31, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.72, -1.10, -10.00)
+20:20:56 position=(47.31, -3.11) velocity=(0.00, 0.00) grounded=True hp=10 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.72, -1.10, -10.00)
+20:20:56 COMMAND wait 8
+20:21:04 position=(47.31, -3.11) velocity=(0.00, 0.00) grounded=True hp=6 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.81, -1.10, -10.00)
+20:21:04 COMMAND photo npc-danger-slow-approach
+20:21:04 SHOT npc-danger-slow-approach position=(47.31, -3.11) velocity=(0.00, 0.00) grounded=True hp=6 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.81, -1.10, -10.00)
+20:21:04 position=(47.31, -3.11) velocity=(0.00, 0.00) grounded=True hp=6 focus=3 state=SwordIdle safe=(49.00, -3.07, 0.00) boss=Idle camera=(48.81, -1.10, -10.00)
+20:21:44 COMMAND stop

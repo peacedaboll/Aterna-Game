@@ -1,0 +1,3 @@
+Focus=2 HP=8 Busy=True
+Focus=0 HP=8 Busy=True
+Focus=0 HP=10 Busy=True

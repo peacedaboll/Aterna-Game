@@ -1,0 +1,48 @@
+PASS Real player lands on lower surface shelf 67
+PASS Lower shelf graphics remain visible outside Rootways 67
+PASS Real player lands on lower surface shelf 145
+PASS Lower shelf graphics remain visible outside Rootways 145
+PASS Grounded rest begins without instant healing
+PASS Rest anticipation cannot heal early
+PASS Pause freezes rest without granting healing
+PASS Completed safe rest heals and exits its animation
+PASS Actual jump starts at the lantern
+PASS Airborne rest is rejected without healing
+PASS Rest can start after landing
+PASS Movement cancels rest without granting its reward
+PASS Another grounded rest starts
+PASS Damage interrupts rest without later invisible healing
+PASS Cancelled rest never heals on its former completion time
+PASS Keeper owns a real patrol exclusion zone
+PASS Keeper conversation opens after real slow approach
+PASS Crawler cannot damage a player reading in the Keeper niche
+PASS Refuge cannot be used to make protected sword attacks
+PASS Refuge rejects offensive casts without spending focus
+PASS Refuge rejects protected shots without consuming ammunition
+PASS Enemies continue moving outside the sanctuary
+PASS Crawler has connected secondary motion and death animation
+PASS Lethal hit immediately removes enemy collision but preserves a fading death pose
+PASS Enemy death animation finishes and removes its body
+PASS Fork, notification and charge panels do not overlap at (1920, 1080)
+PASS Notification keeps the player visible at (1920, 1080)
+PASS Message panels stay inside the screen at (1920, 1080)
+PASS Fork, notification and charge panels do not overlap at (1600, 900)
+PASS Notification keeps the player visible at (1600, 900)
+PASS Message panels stay inside the screen at (1600, 900)
+PASS Fork, notification and charge panels do not overlap at (1280, 960)
+PASS Notification keeps the player visible at (1280, 960)
+PASS Message panels stay inside the screen at (1280, 960)
+PASS Rootwell seal and its hint remain visible on the surface
+PASS Western upper treasury is visible before entering Rootways
+PASS Transition stair remains visible from the surface
+PASS Rootstep world hint sits above the player's body
+PASS Rootways area still activates
+PASS Transition stair also remains visible from inside Rootways
+PASS Underground masonry renders inside its explicit region
+PASS Relocated Keeper stays visible in the sanctuary region
+PASS Area map opens in Russian
+PASS Bellwood map label fits in Russian
+PASS Area map opens in English
+PASS Bellwood map label fits in English
+PASS Dead falling body is not teleported back to a lantern
+PASS Death still reaches game over after a lethal fall

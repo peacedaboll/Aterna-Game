@@ -1,0 +1,4 @@
+PASS Fair-duel run uses the ordinary 10-health heroine
+MEASURE ordinary duel elapsed=221.2 health=6 boss=0 attacks=72
+PASS Ordinary heroine can defeat Vesper through movement, jumps and real combat without health immunity or mid-fight teleports
+PASS Original profile restored after verification

@@ -1,0 +1,3 @@
+PASS audio exit=0
+PASS combat-regression exit=0
+PASS settings-regression exit=0
