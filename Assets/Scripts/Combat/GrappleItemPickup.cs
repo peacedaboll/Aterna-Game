@@ -6,18 +6,18 @@ public class GrappleItemPickup : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            // 1. Включаем крюк в инвентаре игрока
+            // 1. Р’РєР»СЋС‡Р°РµРј РєСЂСЋРє РІ РёРЅРІРµРЅС‚Р°СЂРµ РёРіСЂРѕРєР°
             PlayerEquipment equipment = other.GetComponent<PlayerEquipment>();
             if (equipment != null)
                 equipment.UnlockGrappleHook();
 
-            // 2. Показываем уведомление (через PlayerHUD, который мы делали ранее)
+            // 2. РџРѕРєР°Р·С‹РІР°РµРј СѓРІРµРґРѕРјР»РµРЅРёРµ (С‡РµСЂРµР· PlayerHUD, РєРѕС‚РѕСЂС‹Р№ РјС‹ РґРµР»Р°Р»Рё СЂР°РЅРµРµ)
             PlayerHUD hud = FindObjectOfType<PlayerHUD>();
             if (hud != null)
-                hud.ShowNotification("Вы получили Крюк!");
+                hud.ShowLocalizedNotification("notification.hook");
 
-            // 3. Удаляем предмет со сцены
-            Destroy(gameObject);
+            // 3. РЈРґР°Р»СЏРµРј РїСЂРµРґРјРµС‚ СЃРѕ СЃС†РµРЅС‹
+            Aterna.Audio.AternaAudio.Play(Aterna.Audio.SoundCue.Pickup); Destroy(gameObject);
         }
     }
 }

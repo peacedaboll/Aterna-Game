@@ -1,0 +1,18 @@
+{
+  "locale": "ru",
+  "settings.title": "НАСТРОЙКИ",
+  "settings.volume": "Громкость",
+  "settings.resolution": "Разрешение",
+  "settings.language": "Язык",
+  "settings.fullscreen": "Полный экран",
+  "settings.enabled": "Вкл.",
+  "settings.confirm_save": "СОХРАНИТЬ НАСТРОЙКИ?",
+  "pause.title": "ПАУЗА",
+  "pause.confirm_menu": "ВЫЙТИ В ГЛАВНОЕ МЕНЮ?",
+  "button.back": "НАЗАД",
+  "button.resume": "ПРОДОЛЖИТЬ",
+  "button.main_menu": "ГЛАВНОЕ МЕНЮ",
+  "button.quit": "ВЫЙТИ ИЗ ИГРЫ",
+  "button.yes": "ДА",
+  "button.no": "НЕТ"
+}

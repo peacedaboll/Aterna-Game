@@ -1,0 +1,831 @@
+fileFormatVersion: 2
+guid: 0c62598fbfdccb6498b4f0a529aa5606
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bosses00
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 979
+        width: 227
+        height: 243
+      alignment: 9
+      pivot: {x: 0.4955947, y: 0.012345679}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -111.5, y: -72.5}
+        - {x: -107.5, y: -41.5}
+        - {x: -82.5, y: 75.5}
+        - {x: -70.5, y: 104.5}
+        - {x: -68.5, y: 108.5}
+        - {x: -1.5, y: 119.5}
+        - {x: 2.5, y: 119.5}
+        - {x: 5.5, y: 118.5}
+        - {x: 8.5, y: 116.5}
+        - {x: 10.5, y: 113.5}
+        - {x: 108.5, y: -43.5}
+        - {x: 109.5, y: -45.5}
+        - {x: 111.5, y: -56.5}
+        - {x: 111.5, y: -61.5}
+        - {x: 102.5, y: -103.5}
+        - {x: 101.5, y: -105.5}
+        - {x: 99.5, y: -107.5}
+        - {x: 93.5, y: -109.5}
+        - {x: 68.5, y: -116.5}
+        - {x: 51.5, y: -118.5}
+        - {x: 34.5, y: -119.5}
+        - {x: -82.5, y: -119.5}
+        - {x: -91.5, y: -118.5}
+        - {x: -93.5, y: -117.5}
+        - {x: -94.5, y: -116.5}
+        - {x: -109.5, y: -90.5}
+        - {x: -110.5, y: -86.5}
+        - {x: -111.5, y: -78.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95fdf014fbcf9a449b7dc21e01011de6
+      internalID: 1239588063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses01
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 979
+        width: 230
+        height: 238
+      alignment: 9
+      pivot: {x: 0.50652176, y: 0.012605042}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -113, y: -67}
+        - {x: -111, y: -41}
+        - {x: -109, y: -32}
+        - {x: -88, y: 56}
+        - {x: -79, y: 86}
+        - {x: -66, y: 111}
+        - {x: -65, y: 112}
+        - {x: 2, y: 117}
+        - {x: 9, y: 117}
+        - {x: 11, y: 116}
+        - {x: 14, y: 113}
+        - {x: 109, y: -37}
+        - {x: 111, y: -41}
+        - {x: 113, y: -54}
+        - {x: 113, y: -60}
+        - {x: 102, y: -102}
+        - {x: 101, y: -104}
+        - {x: 100, y: -105}
+        - {x: 96, y: -107}
+        - {x: 92, y: -108}
+        - {x: 64, y: -114}
+        - {x: 33, y: -115}
+        - {x: -52, y: -117}
+        - {x: -80, y: -117}
+        - {x: -91, y: -115}
+        - {x: -92, y: -114}
+        - {x: -113, y: -80}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfe7e935a0a94d44bb2c49ca3b4a1c5e
+      internalID: -52126799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses02
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 980
+        width: 235
+        height: 230
+      alignment: 9
+      pivot: {x: 0.53404254, y: 0.013043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -115.5, y: -47}
+        - {x: -114.5, y: -36}
+        - {x: -75.5, y: 79}
+        - {x: -62.5, y: 103}
+        - {x: -60.5, y: 106}
+        - {x: -59.5, y: 107}
+        - {x: 8.5, y: 113}
+        - {x: 15.5, y: 113}
+        - {x: 17.5, y: 112}
+        - {x: 20.5, y: 109}
+        - {x: 113.5, y: -31}
+        - {x: 115.5, y: -44}
+        - {x: 115.5, y: -50}
+        - {x: 107.5, y: -88}
+        - {x: 106.5, y: -91}
+        - {x: 104.5, y: -93}
+        - {x: 75.5, y: -111}
+        - {x: 73.5, y: -112}
+        - {x: 64.5, y: -113}
+        - {x: -83.5, y: -113}
+        - {x: -90.5, y: -112}
+        - {x: -91.5, y: -111}
+        - {x: -108.5, y: -79}
+        - {x: -115.5, y: -59}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01769e22633ca9a4cb8f6468911480ab
+      internalID: 431109875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses03
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 979
+        width: 229
+        height: 237
+      alignment: 9
+      pivot: {x: 0.48689955, y: 0.016877636}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -112.5, y: -75.5}
+        - {x: -111.5, y: -61.5}
+        - {x: -101.5, y: 64.5}
+        - {x: -98.5, y: 84.5}
+        - {x: -97.5, y: 86.5}
+        - {x: -96.5, y: 87.5}
+        - {x: -47.5, y: 110.5}
+        - {x: 65.5, y: 116.5}
+        - {x: 78.5, y: 116.5}
+        - {x: 80.5, y: 115.5}
+        - {x: 90.5, y: 109.5}
+        - {x: 112.5, y: 80.5}
+        - {x: 112.5, y: 72.5}
+        - {x: 94.5, y: -113.5}
+        - {x: 93.5, y: -114.5}
+        - {x: 90.5, y: -115.5}
+        - {x: -56.5, y: -116.5}
+        - {x: -78.5, y: -116.5}
+        - {x: -88.5, y: -114.5}
+        - {x: -89.5, y: -113.5}
+        - {x: -112.5, y: -82.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e5760b782e65a4b90fba6ac28bcba1
+      internalID: 934405051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses04
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 686
+        width: 259
+        height: 222
+      alignment: 9
+      pivot: {x: 0.47297296, y: 0.018018018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -127.5, y: -48}
+        - {x: -125.5, y: -40}
+        - {x: -97.5, y: 59}
+        - {x: -91.5, y: 74}
+        - {x: -83.5, y: 88}
+        - {x: -73.5, y: 102}
+        - {x: -69.5, y: 106}
+        - {x: -6.5, y: 109}
+        - {x: -2.5, y: 109}
+        - {x: 1.5, y: 107}
+        - {x: 120.5, y: -12}
+        - {x: 125.5, y: -18}
+        - {x: 127.5, y: -28}
+        - {x: 127.5, y: -35}
+        - {x: 118.5, y: -69}
+        - {x: 117.5, y: -72}
+        - {x: 91.5, y: -107}
+        - {x: 88.5, y: -108}
+        - {x: 62.5, y: -109}
+        - {x: 43.5, y: -109}
+        - {x: -115.5, y: -108}
+        - {x: -118.5, y: -107}
+        - {x: -119.5, y: -106}
+        - {x: -127.5, y: -57}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1fed9c1fcffcc748840ca143201f12a
+      internalID: -2072305801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses05
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 687
+        width: 213
+        height: 225
+      alignment: 9
+      pivot: {x: 0.46713614, y: 0.013333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -104.5, y: 80.5}
+        - {x: -75.5, y: 109.5}
+        - {x: -72.5, y: 110.5}
+        - {x: -67.5, y: 110.5}
+        - {x: -50.5, y: 107.5}
+        - {x: -47.5, y: 106.5}
+        - {x: -21.5, y: 94.5}
+        - {x: -17.5, y: 92.5}
+        - {x: 73.5, y: 45.5}
+        - {x: 75.5, y: 43.5}
+        - {x: 103.5, y: -58.5}
+        - {x: 104.5, y: -68.5}
+        - {x: 104.5, y: -75.5}
+        - {x: 94.5, y: -108.5}
+        - {x: 93.5, y: -109.5}
+        - {x: 89.5, y: -110.5}
+        - {x: -89.5, y: -110.5}
+        - {x: -92.5, y: -109.5}
+        - {x: -93.5, y: -108.5}
+        - {x: -96.5, y: -80.5}
+        - {x: -104.5, y: 76.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e3d4caeafaf564987211895df3ea8d
+      internalID: -785958175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses06
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 685
+        width: 222
+        height: 201
+      alignment: 9
+      pivot: {x: 0.5923423, y: 0.019900497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -109, y: -86.5}
+        - {x: -107, y: -78.5}
+        - {x: -77, y: 17.5}
+        - {x: -65, y: 54.5}
+        - {x: -64, y: 56.5}
+        - {x: -54, y: 72.5}
+        - {x: -51, y: 76.5}
+        - {x: -43, y: 86.5}
+        - {x: -31, y: 95.5}
+        - {x: -27, y: 97.5}
+        - {x: 13, y: 98.5}
+        - {x: 18, y: 98.5}
+        - {x: 57, y: 76.5}
+        - {x: 61, y: 72.5}
+        - {x: 62, y: 69.5}
+        - {x: 98, y: -41.5}
+        - {x: 109, y: -76.5}
+        - {x: 109, y: -82.5}
+        - {x: 103, y: -94.5}
+        - {x: 101, y: -95.5}
+        - {x: 91, y: -96.5}
+        - {x: 40, y: -97.5}
+        - {x: -16, y: -98.5}
+        - {x: -70, y: -98.5}
+        - {x: -100, y: -97.5}
+        - {x: -105, y: -96.5}
+        - {x: -108, y: -95.5}
+        - {x: -109, y: -94.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e1cab4f673ec44db7f30938890f2ff
+      internalID: 1443019089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses07
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 686
+        width: 270
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5277778, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -133, y: -55}
+        - {x: -131, y: -51}
+        - {x: -129, y: -48}
+        - {x: -36, y: 45}
+        - {x: -23, y: 53}
+        - {x: -21, y: 54}
+        - {x: 3, y: 65}
+        - {x: 17, y: 70}
+        - {x: 22, y: 70}
+        - {x: 24, y: 69}
+        - {x: 46, y: 55}
+        - {x: 66, y: 33}
+        - {x: 124, y: -31}
+        - {x: 133, y: -45}
+        - {x: 133, y: -50}
+        - {x: 126, y: -66}
+        - {x: 125, y: -67}
+        - {x: 122, y: -68}
+        - {x: 113, y: -69}
+        - {x: 84, y: -70}
+        - {x: -72, y: -70}
+        - {x: -103, y: -69}
+        - {x: -121, y: -68}
+        - {x: -127, y: -67}
+        - {x: -130, y: -66}
+        - {x: -132, y: -65}
+        - {x: -133, y: -58}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0ff19ba4b3e09c43bfbae83dda20044
+      internalID: -1545386552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses08
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 363
+        width: 206
+        height: 255
+      alignment: 9
+      pivot: {x: 0.54126215, y: 0.011764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -101, y: -120.5}
+        - {x: -97, y: -82.5}
+        - {x: -76, y: 74.5}
+        - {x: -64, y: 106.5}
+        - {x: -42, y: 120.5}
+        - {x: -15, y: 125.5}
+        - {x: -11, y: 125.5}
+        - {x: 15, y: 108.5}
+        - {x: 101, y: -78.5}
+        - {x: 101, y: -81.5}
+        - {x: 57, y: -123.5}
+        - {x: 55, y: -124.5}
+        - {x: 37, y: -125.5}
+        - {x: -94, y: -125.5}
+        - {x: -100, y: -124.5}
+        - {x: -101, y: -123.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ba3308e3faa954cb73811f467fb331
+      internalID: -604095480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses09
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 363
+        width: 230
+        height: 254
+      alignment: 9
+      pivot: {x: 0.51086956, y: 0.015748031}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -113, y: -120}
+        - {x: -108, y: -54}
+        - {x: -81, y: 76}
+        - {x: -68, y: 107}
+        - {x: -67, y: 108}
+        - {x: -45, y: 122}
+        - {x: -18, y: 125}
+        - {x: -13, y: 125}
+        - {x: 14, y: 106}
+        - {x: 113, y: -82}
+        - {x: 113, y: -85}
+        - {x: 69, y: -123}
+        - {x: 67, y: -124}
+        - {x: 30, y: -125}
+        - {x: -108, y: -125}
+        - {x: -112, y: -124}
+        - {x: -113, y: -123}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 832703b76e289e545a24231268017803
+      internalID: 1244386209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses10
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 363
+        width: 232
+        height: 251
+      alignment: 9
+      pivot: {x: 0.6012931, y: 0.011952192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -114, y: -101.5}
+        - {x: -97, y: -21.5}
+        - {x: -92, y: -5.5}
+        - {x: -66, y: 75.5}
+        - {x: -50, y: 108.5}
+        - {x: -25, y: 121.5}
+        - {x: 5, y: 123.5}
+        - {x: 8, y: 123.5}
+        - {x: 34, y: 101.5}
+        - {x: 114, y: -70.5}
+        - {x: 114, y: -74.5}
+        - {x: 58, y: -121.5}
+        - {x: 56, y: -122.5}
+        - {x: -2, y: -123.5}
+        - {x: -87, y: -123.5}
+        - {x: -96, y: -121.5}
+        - {x: -114, y: -111.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21a7c6aac717b046b6b6f62637cdb20
+      internalID: -986851733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses11
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 363
+        width: 227
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5660793, y: 0.011904762}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -111.5, y: -90}
+        - {x: -67.5, y: 76}
+        - {x: -54.5, y: 107}
+        - {x: -53.5, y: 108}
+        - {x: -31.5, y: 123}
+        - {x: -3.5, y: 124}
+        - {x: 1.5, y: 124}
+        - {x: 65.5, y: 117}
+        - {x: 73.5, y: 116}
+        - {x: 75.5, y: 115}
+        - {x: 90.5, y: 105}
+        - {x: 106.5, y: 89}
+        - {x: 107.5, y: 86}
+        - {x: 111.5, y: 73}
+        - {x: 111.5, y: 60}
+        - {x: 81.5, y: -122}
+        - {x: 78.5, y: -123}
+        - {x: 39.5, y: -124}
+        - {x: -83.5, y: -124}
+        - {x: -88.5, y: -123}
+        - {x: -89.5, y: -122}
+        - {x: -111.5, y: -93}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3853beef73480f944b7f39871f4085db
+      internalID: 1297167077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 64
+        width: 256
+        height: 229
+      alignment: 9
+      pivot: {x: 0.5019531, y: 0.01746725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -126, y: -83.5}
+        - {x: -117, y: -47.5}
+        - {x: -97, y: 29.5}
+        - {x: -89, y: 51.5}
+        - {x: -37, y: 100.5}
+        - {x: -10, y: 112.5}
+        - {x: -6, y: 112.5}
+        - {x: 23, y: 107.5}
+        - {x: 126, y: 29.5}
+        - {x: 126, y: 25.5}
+        - {x: 83, y: -109.5}
+        - {x: 80, y: -110.5}
+        - {x: -43, y: -112.5}
+        - {x: -111, y: -112.5}
+        - {x: -119, y: -111.5}
+        - {x: -123, y: -110.5}
+        - {x: -124, y: -109.5}
+        - {x: -126, y: -87.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f3e762b568290a43b95d3b22d11d9c0
+      internalID: -1744921289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses13
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 64
+        width: 211
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5521327, y: 0.016666668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -103.5, y: -76}
+        - {x: -94.5, y: 70}
+        - {x: -77.5, y: 100}
+        - {x: -53.5, y: 117}
+        - {x: -21.5, y: 118}
+        - {x: -16.5, y: 118}
+        - {x: 19.5, y: 102}
+        - {x: 58.5, y: 83}
+        - {x: 72.5, y: 64}
+        - {x: 79.5, y: 44}
+        - {x: 103.5, y: -112}
+        - {x: 103.5, y: -115}
+        - {x: 102.5, y: -116}
+        - {x: 58.5, y: -117}
+        - {x: -12.5, y: -118}
+        - {x: -73.5, y: -118}
+        - {x: -84.5, y: -117}
+        - {x: -89.5, y: -116}
+        - {x: -91.5, y: -115}
+        - {x: -101.5, y: -89}
+        - {x: -102.5, y: -86}
+        - {x: -103.5, y: -81}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b98b0fffff0794aa72641a7a245cd3
+      internalID: -1304561046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses14
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 63
+        width: 234
+        height: 197
+      alignment: 9
+      pivot: {x: 0.60897434, y: 0.015228426}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -115, y: -79.5}
+        - {x: -111, y: -72.5}
+        - {x: -16, y: 87.5}
+        - {x: 8, y: 96.5}
+        - {x: 12, y: 96.5}
+        - {x: 41, y: 95.5}
+        - {x: 66, y: 67.5}
+        - {x: 115, y: -92.5}
+        - {x: 115, y: -96.5}
+        - {x: 95, y: -96.5}
+        - {x: -79, y: -95.5}
+        - {x: -95, y: -93.5}
+        - {x: -101, y: -92.5}
+        - {x: -104, y: -91.5}
+        - {x: -106, y: -90.5}
+        - {x: -112, y: -86.5}
+        - {x: -115, y: -83.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bba40dacf04257345a3fdf3f43c9cc20
+      internalID: 1760571173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bosses15
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 63
+        width: 269
+        height: 197
+      alignment: 9
+      pivot: {x: 0.5297398, y: 0.020304568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -132.5, y: -77.5}
+        - {x: -127.5, y: -65.5}
+        - {x: -74.5, y: 43.5}
+        - {x: -53.5, y: 59.5}
+        - {x: -1.5, y: 90.5}
+        - {x: 12.5, y: 96.5}
+        - {x: 19.5, y: 96.5}
+        - {x: 56.5, y: 89.5}
+        - {x: 66.5, y: 86.5}
+        - {x: 82.5, y: 81.5}
+        - {x: 85.5, y: 77.5}
+        - {x: 99.5, y: 50.5}
+        - {x: 132.5, y: -76.5}
+        - {x: 132.5, y: -80.5}
+        - {x: 128.5, y: -94.5}
+        - {x: 126.5, y: -95.5}
+        - {x: -60.5, y: -96.5}
+        - {x: -71.5, y: -96.5}
+        - {x: -105.5, y: -94.5}
+        - {x: -109.5, y: -93.5}
+        - {x: -112.5, y: -92.5}
+        - {x: -131.5, y: -81.5}
+        - {x: -132.5, y: -80.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee3b7a0fd000784f924ec36ef1bbb37
+      internalID: 994784733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Bosses00: 1239588063
+      Bosses01: -52126799
+      Bosses02: 431109875
+      Bosses03: 934405051
+      Bosses04: -2072305801
+      Bosses05: -785958175
+      Bosses06: 1443019089
+      Bosses07: -1545386552
+      Bosses08: -604095480
+      Bosses09: 1244386209
+      Bosses10: -986851733
+      Bosses11: 1297167077
+      Bosses12: -1744921289
+      Bosses13: -1304561046
+      Bosses14: 1760571173
+      Bosses15: 994784733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

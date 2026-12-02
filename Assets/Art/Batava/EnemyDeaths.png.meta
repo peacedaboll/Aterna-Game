@@ -1,0 +1,542 @@
+fileFormatVersion: 2
+guid: 60ee1e1d603b672488fb6702559559c8
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyDeaths00
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 502
+        width: 355
+        height: 290
+      alignment: 9
+      pivot: {x: 0.5112676, y: 0.010344828}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -175.5, y: -72}
+        - {x: -165.5, y: -10}
+        - {x: -143.5, y: 51}
+        - {x: -118.5, y: 91}
+        - {x: -117.5, y: 92}
+        - {x: -50.5, y: 143}
+        - {x: -47.5, y: 143}
+        - {x: -44.5, y: 142}
+        - {x: 13.5, y: 109}
+        - {x: 99.5, y: 47}
+        - {x: 162.5, y: -25}
+        - {x: 165.5, y: -29}
+        - {x: 167.5, y: -33}
+        - {x: 175.5, y: -123}
+        - {x: 175.5, y: -129}
+        - {x: 173.5, y: -133}
+        - {x: 144.5, y: -137}
+        - {x: 47.5, y: -143}
+        - {x: -102.5, y: -143}
+        - {x: -129.5, y: -142}
+        - {x: -131.5, y: -141}
+        - {x: -134.5, y: -138}
+        - {x: -173.5, y: -93}
+        - {x: -174.5, y: -91}
+        - {x: -175.5, y: -88}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4df3e3caebee3941971ccba7c9abcfb
+      internalID: 1722021495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyDeaths01
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 501
+        width: 362
+        height: 258
+      alignment: 9
+      pivot: {x: 0.5096685, y: 0.015503876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -179, y: -111}
+        - {x: -161, y: -31}
+        - {x: -143, y: 42}
+        - {x: -142, y: 44}
+        - {x: -114, y: 85}
+        - {x: -113, y: 86}
+        - {x: -69, y: 127}
+        - {x: -60, y: 127}
+        - {x: -41, y: 122}
+        - {x: 14, y: 106}
+        - {x: 20, y: 103}
+        - {x: 105, y: 36}
+        - {x: 106, y: 35}
+        - {x: 155, y: -43}
+        - {x: 156, y: -45}
+        - {x: 179, y: -110}
+        - {x: 179, y: -118}
+        - {x: 178, y: -119}
+        - {x: 154, y: -123}
+        - {x: 68, y: -127}
+        - {x: 59, y: -127}
+        - {x: -149, y: -124}
+        - {x: -174, y: -122}
+        - {x: -177, y: -121}
+        - {x: -179, y: -119}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ae82f8fd0c0df41a7e16aebf31421d
+      internalID: -567455700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyDeaths02
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 501
+        width: 367
+        height: 173
+      alignment: 9
+      pivot: {x: 0.5163488, y: 0.01734104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -181.5, y: -61.5}
+        - {x: -154.5, y: 47.5}
+        - {x: -149.5, y: 52.5}
+        - {x: -144.5, y: 56.5}
+        - {x: -116.5, y: 75.5}
+        - {x: -112.5, y: 77.5}
+        - {x: -107.5, y: 79.5}
+        - {x: -93.5, y: 83.5}
+        - {x: -86.5, y: 84.5}
+        - {x: -76.5, y: 84.5}
+        - {x: -9.5, y: 80.5}
+        - {x: 4.5, y: 77.5}
+        - {x: 9.5, y: 75.5}
+        - {x: 19.5, y: 70.5}
+        - {x: 92.5, y: 25.5}
+        - {x: 117.5, y: 5.5}
+        - {x: 123.5, y: -0.5}
+        - {x: 153.5, y: -36.5}
+        - {x: 181.5, y: -72.5}
+        - {x: 181.5, y: -75.5}
+        - {x: 180.5, y: -76.5}
+        - {x: 157.5, y: -81.5}
+        - {x: 23.5, y: -84.5}
+        - {x: 10.5, y: -84.5}
+        - {x: -123.5, y: -81.5}
+        - {x: -160.5, y: -78.5}
+        - {x: -180.5, y: -68.5}
+        - {x: -181.5, y: -66.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c76f84b5de275f41bd2291000ad46e1
+      internalID: -1230651448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyDeaths03
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 500
+        width: 388
+        height: 114
+      alignment: 9
+      pivot: {x: 0.50386596, y: 0.03508772}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -192, y: -42}
+        - {x: -162, y: -1}
+        - {x: -157, y: 4}
+        - {x: -152, y: 8}
+        - {x: -143, y: 15}
+        - {x: -114, y: 36}
+        - {x: -111, y: 38}
+        - {x: -107, y: 40}
+        - {x: -94, y: 46}
+        - {x: -88, y: 48}
+        - {x: -80, y: 50}
+        - {x: -15, y: 55}
+        - {x: -12, y: 55}
+        - {x: 1, y: 54}
+        - {x: 6, y: 53}
+        - {x: 85, y: 34}
+        - {x: 153, y: -3}
+        - {x: 156, y: -5}
+        - {x: 157, y: -6}
+        - {x: 170, y: -20}
+        - {x: 192, y: -44}
+        - {x: 192, y: -48}
+        - {x: 191, y: -49}
+        - {x: 162, y: -52}
+        - {x: 149, y: -53}
+        - {x: 5, y: -55}
+        - {x: -1, y: -55}
+        - {x: -154, y: -54}
+        - {x: -191, y: -47}
+        - {x: -192, y: -46}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c9fab2499333a1488beaaba8928acd1
+      internalID: 578779753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyDeaths04
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 53
+        width: 296
+        height: 360
+      alignment: 9
+      pivot: {x: 0.4679054, y: 0.011111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -146, y: -47}
+        - {x: -118, y: 143}
+        - {x: -117, y: 147}
+        - {x: -116, y: 150}
+        - {x: -113, y: 155}
+        - {x: -111, y: 158}
+        - {x: -106, y: 163}
+        - {x: -76, y: 178}
+        - {x: -56, y: 178}
+        - {x: 80, y: 155}
+        - {x: 85, y: 154}
+        - {x: 88, y: 153}
+        - {x: 99, y: 142}
+        - {x: 144, y: -48}
+        - {x: 146, y: -60}
+        - {x: 146, y: -69}
+        - {x: 144, y: -73}
+        - {x: 139, y: -81}
+        - {x: 137, y: -84}
+        - {x: 62, y: -166}
+        - {x: 60, y: -168}
+        - {x: 56, y: -169}
+        - {x: -40, y: -177}
+        - {x: -61, y: -178}
+        - {x: -68, y: -178}
+        - {x: -116, y: -177}
+        - {x: -129, y: -176}
+        - {x: -135, y: -175}
+        - {x: -137, y: -174}
+        - {x: -138, y: -173}
+        - {x: -146, y: -61}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac168c1228872a4583c0deaaf8d914b
+      internalID: 1537469324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyDeaths05
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 55
+        width: 377
+        height: 324
+      alignment: 9
+      pivot: {x: 0.5026525, y: 0.012345667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -186.5, y: -140}
+        - {x: -185.5, y: -137}
+        - {x: -65.5, y: 148}
+        - {x: -64.5, y: 150}
+        - {x: -60.5, y: 157}
+        - {x: -57.5, y: 160}
+        - {x: -48.5, y: 160}
+        - {x: -35.5, y: 155}
+        - {x: 31.5, y: 122}
+        - {x: 41.5, y: 117}
+        - {x: 103.5, y: 66}
+        - {x: 110.5, y: 59}
+        - {x: 112.5, y: 56}
+        - {x: 113.5, y: 54}
+        - {x: 182.5, y: -88}
+        - {x: 184.5, y: -93}
+        - {x: 186.5, y: -102}
+        - {x: 186.5, y: -110}
+        - {x: 185.5, y: -113}
+        - {x: 172.5, y: -127}
+        - {x: 170.5, y: -128}
+        - {x: 7.5, y: -151}
+        - {x: -3.5, y: -152}
+        - {x: -94.5, y: -159}
+        - {x: -113.5, y: -160}
+        - {x: -133.5, y: -160}
+        - {x: -158.5, y: -159}
+        - {x: -165.5, y: -158}
+        - {x: -178.5, y: -153}
+        - {x: -182.5, y: -151}
+        - {x: -185.5, y: -148}
+        - {x: -186.5, y: -146}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e3242bb4450d64c8015b105d42c4ce
+      internalID: 680165450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyDeaths06
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 67
+        width: 413
+        height: 242
+      alignment: 9
+      pivot: {x: 0.50484264, y: -0.037190083}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -204.5, y: -90}
+        - {x: -201.5, y: -81}
+        - {x: -199.5, y: -77}
+        - {x: -195.5, y: -71}
+        - {x: -76.5, y: 71}
+        - {x: -42.5, y: 105}
+        - {x: -18.5, y: 114}
+        - {x: -4.5, y: 118}
+        - {x: 0.5, y: 119}
+        - {x: 16.5, y: 119}
+        - {x: 68.5, y: 96}
+        - {x: 77.5, y: 88}
+        - {x: 82.5, y: 83}
+        - {x: 187.5, y: -65}
+        - {x: 190.5, y: -70}
+        - {x: 193.5, y: -76}
+        - {x: 201.5, y: -94}
+        - {x: 204.5, y: -102}
+        - {x: 204.5, y: -110}
+        - {x: 201.5, y: -113}
+        - {x: 199.5, y: -114}
+        - {x: 189.5, y: -116}
+        - {x: 176.5, y: -117}
+        - {x: -127.5, y: -119}
+        - {x: -166.5, y: -119}
+        - {x: -172.5, y: -118}
+        - {x: -177.5, y: -117}
+        - {x: -199.5, y: -106}
+        - {x: -203.5, y: -102}
+        - {x: -204.5, y: -100}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 629c1983e8c3e6a4db6d02188283dbc5
+      internalID: -242241263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyDeaths07
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 69
+        width: 422
+        height: 183
+      alignment: 9
+      pivot: {x: 0.49881518, y: -0.08743169}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -209, y: -76.5}
+        - {x: -208, y: -71.5}
+        - {x: -207, y: -67.5}
+        - {x: -206, y: -64.5}
+        - {x: -201, y: -53.5}
+        - {x: -195, y: -40.5}
+        - {x: -192, y: -34.5}
+        - {x: -190, y: -31.5}
+        - {x: -185, y: -26.5}
+        - {x: -105, y: 41.5}
+        - {x: -99, y: 46.5}
+        - {x: -96, y: 48.5}
+        - {x: -86, y: 54.5}
+        - {x: -43, y: 75.5}
+        - {x: -34, y: 78.5}
+        - {x: -15, y: 81.5}
+        - {x: 44, y: 89.5}
+        - {x: 51, y: 89.5}
+        - {x: 66, y: 87.5}
+        - {x: 103, y: 80.5}
+        - {x: 106, y: 79.5}
+        - {x: 108, y: 78.5}
+        - {x: 142, y: 42.5}
+        - {x: 144, y: 39.5}
+        - {x: 199, y: -48.5}
+        - {x: 200, y: -50.5}
+        - {x: 203, y: -57.5}
+        - {x: 209, y: -74.5}
+        - {x: 209, y: -81.5}
+        - {x: 208, y: -83.5}
+        - {x: 207, y: -84.5}
+        - {x: 204, y: -85.5}
+        - {x: 196, y: -86.5}
+        - {x: -40, y: -89.5}
+        - {x: -63, y: -89.5}
+        - {x: -207, y: -84.5}
+        - {x: -208, y: -83.5}
+        - {x: -209, y: -81.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b15449333a03c8048aedd9d71d235442
+      internalID: -1690071227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      EnemyDeaths00: 1722021495
+      EnemyDeaths01: -567455700
+      EnemyDeaths02: -1230651448
+      EnemyDeaths03: 578779753
+      EnemyDeaths04: 1537469324
+      EnemyDeaths05: 680165450
+      EnemyDeaths06: -242241263
+      EnemyDeaths07: -1690071227
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: bd96df0b70a4ec3409beab4397a877da
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 76.9849
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MorGrath_IdleIn
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 460
+        width: 430
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5753489, y: 0.014712904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -213, y: -97}
+        - {x: -212, y: -94}
+        - {x: -103, y: 138}
+        - {x: -102, y: 140}
+        - {x: -100, y: 143}
+        - {x: -95, y: 148}
+        - {x: -16, y: 196}
+        - {x: 21, y: 203}
+        - {x: 81, y: 207}
+        - {x: 85, y: 207}
+        - {x: 124, y: 181}
+        - {x: 146, y: 166}
+        - {x: 150, y: 162}
+        - {x: 152, y: 159}
+        - {x: 154, y: 155}
+        - {x: 157, y: 148}
+        - {x: 205, y: -36}
+        - {x: 213, y: -69}
+        - {x: 213, y: -79}
+        - {x: 205, y: -128}
+        - {x: 168, y: -204}
+        - {x: 167, y: -205}
+        - {x: 154, y: -206}
+        - {x: 123, y: -207}
+        - {x: -57, y: -207}
+        - {x: -101, y: -206}
+        - {x: -124, y: -204}
+        - {x: -183, y: -162}
+        - {x: -189, y: -156}
+        - {x: -192, y: -152}
+        - {x: -209, y: -120}
+        - {x: -212, y: -114}
+        - {x: -213, y: -111}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f8c4ce6d8c83243a31a3088b41e538
+      internalID: -860456043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_IdleOut
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 461
+        width: 371
+        height: 417
+      alignment: 9
+      pivot: {x: 0.5708895, y: 0.012350106}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -183.5, y: -62.5}
+        - {x: -182.5, y: -59.5}
+        - {x: -104.5, y: 128.5}
+        - {x: -102.5, y: 132.5}
+        - {x: -100.5, y: 135.5}
+        - {x: -99.5, y: 136.5}
+        - {x: -94.5, y: 140.5}
+        - {x: -5.5, y: 197.5}
+        - {x: 16.5, y: 200.5}
+        - {x: 74.5, y: 206.5}
+        - {x: 78.5, y: 206.5}
+        - {x: 142.5, y: 170.5}
+        - {x: 148.5, y: 164.5}
+        - {x: 154.5, y: 152.5}
+        - {x: 183.5, y: -56.5}
+        - {x: 183.5, y: -63.5}
+        - {x: 172.5, y: -203.5}
+        - {x: 157.5, y: -204.5}
+        - {x: 93.5, y: -206.5}
+        - {x: 85.5, y: -206.5}
+        - {x: -67.5, y: -205.5}
+        - {x: -111.5, y: -204.5}
+        - {x: -135.5, y: -203.5}
+        - {x: -169.5, y: -118.5}
+        - {x: -183.5, y: -76.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecde8084270292e43aad5cb5855bf5c3
+      internalID: -632071309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_SlamWindup
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 460
+        width: 400
+        height: 412
+      alignment: 9
+      pivot: {x: 0.5895001, y: 0.014927169}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -198, y: -196}
+        - {x: -166, y: 157}
+        - {x: -165, y: 159}
+        - {x: -155, y: 174}
+        - {x: -149, y: 180}
+        - {x: -128, y: 199}
+        - {x: -125, y: 201}
+        - {x: -115, y: 203}
+        - {x: 96, y: 204}
+        - {x: 100, y: 204}
+        - {x: 124, y: 200}
+        - {x: 170, y: 186}
+        - {x: 197, y: 136}
+        - {x: 198, y: -28}
+        - {x: 198, y: -57}
+        - {x: 188, y: -200}
+        - {x: 187, y: -201}
+        - {x: 174, y: -202}
+        - {x: 106, y: -204}
+        - {x: -122, y: -204}
+        - {x: -170, y: -203}
+        - {x: -198, y: -201}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 751bfae8d6b666940922365eb0e5a27f
+      internalID: 142974157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_SlamImpact
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 461
+        width: 433
+        height: 387
+      alignment: 9
+      pivot: {x: 0.60600466, y: 0.013307477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -214.5, y: -160.5}
+        - {x: -154.5, y: 71.5}
+        - {x: -152.5, y: 77.5}
+        - {x: -147.5, y: 87.5}
+        - {x: -80.5, y: 161.5}
+        - {x: -3.5, y: 191.5}
+        - {x: 0.5, y: 191.5}
+        - {x: 40.5, y: 180.5}
+        - {x: 76.5, y: 161.5}
+        - {x: 82.5, y: 155.5}
+        - {x: 172.5, y: 49.5}
+        - {x: 190.5, y: 27.5}
+        - {x: 192.5, y: 24.5}
+        - {x: 197.5, y: -7.5}
+        - {x: 214.5, y: -181.5}
+        - {x: 214.5, y: -185.5}
+        - {x: 140.5, y: -189.5}
+        - {x: -41.5, y: -191.5}
+        - {x: -171.5, y: -191.5}
+        - {x: -193.5, y: -190.5}
+        - {x: -199.5, y: -189.5}
+        - {x: -203.5, y: -187.5}
+        - {x: -204.5, y: -186.5}
+        - {x: -213.5, y: -170.5}
+        - {x: -214.5, y: -167.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c910821221227a84cafa405f29677797
+      internalID: -1126223280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_CastWindup
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 21
+        width: 363
+        height: 410
+      alignment: 9
+      pivot: {x: 0.5796144, y: 0.0029268311}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -179.5, y: -196}
+        - {x: -170.5, y: 50}
+        - {x: -162.5, y: 68}
+        - {x: -137.5, y: 95}
+        - {x: -59.5, y: 159}
+        - {x: -15.5, y: 181}
+        - {x: 28.5, y: 201}
+        - {x: 51.5, y: 203}
+        - {x: 54.5, y: 203}
+        - {x: 119.5, y: 202}
+        - {x: 154.5, y: 164}
+        - {x: 172.5, y: 144}
+        - {x: 175.5, y: 140}
+        - {x: 177.5, y: 136}
+        - {x: 179.5, y: 131}
+        - {x: 179.5, y: 123}
+        - {x: 172.5, y: -200}
+        - {x: 161.5, y: -201}
+        - {x: 99.5, y: -203}
+        - {x: -112.5, y: -203}
+        - {x: -154.5, y: -202}
+        - {x: -179.5, y: -200}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25f29dfc44b790c4ebb7b53b5d8dd52d
+      internalID: -2093376803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_CastRelease
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 21
+        width: 436
+        height: 407
+      alignment: 9
+      pivot: {x: 0.609633, y: 0.0029484048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -216, y: 40.5}
+        - {x: -215, y: 43.5}
+        - {x: -213, y: 47.5}
+        - {x: -193, y: 74.5}
+        - {x: -187, y: 80.5}
+        - {x: -184, y: 82.5}
+        - {x: -25, y: 168.5}
+        - {x: 34, y: 198.5}
+        - {x: 57, y: 199.5}
+        - {x: 118, y: 201.5}
+        - {x: 123, y: 201.5}
+        - {x: 181, y: 156.5}
+        - {x: 183, y: 153.5}
+        - {x: 187, y: 145.5}
+        - {x: 190, y: 136.5}
+        - {x: 214, y: 5.5}
+        - {x: 216, y: -194.5}
+        - {x: 216, y: -199.5}
+        - {x: 167, y: -201.5}
+        - {x: -81, y: -201.5}
+        - {x: -126, y: -200.5}
+        - {x: -147, y: -199.5}
+        - {x: -152, y: -198.5}
+        - {x: -214, y: -7.5}
+        - {x: -216, y: 31.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c25991b21134e940a163c45a4c80af6
+      internalID: 278619163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_RoarWindup
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 21
+        width: 393
+        height: 398
+      alignment: 9
+      pivot: {x: 0.61017823, y: 0.0030150772}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -194.5, y: -21}
+        - {x: -192.5, y: 4}
+        - {x: -190.5, y: 8}
+        - {x: -188.5, y: 11}
+        - {x: -61.5, y: 177}
+        - {x: -45.5, y: 191}
+        - {x: -39.5, y: 195}
+        - {x: -35.5, y: 197}
+        - {x: -31.5, y: 197}
+        - {x: -1.5, y: 196}
+        - {x: 64.5, y: 191}
+        - {x: 132.5, y: 183}
+        - {x: 175.5, y: 124}
+        - {x: 177.5, y: 121}
+        - {x: 180.5, y: 115}
+        - {x: 181.5, y: 112}
+        - {x: 182.5, y: 108}
+        - {x: 194.5, y: -3}
+        - {x: 194.5, y: -13}
+        - {x: 181.5, y: -194}
+        - {x: 169.5, y: -195}
+        - {x: 131.5, y: -197}
+        - {x: -106.5, y: -197}
+        - {x: -149.5, y: -196}
+        - {x: -171.5, y: -194}
+        - {x: -194.5, y: -29}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8a0fa78f57b2a48ab851f5686e6686
+      internalID: 175317018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_RoarPeak
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 21
+        width: 431
+        height: 421
+      alignment: 9
+      pivot: {x: 0.59489566, y: 0.0028503581}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -213.5, y: 118.5}
+        - {x: -210.5, y: 126.5}
+        - {x: -208.5, y: 130.5}
+        - {x: -205.5, y: 134.5}
+        - {x: -186.5, y: 155.5}
+        - {x: -181.5, y: 160.5}
+        - {x: -168.5, y: 167.5}
+        - {x: -166.5, y: 168.5}
+        - {x: -37.5, y: 200.5}
+        - {x: 33.5, y: 208.5}
+        - {x: 37.5, y: 208.5}
+        - {x: 119.5, y: 197.5}
+        - {x: 181.5, y: 146.5}
+        - {x: 199.5, y: 131.5}
+        - {x: 209.5, y: 121.5}
+        - {x: 211.5, y: 118.5}
+        - {x: 212.5, y: 114.5}
+        - {x: 213.5, y: 109.5}
+        - {x: 213.5, y: 102.5}
+        - {x: 179.5, y: -205.5}
+        - {x: 166.5, y: -206.5}
+        - {x: 122.5, y: -208.5}
+        - {x: -128.5, y: -208.5}
+        - {x: -175.5, y: -207.5}
+        - {x: -201.5, y: -205.5}
+        - {x: -213.5, y: 110.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd93bc3610fa28c408b0bb21692fa1ad
+      internalID: 2146962520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MorGrath_CastRelease: 278619163
+      MorGrath_CastWindup: -2093376803
+      MorGrath_IdleIn: -860456043
+      MorGrath_IdleOut: -632071309
+      MorGrath_RoarPeak: 2146962520
+      MorGrath_RoarWindup: 175317018
+      MorGrath_SlamImpact: -1126223280
+      MorGrath_SlamWindup: 142974157
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

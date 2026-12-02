@@ -1,0 +1,835 @@
+fileFormatVersion: 2
+guid: d588bffc4c8a2f543a71649b7d4d3d6d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RootCantorV200
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 960
+        width: 280
+        height: 288
+      alignment: 9
+      pivot: {x: 0.49821427, y: 0.010416667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138, y: -136}
+        - {x: -134, y: -110}
+        - {x: -104, y: 28}
+        - {x: -103, y: 31}
+        - {x: -95, y: 48}
+        - {x: -66, y: 106}
+        - {x: -49, y: 130}
+        - {x: -12, y: 142}
+        - {x: -9, y: 142}
+        - {x: 89, y: 133}
+        - {x: 91, y: 132}
+        - {x: 118, y: 118}
+        - {x: 121, y: 115}
+        - {x: 127, y: 105}
+        - {x: 138, y: -137}
+        - {x: 138, y: -140}
+        - {x: 12, y: -142}
+        - {x: -69, y: -142}
+        - {x: -138, y: -141}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0eebd39008ad0e46968ad52d7355741
+      internalID: 197002458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV201
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 960
+        width: 281
+        height: 287
+      alignment: 9
+      pivot: {x: 0.49644127, y: 0.010452962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138.5, y: -135.5}
+        - {x: -133.5, y: -107.5}
+        - {x: -102.5, y: 29.5}
+        - {x: -101.5, y: 32.5}
+        - {x: -95.5, y: 47.5}
+        - {x: -65.5, y: 107.5}
+        - {x: -47.5, y: 130.5}
+        - {x: -13.5, y: 140.5}
+        - {x: 5.5, y: 141.5}
+        - {x: 9.5, y: 141.5}
+        - {x: 89.5, y: 133.5}
+        - {x: 91.5, y: 132.5}
+        - {x: 121.5, y: 116.5}
+        - {x: 122.5, y: 115.5}
+        - {x: 127.5, y: 105.5}
+        - {x: 138.5, y: -136.5}
+        - {x: 138.5, y: -139.5}
+        - {x: 105.5, y: -140.5}
+        - {x: 13.5, y: -141.5}
+        - {x: -128.5, y: -141.5}
+        - {x: -138.5, y: -139.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d9416f29bdcfb489843e0d8e16c27f
+      internalID: 520958702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV202
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 960
+        width: 280
+        height: 291
+      alignment: 9
+      pivot: {x: 0.49821427, y: 0.010309278}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138, y: -138.5}
+        - {x: -133, y: -111.5}
+        - {x: -100, y: 42.5}
+        - {x: -53, y: 131.5}
+        - {x: -52, y: 132.5}
+        - {x: -20, y: 143.5}
+        - {x: 3, y: 143.5}
+        - {x: 59, y: 142.5}
+        - {x: 81, y: 141.5}
+        - {x: 111, y: 127.5}
+        - {x: 113, y: 126.5}
+        - {x: 115, y: 124.5}
+        - {x: 120, y: 117.5}
+        - {x: 121, y: 115.5}
+        - {x: 138, y: -137.5}
+        - {x: 138, y: -141.5}
+        - {x: 90, y: -142.5}
+        - {x: 18, y: -143.5}
+        - {x: -68, y: -143.5}
+        - {x: -127, y: -142.5}
+        - {x: -138, y: -141.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b802f19f0f7d647b0373ec9948e67f
+      internalID: -1720624705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV203
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 960
+        width: 281
+        height: 286
+      alignment: 9
+      pivot: {x: 0.49288255, y: 0.01048951}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138.5, y: -136}
+        - {x: -133.5, y: -107}
+        - {x: -101.5, y: 31}
+        - {x: -100.5, y: 34}
+        - {x: -95.5, y: 47}
+        - {x: -65.5, y: 107}
+        - {x: -47.5, y: 131}
+        - {x: -12.5, y: 141}
+        - {x: 8.5, y: 141}
+        - {x: 88.5, y: 134}
+        - {x: 121.5, y: 116}
+        - {x: 126.5, y: 106}
+        - {x: 138.5, y: -135}
+        - {x: 138.5, y: -139}
+        - {x: 15.5, y: -141}
+        - {x: -127.5, y: -141}
+        - {x: -138.5, y: -139}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8721db8e91361c2479f177e934260158
+      internalID: 914238737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV204
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 645
+        width: 293
+        height: 294
+      alignment: 9
+      pivot: {x: 0.5102389, y: 0.013605442}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -144.5, y: -135}
+        - {x: -117.5, y: -41}
+        - {x: -93.5, y: 42}
+        - {x: -63.5, y: 101}
+        - {x: -49.5, y: 126}
+        - {x: -11.5, y: 145}
+        - {x: -8.5, y: 145}
+        - {x: 65.5, y: 140}
+        - {x: 86.5, y: 136}
+        - {x: 114.5, y: 123}
+        - {x: 116.5, y: 122}
+        - {x: 119.5, y: 119}
+        - {x: 125.5, y: 110}
+        - {x: 144.5, y: -131}
+        - {x: 144.5, y: -136}
+        - {x: 143.5, y: -137}
+        - {x: 139.5, y: -138}
+        - {x: 70.5, y: -143}
+        - {x: 10.5, y: -145}
+        - {x: 7.5, y: -145}
+        - {x: -135.5, y: -141}
+        - {x: -143.5, y: -139}
+        - {x: -144.5, y: -138}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e965e0fcff2fb47af3579b759b9325
+      internalID: 1109406434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV205
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 649
+        width: 278
+        height: 289
+      alignment: 9
+      pivot: {x: 0.53417265, y: 0.010380623}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -137, y: -136.5}
+        - {x: -104, y: -31.5}
+        - {x: -75, y: 49.5}
+        - {x: -52, y: 99.5}
+        - {x: -37, y: 125.5}
+        - {x: 0, y: 142.5}
+        - {x: 23, y: 142.5}
+        - {x: 77, y: 137.5}
+        - {x: 96, y: 134.5}
+        - {x: 98, y: 133.5}
+        - {x: 130, y: 116.5}
+        - {x: 133, y: 113.5}
+        - {x: 137, y: 107.5}
+        - {x: 137, y: 99.5}
+        - {x: 129, y: -36.5}
+        - {x: 114, y: -82.5}
+        - {x: 108, y: -97.5}
+        - {x: 106, y: -101.5}
+        - {x: 72, y: -141.5}
+        - {x: 63, y: -142.5}
+        - {x: 1, y: -142.5}
+        - {x: -127, y: -141.5}
+        - {x: -137, y: -139.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efca1c3bd2558464993cd5d484415c21
+      internalID: 1923034646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV206
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 647
+        width: 301
+        height: 286
+      alignment: 9
+      pivot: {x: 0.49667773, y: 0.013986014}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -148.5, y: -134}
+        - {x: -145.5, y: -122}
+        - {x: -112.5, y: -26}
+        - {x: -57.5, y: 101}
+        - {x: -42.5, y: 126}
+        - {x: -3.5, y: 141}
+        - {x: -0.5, y: 141}
+        - {x: 73.5, y: 133}
+        - {x: 92.5, y: 127}
+        - {x: 96.5, y: 125}
+        - {x: 124.5, y: 110}
+        - {x: 127.5, y: 107}
+        - {x: 131.5, y: 101}
+        - {x: 132.5, y: 99}
+        - {x: 148.5, y: -105}
+        - {x: 148.5, y: -116}
+        - {x: 144.5, y: -124}
+        - {x: 143.5, y: -125}
+        - {x: 121.5, y: -134}
+        - {x: 23.5, y: -140}
+        - {x: -23.5, y: -141}
+        - {x: -26.5, y: -141}
+        - {x: -136.5, y: -138}
+        - {x: -148.5, y: -137}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3d6309e9d5338449db58cd098bafda
+      internalID: -1882081921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV207
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 646
+        width: 293
+        height: 283
+      alignment: 9
+      pivot: {x: 0.48976108, y: 0.010600707}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -144.5, y: -115.5}
+        - {x: -109.5, y: -22.5}
+        - {x: -79.5, y: 47.5}
+        - {x: -51.5, y: 102.5}
+        - {x: -37.5, y: 127.5}
+        - {x: -1.5, y: 139.5}
+        - {x: 1.5, y: 139.5}
+        - {x: 20.5, y: 138.5}
+        - {x: 71.5, y: 134.5}
+        - {x: 92.5, y: 129.5}
+        - {x: 124.5, y: 113.5}
+        - {x: 132.5, y: 105.5}
+        - {x: 134.5, y: 102.5}
+        - {x: 144.5, y: -133.5}
+        - {x: 144.5, y: -136.5}
+        - {x: 143.5, y: -137.5}
+        - {x: -50.5, y: -139.5}
+        - {x: -57.5, y: -139.5}
+        - {x: -70.5, y: -137.5}
+        - {x: -129.5, y: -124.5}
+        - {x: -144.5, y: -118.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54bab1175ac7ac64fb741f7a041109b4
+      internalID: 756271663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV208
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 332
+        width: 304
+        height: 277
+      alignment: 9
+      pivot: {x: 0.49506578, y: 0.014440433}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -150, y: -119.5}
+        - {x: -133, y: -72.5}
+        - {x: -115, y: -27.5}
+        - {x: -87, y: 38.5}
+        - {x: -79, y: 55.5}
+        - {x: -57, y: 98.5}
+        - {x: -38, y: 123.5}
+        - {x: 2, y: 136.5}
+        - {x: 6, y: 136.5}
+        - {x: 81, y: 114.5}
+        - {x: 104, y: 107.5}
+        - {x: 106, y: 106.5}
+        - {x: 138, y: 85.5}
+        - {x: 139, y: 84.5}
+        - {x: 140, y: 82.5}
+        - {x: 143, y: 74.5}
+        - {x: 150, y: -113.5}
+        - {x: 150, y: -117.5}
+        - {x: 106, y: -129.5}
+        - {x: 91, y: -133.5}
+        - {x: -44, y: -136.5}
+        - {x: -49, y: -136.5}
+        - {x: -150, y: -123.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bf8109e95647dd49a23ce361aed6e92
+      internalID: -1426132104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV209
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 334
+        width: 301
+        height: 288
+      alignment: 9
+      pivot: {x: 0.50332224, y: 0.013888889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -148.5, y: 2}
+        - {x: -143.5, y: 46}
+        - {x: -141.5, y: 50}
+        - {x: -65.5, y: 130}
+        - {x: -64.5, y: 131}
+        - {x: -27.5, y: 140}
+        - {x: -10.5, y: 142}
+        - {x: -7.5, y: 142}
+        - {x: 37.5, y: 139}
+        - {x: 48.5, y: 137}
+        - {x: 67.5, y: 133}
+        - {x: 96.5, y: 115}
+        - {x: 105.5, y: 108}
+        - {x: 106.5, y: 106}
+        - {x: 148.5, y: -128}
+        - {x: 148.5, y: -132}
+        - {x: -9.5, y: -142}
+        - {x: -14.5, y: -142}
+        - {x: -67.5, y: -141}
+        - {x: -145.5, y: -132}
+        - {x: -148.5, y: -9}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eed640468a88b414191d256511785cfb
+      internalID: 1314686298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV210
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 326
+        width: 309
+        height: 270
+      alignment: 9
+      pivot: {x: 0.48381877, y: 0.014814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -152.5, y: -113}
+        - {x: -151.5, y: -92}
+        - {x: -138.5, y: -9}
+        - {x: -137.5, y: -7}
+        - {x: -135.5, y: -4}
+        - {x: -128.5, y: 6}
+        - {x: -76.5, y: 72}
+        - {x: -43.5, y: 112}
+        - {x: -19.5, y: 127}
+        - {x: 14.5, y: 133}
+        - {x: 19.5, y: 133}
+        - {x: 41.5, y: 125}
+        - {x: 111.5, y: 76}
+        - {x: 115.5, y: 72}
+        - {x: 138.5, y: 43}
+        - {x: 140.5, y: 39}
+        - {x: 141.5, y: 36}
+        - {x: 152.5, y: -121}
+        - {x: 152.5, y: -125}
+        - {x: 143.5, y: -132}
+        - {x: 113.5, y: -133}
+        - {x: 105.5, y: -133}
+        - {x: 53.5, y: -132}
+        - {x: -74.5, y: -124}
+        - {x: -151.5, y: -117}
+        - {x: -152.5, y: -116}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db8887d4a9c08fa4aadf231d80af79cc
+      internalID: 2117288353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV211
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 335
+        width: 302
+        height: 269
+      alignment: 9
+      pivot: {x: 0.4884106, y: 0.0111524165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -149, y: -119.5}
+        - {x: -138, y: -76.5}
+        - {x: -122, y: -25.5}
+        - {x: -115, y: -11.5}
+        - {x: -72, y: 54.5}
+        - {x: -45, y: 95.5}
+        - {x: -19, y: 122.5}
+        - {x: 23, y: 132.5}
+        - {x: 26, y: 132.5}
+        - {x: 43, y: 127.5}
+        - {x: 90, y: 111.5}
+        - {x: 118, y: 100.5}
+        - {x: 121, y: 98.5}
+        - {x: 136, y: 83.5}
+        - {x: 144, y: 72.5}
+        - {x: 149, y: -117.5}
+        - {x: 149, y: -121.5}
+        - {x: 103, y: -128.5}
+        - {x: 76, y: -131.5}
+        - {x: -25, y: -132.5}
+        - {x: -72, y: -132.5}
+        - {x: -149, y: -123.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4760091292af41847907cb67de5a28c5
+      internalID: -1118700917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV212
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 12
+        width: 288
+        height: 292
+      alignment: 9
+      pivot: {x: 0.5399306, y: 0.01369863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -142, y: -125}
+        - {x: -130, y: -77}
+        - {x: -100, y: 35}
+        - {x: -87, y: 72}
+        - {x: -69, y: 113}
+        - {x: -42, y: 132}
+        - {x: -24, y: 140}
+        - {x: 28, y: 143}
+        - {x: 49, y: 144}
+        - {x: 55, y: 144}
+        - {x: 87, y: 139}
+        - {x: 94, y: 135}
+        - {x: 95, y: 134}
+        - {x: 111, y: 103}
+        - {x: 142, y: -65}
+        - {x: 142, y: -79}
+        - {x: 141, y: -94}
+        - {x: 120, y: -136}
+        - {x: 119, y: -137}
+        - {x: 108, y: -143}
+        - {x: 106, y: -144}
+        - {x: 98, y: -144}
+        - {x: -44, y: -142}
+        - {x: -134, y: -131}
+        - {x: -142, y: -129}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54e3b3d08a783204681f3f4203143287
+      internalID: -1969982009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV213
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 14
+        width: 309
+        height: 260
+      alignment: 9
+      pivot: {x: 0.49029127, y: 0.011538462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -152.5, y: -105}
+        - {x: -143.5, y: -73}
+        - {x: -96.5, y: 41}
+        - {x: -77.5, y: 69}
+        - {x: -75.5, y: 71}
+        - {x: -30.5, y: 109}
+        - {x: -5.5, y: 128}
+        - {x: -2.5, y: 128}
+        - {x: 55.5, y: 118}
+        - {x: 96.5, y: 94}
+        - {x: 101.5, y: 91}
+        - {x: 123.5, y: 75}
+        - {x: 124.5, y: 74}
+        - {x: 143.5, y: 36}
+        - {x: 144.5, y: 31}
+        - {x: 152.5, y: -111}
+        - {x: 152.5, y: -114}
+        - {x: 89.5, y: -125}
+        - {x: 59.5, y: -127}
+        - {x: -37.5, y: -128}
+        - {x: -52.5, y: -128}
+        - {x: -83.5, y: -126}
+        - {x: -149.5, y: -115}
+        - {x: -152.5, y: -108}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d4e7c22d354eee4a824980b1c9e4b69
+      internalID: -1627254106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV214
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 12
+        width: 312
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5016026, y: 0.013392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -154, y: -79}
+        - {x: -152, y: -62}
+        - {x: -151, y: -59}
+        - {x: -76, y: 62}
+        - {x: 31, y: 104}
+        - {x: 57, y: 110}
+        - {x: 60, y: 110}
+        - {x: 87, y: 96}
+        - {x: 101, y: 86}
+        - {x: 112, y: 73}
+        - {x: 140, y: 29}
+        - {x: 154, y: -97}
+        - {x: 154, y: -100}
+        - {x: 77, y: -107}
+        - {x: 50, y: -108}
+        - {x: -68, y: -110}
+        - {x: -80, y: -110}
+        - {x: -145, y: -98}
+        - {x: -147, y: -97}
+        - {x: -150, y: -95}
+        - {x: -153, y: -92}
+        - {x: -154, y: -90}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58db2961a3607684291929c793d312ef
+      internalID: 1745095408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootCantorV215
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 10
+        width: 314
+        height: 179
+      alignment: 9
+      pivot: {x: 0.49840763, y: 0.022346368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -155, y: -63.5}
+        - {x: -153, y: -51.5}
+        - {x: -152, y: -49.5}
+        - {x: -143, y: -35.5}
+        - {x: -141, y: -32.5}
+        - {x: -75, y: 54.5}
+        - {x: -64, y: 67.5}
+        - {x: 56, y: 87.5}
+        - {x: 60, y: 87.5}
+        - {x: 108, y: 67.5}
+        - {x: 139, y: -6.5}
+        - {x: 147, y: -32.5}
+        - {x: 155, y: -62.5}
+        - {x: 155, y: -65.5}
+        - {x: 139, y: -73.5}
+        - {x: 122, y: -80.5}
+        - {x: 97, y: -85.5}
+        - {x: 78, y: -86.5}
+        - {x: -62, y: -87.5}
+        - {x: -65, y: -87.5}
+        - {x: -121, y: -84.5}
+        - {x: -139, y: -76.5}
+        - {x: -141, y: -75.5}
+        - {x: -155, y: -67.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da5eb07027a13c48bb387f42192a899
+      internalID: 1199617619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      RootCantorV200: 197002458
+      RootCantorV201: 520958702
+      RootCantorV202: -1720624705
+      RootCantorV203: 914238737
+      RootCantorV204: 1109406434
+      RootCantorV205: 1923034646
+      RootCantorV206: -1882081921
+      RootCantorV207: 756271663
+      RootCantorV208: -1426132104
+      RootCantorV209: 1314686298
+      RootCantorV210: 2117288353
+      RootCantorV211: -1118700917
+      RootCantorV212: -1969982009
+      RootCantorV213: -1627254106
+      RootCantorV214: 1745095408
+      RootCantorV215: 1199617619
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

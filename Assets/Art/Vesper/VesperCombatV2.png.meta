@@ -1,0 +1,868 @@
+fileFormatVersion: 2
+guid: 06d7afcddd80d034a91e943a96837a9d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VesperCombatV200
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 818
+        width: 277
+        height: 245
+      alignment: 9
+      pivot: {x: 0.44765344, y: 0.01632653}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -136.5, y: -79.5}
+        - {x: -104.5, y: 75.5}
+        - {x: -101.5, y: 82.5}
+        - {x: -91.5, y: 97.5}
+        - {x: -89.5, y: 99.5}
+        - {x: -86.5, y: 101.5}
+        - {x: -44.5, y: 119.5}
+        - {x: -40.5, y: 120.5}
+        - {x: -30.5, y: 120.5}
+        - {x: -22.5, y: 119.5}
+        - {x: -19.5, y: 118.5}
+        - {x: -12.5, y: 112.5}
+        - {x: -11.5, y: 111.5}
+        - {x: 136.5, y: -71.5}
+        - {x: 136.5, y: -75.5}
+        - {x: 131.5, y: -80.5}
+        - {x: 125.5, y: -84.5}
+        - {x: 42.5, y: -113.5}
+        - {x: 39.5, y: -114.5}
+        - {x: -72.5, y: -120.5}
+        - {x: -86.5, y: -120.5}
+        - {x: -93.5, y: -119.5}
+        - {x: -96.5, y: -118.5}
+        - {x: -111.5, y: -112.5}
+        - {x: -129.5, y: -98.5}
+        - {x: -136.5, y: -84.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 738495a544d665f46bea37d1a8a01534
+      internalID: 1783249531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV201
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 821
+        width: 313
+        height: 234
+      alignment: 9
+      pivot: {x: 0.52715653, y: 0.012820513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -154.5, y: -58}
+        - {x: -153.5, y: -52}
+        - {x: -122.5, y: 79}
+        - {x: -115.5, y: 99}
+        - {x: -113.5, y: 102}
+        - {x: -110.5, y: 104}
+        - {x: -101.5, y: 107}
+        - {x: -40.5, y: 115}
+        - {x: -23.5, y: 115}
+        - {x: -19.5, y: 114}
+        - {x: 154.5, y: 5}
+        - {x: 154.5, y: 1}
+        - {x: 152.5, y: -2}
+        - {x: 78.5, y: -106}
+        - {x: 76.5, y: -108}
+        - {x: 74.5, y: -109}
+        - {x: 70.5, y: -110}
+        - {x: 62.5, y: -111}
+        - {x: -83.5, y: -115}
+        - {x: -105.5, y: -115}
+        - {x: -108.5, y: -114}
+        - {x: -110.5, y: -113}
+        - {x: -141.5, y: -84}
+        - {x: -142.5, y: -83}
+        - {x: -154.5, y: -62}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c68ff25d7d9f14e89b208d7de16d5e
+      internalID: 2073311624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV202
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 823
+        width: 350
+        height: 228
+      alignment: 9
+      pivot: {x: 0.50285715, y: 0.013157895}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -173, y: -51}
+        - {x: -172, y: -47}
+        - {x: -126, y: 73}
+        - {x: -123, y: 79}
+        - {x: -105, y: 101}
+        - {x: -102, y: 103}
+        - {x: -98, y: 105}
+        - {x: -85, y: 107}
+        - {x: -41, y: 112}
+        - {x: -27, y: 112}
+        - {x: 173, y: 61}
+        - {x: 173, y: 56}
+        - {x: 172, y: 54}
+        - {x: 71, y: -104}
+        - {x: 69, y: -106}
+        - {x: 65, y: -107}
+        - {x: -121, y: -112}
+        - {x: -141, y: -112}
+        - {x: -144, y: -111}
+        - {x: -146, y: -110}
+        - {x: -163, y: -79}
+        - {x: -173, y: -56}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 943efd7eba0c887418706db5eb61a7c4
+      internalID: 1446544869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV203
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 827
+        width: 331
+        height: 213
+      alignment: 9
+      pivot: {x: 0.4954683, y: 0.014084507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -163.5, y: -22.5}
+        - {x: -162.5, y: -19.5}
+        - {x: -159.5, y: -13.5}
+        - {x: -99.5, y: 99.5}
+        - {x: -98.5, y: 100.5}
+        - {x: -75.5, y: 104.5}
+        - {x: -49.5, y: 104.5}
+        - {x: 1.5, y: 95.5}
+        - {x: 6.5, y: 94.5}
+        - {x: 9.5, y: 93.5}
+        - {x: 13.5, y: 91.5}
+        - {x: 16.5, y: 89.5}
+        - {x: 163.5, y: -49.5}
+        - {x: 163.5, y: -53.5}
+        - {x: 162.5, y: -54.5}
+        - {x: 159.5, y: -56.5}
+        - {x: 155.5, y: -58.5}
+        - {x: 62.5, y: -99.5}
+        - {x: 56.5, y: -100.5}
+        - {x: -126.5, y: -104.5}
+        - {x: -148.5, y: -104.5}
+        - {x: -150.5, y: -103.5}
+        - {x: -151.5, y: -102.5}
+        - {x: -161.5, y: -51.5}
+        - {x: -163.5, y: -28.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa80f052e3b7197499cb37c21c0d373b
+      internalID: -618358559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV204
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 547
+        width: 283
+        height: 183
+      alignment: 9
+      pivot: {x: 0.5229682, y: 0.016393442}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -139.5, y: -31.5}
+        - {x: -138.5, y: -27.5}
+        - {x: -136.5, y: -23.5}
+        - {x: -106.5, y: 30.5}
+        - {x: -79.5, y: 70.5}
+        - {x: -61.5, y: 88.5}
+        - {x: -56.5, y: 89.5}
+        - {x: -47.5, y: 89.5}
+        - {x: -2.5, y: 88.5}
+        - {x: 0.5, y: 87.5}
+        - {x: 2.5, y: 86.5}
+        - {x: 7.5, y: 83.5}
+        - {x: 14.5, y: 76.5}
+        - {x: 139.5, y: -71.5}
+        - {x: 139.5, y: -75.5}
+        - {x: 132.5, y: -82.5}
+        - {x: 129.5, y: -84.5}
+        - {x: 124.5, y: -86.5}
+        - {x: 116.5, y: -88.5}
+        - {x: 111.5, y: -89.5}
+        - {x: 41.5, y: -89.5}
+        - {x: -107.5, y: -87.5}
+        - {x: -111.5, y: -86.5}
+        - {x: -113.5, y: -84.5}
+        - {x: -125.5, y: -62.5}
+        - {x: -139.5, y: -36.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d17a41c68ebe1d448c880ce974c3c00
+      internalID: -472294182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV205
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 549
+        width: 285
+        height: 238
+      alignment: 9
+      pivot: {x: 0.55438596, y: -0.029411765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -140.5, y: -76}
+        - {x: -131.5, y: -29}
+        - {x: -99.5, y: 54}
+        - {x: -97.5, y: 58}
+        - {x: -88.5, y: 70}
+        - {x: -84.5, y: 74}
+        - {x: -81.5, y: 76}
+        - {x: -78.5, y: 77}
+        - {x: -68.5, y: 80}
+        - {x: 125.5, y: 117}
+        - {x: 129.5, y: 117}
+        - {x: 131.5, y: 116}
+        - {x: 137.5, y: 110}
+        - {x: 138.5, y: 108}
+        - {x: 139.5, y: 105}
+        - {x: 140.5, y: 101}
+        - {x: 140.5, y: 92}
+        - {x: 139.5, y: 87}
+        - {x: 137.5, y: 81}
+        - {x: 58.5, y: -111}
+        - {x: 56.5, y: -113}
+        - {x: 51.5, y: -114}
+        - {x: -96.5, y: -117}
+        - {x: -113.5, y: -117}
+        - {x: -117.5, y: -116}
+        - {x: -119.5, y: -114}
+        - {x: -140.5, y: -88}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e557b1c02905b46999c758b6769674
+      internalID: 659939370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV206
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 547
+        width: 252
+        height: 265
+      alignment: 9
+      pivot: {x: 0.5873016, y: 0.011320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -124, y: -119.5}
+        - {x: -123, y: -62.5}
+        - {x: -105, y: 62.5}
+        - {x: -83, y: 79.5}
+        - {x: -79, y: 81.5}
+        - {x: 86, y: 130.5}
+        - {x: 104, y: 130.5}
+        - {x: 108, y: 129.5}
+        - {x: 114, y: 126.5}
+        - {x: 117, y: 124.5}
+        - {x: 122, y: 119.5}
+        - {x: 124, y: 115.5}
+        - {x: 124, y: 101.5}
+        - {x: 101, y: -124.5}
+        - {x: 99, y: -126.5}
+        - {x: 95, y: -127.5}
+        - {x: -101, y: -130.5}
+        - {x: -120, y: -130.5}
+        - {x: -122, y: -129.5}
+        - {x: -124, y: -127.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07a3a47cdda20a5418e9afe83222e207
+      internalID: -1649548085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV207
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 547
+        width: 317
+        height: 215
+      alignment: 9
+      pivot: {x: 0.5205047, y: 0.013953488}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -156.5, y: -49.5}
+        - {x: -155.5, y: -46.5}
+        - {x: -102.5, y: 71.5}
+        - {x: -95.5, y: 83.5}
+        - {x: -92.5, y: 87.5}
+        - {x: -90.5, y: 89.5}
+        - {x: -75.5, y: 102.5}
+        - {x: -69.5, y: 105.5}
+        - {x: -59.5, y: 105.5}
+        - {x: 156.5, y: 102.5}
+        - {x: 156.5, y: 93.5}
+        - {x: 154.5, y: 87.5}
+        - {x: 153.5, y: 85.5}
+        - {x: 29.5, y: -100.5}
+        - {x: 27.5, y: -102.5}
+        - {x: 24.5, y: -103.5}
+        - {x: -118.5, y: -105.5}
+        - {x: -135.5, y: -105.5}
+        - {x: -137.5, y: -104.5}
+        - {x: -140.5, y: -101.5}
+        - {x: -153.5, y: -74.5}
+        - {x: -154.5, y: -71.5}
+        - {x: -156.5, y: -56.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2973cc0cad69da45878ddf7cc1a6a20
+      internalID: 810999926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV208
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 285
+        width: 326
+        height: 197
+      alignment: 9
+      pivot: {x: 0.5030675, y: 0.015228426}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -161, y: -33.5}
+        - {x: -160, y: -29.5}
+        - {x: -159, y: -26.5}
+        - {x: -156, y: -20.5}
+        - {x: -98, y: 78.5}
+        - {x: -93, y: 83.5}
+        - {x: -89, y: 86.5}
+        - {x: -87, y: 87.5}
+        - {x: -68, y: 95.5}
+        - {x: -64, y: 96.5}
+        - {x: -60, y: 96.5}
+        - {x: -44, y: 95.5}
+        - {x: 14, y: 85.5}
+        - {x: 16, y: 84.5}
+        - {x: 19, y: 82.5}
+        - {x: 26, y: 75.5}
+        - {x: 161, y: -70.5}
+        - {x: 161, y: -75.5}
+        - {x: 156, y: -80.5}
+        - {x: 153, y: -82.5}
+        - {x: 148, y: -84.5}
+        - {x: 142, y: -86.5}
+        - {x: 137, y: -87.5}
+        - {x: 130, y: -88.5}
+        - {x: 20, y: -93.5}
+        - {x: -120, y: -96.5}
+        - {x: -138, y: -96.5}
+        - {x: -141, y: -95.5}
+        - {x: -143, y: -94.5}
+        - {x: -144, y: -92.5}
+        - {x: -161, y: -36.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dcdde26596c951468b5a1f14c442367
+      internalID: 400494875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV209
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 280
+        width: 255
+        height: 266
+      alignment: 9
+      pivot: {x: 0.58431375, y: 0.011278195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -125.5, y: -71}
+        - {x: -98.5, y: 77}
+        - {x: -97.5, y: 79}
+        - {x: -95.5, y: 82}
+        - {x: -94.5, y: 83}
+        - {x: -54.5, y: 100}
+        - {x: 25.5, y: 128}
+        - {x: 48.5, y: 131}
+        - {x: 77.5, y: 131}
+        - {x: 83.5, y: 130}
+        - {x: 88.5, y: 129}
+        - {x: 91.5, y: 128}
+        - {x: 101.5, y: 124}
+        - {x: 109.5, y: 120}
+        - {x: 120.5, y: 109}
+        - {x: 125.5, y: 99}
+        - {x: 125.5, y: 93}
+        - {x: 90.5, y: -40}
+        - {x: 89.5, y: -42}
+        - {x: 47.5, y: -117}
+        - {x: 46.5, y: -118}
+        - {x: -78.5, y: -131}
+        - {x: -94.5, y: -131}
+        - {x: -96.5, y: -130}
+        - {x: -97.5, y: -129}
+        - {x: -125.5, y: -77}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae13548075f27b49a935b985cec9884
+      internalID: -1181314919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV210
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 283
+        width: 348
+        height: 228
+      alignment: 9
+      pivot: {x: 0.49712643, y: 0.013157895}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -172, y: -81}
+        - {x: -170, y: -10}
+        - {x: -166, y: -2}
+        - {x: -108, y: 89}
+        - {x: -103, y: 94}
+        - {x: -86, y: 109}
+        - {x: -84, y: 110}
+        - {x: -78, y: 112}
+        - {x: -66, y: 112}
+        - {x: -61, y: 111}
+        - {x: -34, y: 103}
+        - {x: -32, y: 102}
+        - {x: 18, y: 73}
+        - {x: 21, y: 71}
+        - {x: 26, y: 66}
+        - {x: 172, y: -85}
+        - {x: 172, y: -89}
+        - {x: 171, y: -90}
+        - {x: 165, y: -94}
+        - {x: 163, y: -95}
+        - {x: 154, y: -98}
+        - {x: 147, y: -99}
+        - {x: -153, y: -112}
+        - {x: -165, y: -112}
+        - {x: -169, y: -108}
+        - {x: -171, y: -104}
+        - {x: -172, y: -100}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94816d625bb0d0f429dcd79138183cc2
+      internalID: 1686275433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV211
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 286
+        width: 325
+        height: 188
+      alignment: 9
+      pivot: {x: 0.49846154, y: 0.021276595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -160.5, y: -37}
+        - {x: -159.5, y: -34}
+        - {x: -148.5, y: -12}
+        - {x: -99.5, y: 73}
+        - {x: -79.5, y: 87}
+        - {x: -75.5, y: 89}
+        - {x: -68.5, y: 91}
+        - {x: -21.5, y: 92}
+        - {x: -6.5, y: 92}
+        - {x: -0.5, y: 90}
+        - {x: 1.5, y: 89}
+        - {x: 4.5, y: 87}
+        - {x: 160.5, y: -68}
+        - {x: 160.5, y: -72}
+        - {x: 155.5, y: -77}
+        - {x: 149.5, y: -80}
+        - {x: 146.5, y: -81}
+        - {x: 141.5, y: -82}
+        - {x: 3.5, y: -88}
+        - {x: -122.5, y: -92}
+        - {x: -131.5, y: -92}
+        - {x: -137.5, y: -91}
+        - {x: -140.5, y: -90}
+        - {x: -141.5, y: -89}
+        - {x: -160.5, y: -46}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a513beb48c38824ba126b94ee70c29f
+      internalID: 1485310736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV212
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 20
+        width: 265
+        height: 248
+      alignment: 9
+      pivot: {x: 0.50566036, y: 0.012096766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -130.5, y: -66}
+        - {x: -129.5, y: -62}
+        - {x: -128.5, y: -59}
+        - {x: -74.5, y: 61}
+        - {x: -57.5, y: 77}
+        - {x: -53.5, y: 79}
+        - {x: -18.5, y: 94}
+        - {x: -15.5, y: 95}
+        - {x: 107.5, y: 122}
+        - {x: 110.5, y: 122}
+        - {x: 114.5, y: 120}
+        - {x: 117.5, y: 118}
+        - {x: 125.5, y: 110}
+        - {x: 127.5, y: 106}
+        - {x: 129.5, y: 100}
+        - {x: 130.5, y: 95}
+        - {x: 130.5, y: 84}
+        - {x: 83.5, y: -115}
+        - {x: 81.5, y: -116}
+        - {x: 75.5, y: -117}
+        - {x: -82.5, y: -122}
+        - {x: -104.5, y: -122}
+        - {x: -106.5, y: -121}
+        - {x: -108.5, y: -119}
+        - {x: -130.5, y: -71}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f0789d9a907c7240ac84fc76b510472
+      internalID: 1457685048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV213
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 19
+        width: 319
+        height: 238
+      alignment: 9
+      pivot: {x: 0.51724136, y: 0.012605042}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -157.5, y: -78}
+        - {x: -154.5, y: -58}
+        - {x: -123.5, y: 72}
+        - {x: -103.5, y: 85}
+        - {x: -100.5, y: 86}
+        - {x: -59.5, y: 99}
+        - {x: 138.5, y: 117}
+        - {x: 141.5, y: 117}
+        - {x: 142.5, y: 116}
+        - {x: 157.5, y: 100}
+        - {x: 157.5, y: 66}
+        - {x: 76.5, y: -110}
+        - {x: 75.5, y: -111}
+        - {x: 73.5, y: -112}
+        - {x: -109.5, y: -117}
+        - {x: -131.5, y: -117}
+        - {x: -133.5, y: -116}
+        - {x: -150.5, y: -98}
+        - {x: -157.5, y: -82}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d837b3586b56775448d53c1127fa2f35
+      internalID: 2121453657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV214
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 19
+        width: 286
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5769231, y: 0.013761468}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -141, y: -57}
+        - {x: -140, y: 54}
+        - {x: -101, y: 96}
+        - {x: -94, y: 103}
+        - {x: -90, y: 105}
+        - {x: -85, y: 107}
+        - {x: -77, y: 107}
+        - {x: 28, y: 83}
+        - {x: 32, y: 79}
+        - {x: 141, y: -70}
+        - {x: 141, y: -75}
+        - {x: 103, y: -104}
+        - {x: 100, y: -105}
+        - {x: -81, y: -107}
+        - {x: -103, y: -107}
+        - {x: -105, y: -106}
+        - {x: -128, y: -86}
+        - {x: -141, y: -65}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa89c127a4737a43a94057a633c3e9b
+      internalID: 1209071838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperCombatV215
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 18
+        width: 339
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5132743, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -167.5, y: -77}
+        - {x: -166.5, y: -69}
+        - {x: -141.5, y: 67}
+        - {x: -133.5, y: 83}
+        - {x: -131.5, y: 86}
+        - {x: -123.5, y: 94}
+        - {x: -82.5, y: 116}
+        - {x: -78.5, y: 117}
+        - {x: -73.5, y: 118}
+        - {x: -68.5, y: 118}
+        - {x: -62.5, y: 117}
+        - {x: 166.5, y: 77}
+        - {x: 167.5, y: 76}
+        - {x: 167.5, y: 72}
+        - {x: 166.5, y: 70}
+        - {x: 162.5, y: 64}
+        - {x: 19.5, y: -113}
+        - {x: 15.5, y: -115}
+        - {x: -121.5, y: -118}
+        - {x: -137.5, y: -118}
+        - {x: -142.5, y: -117}
+        - {x: -144.5, y: -115}
+        - {x: -160.5, y: -98}
+        - {x: -167.5, y: -81}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd2ff4584d93e54da3afb32c7ee8857
+      internalID: -1938055679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      VesperCombatV200: 1783249531
+      VesperCombatV201: 2073311624
+      VesperCombatV202: 1446544869
+      VesperCombatV203: -618358559
+      VesperCombatV204: -472294182
+      VesperCombatV205: 659939370
+      VesperCombatV206: -1649548085
+      VesperCombatV207: 810999926
+      VesperCombatV208: 400494875
+      VesperCombatV209: -1181314919
+      VesperCombatV210: 1686275433
+      VesperCombatV211: 1485310736
+      VesperCombatV212: 1457685048
+      VesperCombatV213: 2121453657
+      VesperCombatV214: 1209071838
+      VesperCombatV215: -1938055679
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

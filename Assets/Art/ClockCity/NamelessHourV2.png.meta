@@ -1,0 +1,852 @@
+fileFormatVersion: 2
+guid: 699b516a1e3417c478d7d22aae65227b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NamelessHourV200
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 952
+        width: 264
+        height: 299
+      alignment: 9
+      pivot: {x: 0.5473485, y: 0.0100334445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -130, y: -138.5}
+        - {x: -48, y: 114.5}
+        - {x: -47, y: 115.5}
+        - {x: -31, y: 128.5}
+        - {x: -25, y: 132.5}
+        - {x: -17, y: 136.5}
+        - {x: -8, y: 140.5}
+        - {x: 42, y: 147.5}
+        - {x: 46, y: 147.5}
+        - {x: 67, y: 128.5}
+        - {x: 119, y: -19.5}
+        - {x: 130, y: -60.5}
+        - {x: 130, y: -74.5}
+        - {x: 128, y: -80.5}
+        - {x: 103, y: -139.5}
+        - {x: 84, y: -142.5}
+        - {x: 2, y: -147.5}
+        - {x: -23, y: -147.5}
+        - {x: -80, y: -146.5}
+        - {x: -108, y: -145.5}
+        - {x: -130, y: -142.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fde1e66c7a4515438707752d0a563d4
+      internalID: 1359854971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV201
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 952
+        width: 264
+        height: 299
+      alignment: 9
+      pivot: {x: 0.5359849, y: 0.013377926}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -130, y: -138.5}
+        - {x: -107, y: -31.5}
+        - {x: -106, y: -28.5}
+        - {x: -103, y: -20.5}
+        - {x: -49, y: 117.5}
+        - {x: -32, y: 129.5}
+        - {x: -26, y: 133.5}
+        - {x: -18, y: 137.5}
+        - {x: -8, y: 141.5}
+        - {x: 40, y: 147.5}
+        - {x: 44, y: 147.5}
+        - {x: 65, y: 130.5}
+        - {x: 130, y: -56.5}
+        - {x: 130, y: -69.5}
+        - {x: 126, y: -83.5}
+        - {x: 123, y: -92.5}
+        - {x: 100, y: -139.5}
+        - {x: 80, y: -142.5}
+        - {x: -1, y: -147.5}
+        - {x: -23, y: -147.5}
+        - {x: -76, y: -146.5}
+        - {x: -106, y: -145.5}
+        - {x: -130, y: -142.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1eb23aa301e904d956399c5f6c4082
+      internalID: -904160915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV202
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 952
+        width: 263
+        height: 302
+      alignment: 9
+      pivot: {x: 0.5342205, y: 0.013245033}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -129.5, y: -139}
+        - {x: -107.5, y: -21}
+        - {x: -48.5, y: 118}
+        - {x: -33.5, y: 129}
+        - {x: -24.5, y: 135}
+        - {x: -18.5, y: 138}
+        - {x: -9.5, y: 142}
+        - {x: 41.5, y: 151}
+        - {x: 44.5, y: 151}
+        - {x: 64.5, y: 131}
+        - {x: 128.5, y: -56}
+        - {x: 129.5, y: -59}
+        - {x: 129.5, y: -62}
+        - {x: 128.5, y: -69}
+        - {x: 125.5, y: -86}
+        - {x: 123.5, y: -92}
+        - {x: 122.5, y: -94}
+        - {x: 96.5, y: -141}
+        - {x: 85.5, y: -143}
+        - {x: 79.5, y: -144}
+        - {x: -3.5, y: -149}
+        - {x: -22.5, y: -149}
+        - {x: -77.5, y: -147}
+        - {x: -108.5, y: -145}
+        - {x: -129.5, y: -143}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c945973d7cac774e850a4994add15c3
+      internalID: 1239119771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV203
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 952
+        width: 261
+        height: 294
+      alignment: 9
+      pivot: {x: 0.53831416, y: 0.013605442}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -128.5, y: -131}
+        - {x: -47.5, y: 118}
+        - {x: -25.5, y: 134}
+        - {x: -20.5, y: 137}
+        - {x: -6.5, y: 143}
+        - {x: 42.5, y: 145}
+        - {x: 45.5, y: 145}
+        - {x: 67.5, y: 127}
+        - {x: 119.5, y: -18}
+        - {x: 125.5, y: -45}
+        - {x: 128.5, y: -59}
+        - {x: 128.5, y: -71}
+        - {x: 125.5, y: -80}
+        - {x: 115.5, y: -104}
+        - {x: 99.5, y: -137}
+        - {x: 84.5, y: -139}
+        - {x: 76.5, y: -140}
+        - {x: -0.5, y: -145}
+        - {x: -17.5, y: -145}
+        - {x: -78.5, y: -143}
+        - {x: -128.5, y: -135}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce625f4b3af6f04f94afc1aeea3b289
+      internalID: 105522681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV204
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 642
+        width: 267
+        height: 288
+      alignment: 9
+      pivot: {x: 0.5224719, y: 0.010416667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -131.5, y: -134}
+        - {x: -129.5, y: -110}
+        - {x: -125.5, y: -86}
+        - {x: -107.5, y: -20}
+        - {x: -45.5, y: 120}
+        - {x: -22.5, y: 134}
+        - {x: -18.5, y: 136}
+        - {x: -3.5, y: 142}
+        - {x: 0.5, y: 142}
+        - {x: 58.5, y: 141}
+        - {x: 71.5, y: 120}
+        - {x: 124.5, y: -11}
+        - {x: 130.5, y: -28}
+        - {x: 131.5, y: -31}
+        - {x: 131.5, y: -40}
+        - {x: 129.5, y: -74}
+        - {x: 128.5, y: -78}
+        - {x: 103.5, y: -140}
+        - {x: 99.5, y: -141}
+        - {x: -11.5, y: -142}
+        - {x: -73.5, y: -142}
+        - {x: -131.5, y: -137}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2628a98e2cb3f149b6daaa60bb8518b
+      internalID: 2018871249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV205
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 642
+        width: 276
+        height: 292
+      alignment: 9
+      pivot: {x: 0.52717394, y: 0.01369863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -136, y: -73}
+        - {x: -112, y: -25}
+        - {x: -36, y: 115}
+        - {x: -17, y: 128}
+        - {x: -13, y: 130}
+        - {x: -6, y: 133}
+        - {x: -3, y: 134}
+        - {x: 4, y: 136}
+        - {x: 51, y: 144}
+        - {x: 55, y: 144}
+        - {x: 75, y: 127}
+        - {x: 130, y: -10}
+        - {x: 136, y: -35}
+        - {x: 136, y: -41}
+        - {x: 135, y: -57}
+        - {x: 132, y: -77}
+        - {x: 131, y: -81}
+        - {x: 129, y: -86}
+        - {x: 126, y: -92}
+        - {x: 106, y: -126}
+        - {x: 105, y: -127}
+        - {x: 102, y: -129}
+        - {x: 96, y: -132}
+        - {x: 87, y: -135}
+        - {x: 67, y: -140}
+        - {x: 60, y: -141}
+        - {x: -16, y: -144}
+        - {x: -28, y: -144}
+        - {x: -118, y: -141}
+        - {x: -136, y: -78}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 620f64708406b0a428f16816a33056e7
+      internalID: -293643578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV206
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 643
+        width: 277
+        height: 292
+      alignment: 9
+      pivot: {x: 0.5144404, y: 0.0102739725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -136.5, y: -108}
+        - {x: -124.5, y: -39}
+        - {x: -122.5, y: -35}
+        - {x: -36.5, y: 114}
+        - {x: -17.5, y: 126}
+        - {x: -12.5, y: 129}
+        - {x: -5.5, y: 132}
+        - {x: 2.5, y: 134}
+        - {x: 54.5, y: 144}
+        - {x: 57.5, y: 144}
+        - {x: 58.5, y: 143}
+        - {x: 75.5, y: 125}
+        - {x: 135.5, y: -23}
+        - {x: 136.5, y: -26}
+        - {x: 136.5, y: -29}
+        - {x: 133.5, y: -49}
+        - {x: 127.5, y: -79}
+        - {x: 97.5, y: -143}
+        - {x: 95.5, y: -144}
+        - {x: 47.5, y: -144}
+        - {x: -80.5, y: -141}
+        - {x: -107.5, y: -139}
+        - {x: -124.5, y: -137}
+        - {x: -136.5, y: -111}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeab35f1530477b4b968bb9082e4c623
+      internalID: 1983404548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV207
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 643
+        width: 264
+        height: 290
+      alignment: 9
+      pivot: {x: 0.51325756, y: 0.010344828}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -130, y: -134}
+        - {x: -121, y: -99}
+        - {x: -97, y: -21}
+        - {x: -33, y: 117}
+        - {x: -32, y: 118}
+        - {x: -15, y: 129}
+        - {x: -13, y: 130}
+        - {x: -6, y: 133}
+        - {x: -3, y: 134}
+        - {x: 4, y: 136}
+        - {x: 58, y: 143}
+        - {x: 62, y: 143}
+        - {x: 78, y: 123}
+        - {x: 124, y: -17}
+        - {x: 125, y: -22}
+        - {x: 130, y: -49}
+        - {x: 130, y: -72}
+        - {x: 129, y: -77}
+        - {x: 128, y: -81}
+        - {x: 126, y: -87}
+        - {x: 104, y: -141}
+        - {x: 103, y: -142}
+        - {x: 99, y: -143}
+        - {x: -73, y: -143}
+        - {x: -130, y: -138}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc5ad0b4472c0584a9e7898381a72bca
+      internalID: -1449333063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV208
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 330
+        width: 269
+        height: 276
+      alignment: 9
+      pivot: {x: 0.5260223, y: 0.014492754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -132.5, y: -42}
+        - {x: -103.5, y: 57}
+        - {x: -101.5, y: 63}
+        - {x: -98.5, y: 68}
+        - {x: -45.5, y: 121}
+        - {x: -26.5, y: 129}
+        - {x: -17.5, y: 132}
+        - {x: -7.5, y: 135}
+        - {x: 38.5, y: 136}
+        - {x: 41.5, y: 136}
+        - {x: 61.5, y: 118}
+        - {x: 119.5, y: 12}
+        - {x: 120.5, y: 10}
+        - {x: 128.5, y: -16}
+        - {x: 132.5, y: -33}
+        - {x: 132.5, y: -48}
+        - {x: 101.5, y: -130}
+        - {x: 100.5, y: -131}
+        - {x: -35.5, y: -136}
+        - {x: -38.5, y: -136}
+        - {x: -107.5, y: -133}
+        - {x: -132.5, y: -130}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da95ec41a776d3e4c9ba0a9edd48e90a
+      internalID: -126746286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV209
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 330
+        width: 295
+        height: 291
+      alignment: 9
+      pivot: {x: 0.5169492, y: 0.010309278}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -145.5, y: -77.5}
+        - {x: -120.5, y: 71.5}
+        - {x: -117.5, y: 79.5}
+        - {x: -105.5, y: 108.5}
+        - {x: -104.5, y: 110.5}
+        - {x: -100.5, y: 114.5}
+        - {x: -92.5, y: 119.5}
+        - {x: -47.5, y: 139.5}
+        - {x: -38.5, y: 142.5}
+        - {x: -31.5, y: 143.5}
+        - {x: -14.5, y: 143.5}
+        - {x: -9.5, y: 142.5}
+        - {x: -5.5, y: 141.5}
+        - {x: 0.5, y: 139.5}
+        - {x: 9.5, y: 134.5}
+        - {x: 31.5, y: 120.5}
+        - {x: 32.5, y: 119.5}
+        - {x: 128.5, y: 14.5}
+        - {x: 130.5, y: 11.5}
+        - {x: 131.5, y: 9.5}
+        - {x: 145.5, y: -22.5}
+        - {x: 145.5, y: -27.5}
+        - {x: 144.5, y: -37.5}
+        - {x: 143.5, y: -40.5}
+        - {x: 102.5, y: -136.5}
+        - {x: 97.5, y: -137.5}
+        - {x: -16.5, y: -143.5}
+        - {x: -48.5, y: -143.5}
+        - {x: -107.5, y: -141.5}
+        - {x: -131.5, y: -138.5}
+        - {x: -135.5, y: -125.5}
+        - {x: -145.5, y: -81.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d387a5939d240964f802ec0f4ee7c5d7
+      internalID: -662125849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV210
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 331
+        width: 311
+        height: 274
+      alignment: 9
+      pivot: {x: 0.50321543, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -153.5, y: -55}
+        - {x: -151.5, y: -24}
+        - {x: -143.5, y: 27}
+        - {x: -142.5, y: 30}
+        - {x: -137.5, y: 36}
+        - {x: -136.5, y: 37}
+        - {x: -49.5, y: 122}
+        - {x: -25.5, y: 131}
+        - {x: -22.5, y: 132}
+        - {x: -9.5, y: 135}
+        - {x: -4.5, y: 135}
+        - {x: 40.5, y: 124}
+        - {x: 103.5, y: 97}
+        - {x: 107.5, y: 95}
+        - {x: 135.5, y: 80}
+        - {x: 139.5, y: 76}
+        - {x: 141.5, y: 72}
+        - {x: 153.5, y: -7}
+        - {x: 153.5, y: -11}
+        - {x: 124.5, y: -131}
+        - {x: 122.5, y: -132}
+        - {x: -48.5, y: -135}
+        - {x: -72.5, y: -135}
+        - {x: -132.5, y: -130}
+        - {x: -146.5, y: -128}
+        - {x: -151.5, y: -126}
+        - {x: -153.5, y: -63}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6cd59cd90d5d5e4eabf18bb145f4d80
+      internalID: 114068317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV211
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 330
+        width: 301
+        height: 273
+      alignment: 9
+      pivot: {x: 0.49335548, y: 0.014652015}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -148.5, y: 1.5}
+        - {x: -147.5, y: 4.5}
+        - {x: -146.5, y: 6.5}
+        - {x: -143.5, y: 11.5}
+        - {x: -46.5, y: 122.5}
+        - {x: -27.5, y: 129.5}
+        - {x: -21.5, y: 131.5}
+        - {x: -17.5, y: 132.5}
+        - {x: -6.5, y: 134.5}
+        - {x: -2.5, y: 134.5}
+        - {x: 42.5, y: 129.5}
+        - {x: 61.5, y: 111.5}
+        - {x: 124.5, y: 51.5}
+        - {x: 128.5, y: 47.5}
+        - {x: 137.5, y: 35.5}
+        - {x: 138.5, y: 33.5}
+        - {x: 139.5, y: 30.5}
+        - {x: 140.5, y: 26.5}
+        - {x: 148.5, y: -12.5}
+        - {x: 148.5, y: -19.5}
+        - {x: 122.5, y: -130.5}
+        - {x: 121.5, y: -131.5}
+        - {x: -59.5, y: -134.5}
+        - {x: -80.5, y: -134.5}
+        - {x: -127.5, y: -132.5}
+        - {x: -142.5, y: -127.5}
+        - {x: -145.5, y: -103.5}
+        - {x: -148.5, y: -3.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44179d82a93132e48abd2ba2af9e8c80
+      internalID: -741957028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV212
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 20
+        width: 275
+        height: 274
+      alignment: 9
+      pivot: {x: 0.54727274, y: 0.01459854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -135.5, y: -123}
+        - {x: -119.5, y: -57}
+        - {x: -118.5, y: -54}
+        - {x: -45.5, y: 101}
+        - {x: -34.5, y: 123}
+        - {x: -12.5, y: 131}
+        - {x: -4.5, y: 133}
+        - {x: 8.5, y: 135}
+        - {x: 11.5, y: 135}
+        - {x: 68.5, y: 121}
+        - {x: 87.5, y: 97}
+        - {x: 128.5, y: 2}
+        - {x: 134.5, y: -30}
+        - {x: 135.5, y: -37}
+        - {x: 135.5, y: -42}
+        - {x: 132.5, y: -71}
+        - {x: 126.5, y: -128}
+        - {x: 124.5, y: -129}
+        - {x: -49.5, y: -135}
+        - {x: -55.5, y: -135}
+        - {x: -120.5, y: -132}
+        - {x: -135.5, y: -127}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f5f392746fb81b44b11fc638af89fcd
+      internalID: 1354083026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV213
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 25
+        width: 305
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5032787, y: 0.011811024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -150.5, y: -109}
+        - {x: -58.5, y: 106}
+        - {x: -36.5, y: 117}
+        - {x: -29.5, y: 120}
+        - {x: -14.5, y: 125}
+        - {x: -10.5, y: 125}
+        - {x: 3.5, y: 121}
+        - {x: 4.5, y: 120}
+        - {x: 26.5, y: 95}
+        - {x: 41.5, y: 76}
+        - {x: 98.5, y: -7}
+        - {x: 150.5, y: -109}
+        - {x: 150.5, y: -112}
+        - {x: 4.5, y: -122}
+        - {x: -75.5, y: -125}
+        - {x: -105.5, y: -125}
+        - {x: -143.5, y: -121}
+        - {x: -149.5, y: -120}
+        - {x: -150.5, y: -113}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a69eac82e0b35164b922b70f38d90e84
+      internalID: 2087104696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV214
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 25
+        width: 308
+        height: 212
+      alignment: 9
+      pivot: {x: 0.5016234, y: 0.018867925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -152, y: -90}
+        - {x: -151, y: -88}
+        - {x: -61, y: 87}
+        - {x: -34, y: 100}
+        - {x: -18, y: 104}
+        - {x: -13, y: 104}
+        - {x: -5, y: 103}
+        - {x: 4, y: 99}
+        - {x: 5, y: 98}
+        - {x: 57, y: 41}
+        - {x: 152, y: -88}
+        - {x: 152, y: -91}
+        - {x: 104, y: -97}
+        - {x: 8, y: -101}
+        - {x: -92, y: -104}
+        - {x: -96, y: -104}
+        - {x: -133, y: -102}
+        - {x: -152, y: -94}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c74aff190a0437479a1b421fb884d4f
+      internalID: -566102267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NamelessHourV215
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 30
+        width: 297
+        height: 108
+      alignment: 9
+      pivot: {x: 0.510101, y: 0.037037037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -146.5, y: -41}
+        - {x: -145.5, y: -40}
+        - {x: -93.5, y: 2}
+        - {x: -89.5, y: 4}
+        - {x: 9.5, y: 52}
+        - {x: 12.5, y: 52}
+        - {x: 146.5, y: -40}
+        - {x: 146.5, y: -44}
+        - {x: 48.5, y: -52}
+        - {x: -21.5, y: -52}
+        - {x: -78.5, y: -51}
+        - {x: -111.5, y: -49}
+        - {x: -124.5, y: -48}
+        - {x: -146.5, y: -44}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: badf39159f400e1458b046adc3411b33
+      internalID: 723600163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      NamelessHourV200: 1359854971
+      NamelessHourV201: -904160915
+      NamelessHourV202: 1239119771
+      NamelessHourV203: 105522681
+      NamelessHourV204: 2018871249
+      NamelessHourV205: -293643578
+      NamelessHourV206: 1983404548
+      NamelessHourV207: -1449333063
+      NamelessHourV208: -126746286
+      NamelessHourV209: -662125849
+      NamelessHourV210: 114068317
+      NamelessHourV211: -741957028
+      NamelessHourV212: 1354083026
+      NamelessHourV213: 2087104696
+      NamelessHourV214: -566102267
+      NamelessHourV215: 723600163
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

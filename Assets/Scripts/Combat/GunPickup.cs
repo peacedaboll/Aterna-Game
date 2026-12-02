@@ -10,9 +10,9 @@ public class GunPickup : MonoBehaviour
             if (eq != null) eq.UnlockGun();
 
             PlayerHUD hud = FindObjectOfType<PlayerHUD>();
-            if (hud != null) hud.ShowNotification("¬ы получили Ёфирный Ѕластер!");
+            if (hud != null) hud.ShowLocalizedNotification("notification.gun");
 
-            Destroy(gameObject);
+            Aterna.Audio.AternaAudio.Play(Aterna.Audio.SoundCue.Pickup); Destroy(gameObject);
         }
     }
 }

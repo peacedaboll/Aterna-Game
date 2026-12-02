@@ -1,0 +1,491 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d4316156df0d204381cd6306fe56f33, type: 3}
+  m_Name: BatavaInventory
+  m_EditorClassIdentifier: 
+  entries:
+  - id: sword
+    rune: 1
+    russianName: "\u041C\u0435\u0447 \u0441\u0442\u0440\u0430\u043D\u043D\u0438\u0446\u044B"
+    englishName: Wanderer's sword
+    russianDescription: "\u041F\u043E\u043F\u0430\u0434\u0430\u043D\u0438\u044F \u043C\u0435\u0447\u043E\u043C
+      \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u044E\u0442 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435.
+      \u042D\u0442\u043E \u0437\u0430\u043F\u0430\u0441 \u0434\u043B\u044F \u0438\u0437\u0443\u0447\u0435\u043D\u043D\u044B\u0445
+      \u043F\u0440\u0438\u0451\u043C\u043E\u0432: R \u0441\u0442\u043E\u0438\u0442
+      1, Q \u2014 2. \u041F\u043E\u043B\u043D\u044B\u0439 \u0437\u0430\u043F\u0430\u0441
+      \u0434\u043B\u044F \u043F\u0440\u0438\u043C\u0435\u043D\u0435\u043D\u0438\u044F
+      \u043D\u0435 \u043D\u0443\u0436\u0435\u043D."
+    englishDescription: 'Sword hits restore focus. It powers learned techniques:
+      R costs 1, Q costs 2. You do not need a full meter to use them.'
+    russianHint: "\u0414\u043E\u0441\u0442\u0443\u043F\u0435\u043D \u0441 \u043D\u0430\u0447\u0430\u043B\u0430
+      \u043F\u0443\u0442\u0438."
+    englishHint: Available from the start.
+    category: 0
+    icon: {fileID: 21300000, guid: 1313a63841bf6e54fb11d9496280535d, type: 3}
+  - id: hook
+    rune: 2
+    russianName: "\u041A\u0440\u044E\u043A"
+    englishName: Grapple hook
+    russianDescription: "2 \u2014 \u0432\u044B\u0431\u0440\u0430\u0442\u044C. \u041B\u041A\u041C
+      \u043F\u043E \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E\u043C\u0443 \u044F\u043A\u043E\u0440\u044E
+      \u2014 \u0437\u0430\u0446\u0435\u043F\u0438\u0442\u044C\u0441\u044F. \u041F\u0440\u043E\u0431\u0435\u043B
+      \u0438\u043B\u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u043D\u044B\u0439 \u043A\u043B\u0438\u043A
+      \u2014 \u043E\u0442\u043F\u0443\u0441\u0442\u0438\u0442\u044C. \u0421\u043F\u043B\u043E\u0448\u043D\u044B\u0435
+      \u0441\u0442\u0435\u043D\u044B \u043F\u0435\u0440\u0435\u043A\u0440\u044B\u0432\u0430\u044E\u0442
+      \u0437\u0430\u0446\u0435\u043F."
+    englishDescription: "2 \u2014 equip. LMB at an available anchor \u2014 grapple.
+      Space or another click \u2014 release. Solid walls block the hook."
+    russianHint: "\u041D\u0430\u0439\u0434\u0438\u0442\u0435 \u043A\u0440\u044E\u043A
+      \u0432 \u043B\u0435\u0441\u043D\u043E\u0439 \u0440\u043E\u0449\u0435 Arama."
+    englishHint: Find the hook in Arama's relic grove.
+    category: 0
+    icon: {fileID: 21300000, guid: 086ed8319e4068f4f89b2c692655d677, type: 3}
+  - id: thornshoot
+    rune: 3
+    russianName: "\u0422\u0435\u0440\u043D\u043E\u0432\u044B\u0439 \u043F\u043E\u0431\u0435\u0433"
+    englishName: Thornshoot
+    russianDescription: "3 \u2014 \u0432\u044B\u0431\u0440\u0430\u0442\u044C. \u041B\u041A\u041C
+      \u2014 \u0432\u044B\u043F\u0443\u0441\u0442\u0438\u0442\u044C \u0448\u0438\u043F.
+      \u0417\u0430\u0440\u044F\u0434\u044B \u043F\u043E\u0441\u0442\u0435\u043F\u0435\u043D\u043D\u043E
+      \u043E\u0442\u0440\u0430\u0441\u0442\u0430\u044E\u0442. \u0421\u0435\u0440\u0434\u0446\u0435\u0432\u0438\u043D\u0430
+      \u0443\u0432\u0435\u043B\u0438\u0447\u0438\u0432\u0430\u0435\u0442 \u0437\u0430\u043F\u0430\u0441
+      \u0434\u043E \u0447\u0435\u0442\u044B\u0440\u0451\u0445, \u043D\u043E \u0437\u0430\u043C\u0435\u0434\u043B\u044F\u0435\u0442
+      \u0440\u043E\u0441\u0442."
+    englishDescription: "3 \u2014 equip. LMB \u2014 fire a thorn. Charges regrow
+      over time. The Seed Core raises capacity to four but slows regrowth."
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439\u0442\u0435 \u0442\u0430\u0439\u043D\u0438\u043A
+      \u043F\u043E\u0434 \u0440\u0430\u0437\u0440\u0443\u0448\u0430\u044E\u0449\u0438\u043C\u0441\u044F
+      \u043C\u043E\u0441\u0442\u043E\u043C."
+    englishHint: Explore the cache beneath the crumbling bridge.
+    category: 0
+    icon: {fileID: 21300000, guid: 872bac4254bd5c3479c7ef8f280c9253, type: 3}
+  - id: cleave
+    rune: R
+    russianName: "\u0422\u0435\u0440\u043D\u043E\u0432\u044B\u0439 \u0440\u0430\u0437\u043C\u0430\u0445"
+    englishName: Thorn cleave
+    russianDescription: "\u0420\u0430\u0437\u043C\u0430\u0445 \u043C\u0435\u0447\u043E\u043C:
+      150% \u0443\u0440\u043E\u043D\u0430 \u0438 \u0440\u0430\u0437\u0440\u0443\u0448\u0435\u043D\u0438\u0435
+      \u0441\u0443\u0445\u0438\u0445 \u0437\u0430\u0440\u043E\u0441\u043B\u0435\u0439.
+      \u0426\u0435\u043D\u0430: 1 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435.
+      \u041D\u0443\u0436\u043D\u0430 \u043E\u043F\u043E\u0440\u0430. \u0423\u0440\u043E\u043D
+      \u043F\u0440\u0435\u0440\u044B\u0432\u0430\u0435\u0442 \u0437\u0430\u043C\u0430\u0445."
+    englishDescription: 'A sword cleave: 150% damage and breaks dry brambles. Costs
+      1 focus. Requires solid footing. Incoming damage interrupts the windup.'
+    russianHint: "\u041D\u0430\u0439\u0434\u0438 \u0440\u0443\u043D\u0443 \u043D\u0430
+      \u043E\u0441\u0442\u0440\u043E\u0432\u0435 \u0437\u0430 \u043F\u0435\u0440\u0432\u044B\u043C
+      \u043A\u0440\u044E\u043A\u043E\u0432\u044B\u043C \u0443\u0449\u0435\u043B\u044C\u0435\u043C."
+    englishHint: Find its rune on the island beyond the first grapple ravine.
+    category: 1
+    icon: {fileID: 21300000, guid: 878bf9249916d8447822ca315fd574b4, type: 3}
+  - id: restore
+    rune: Q
+    russianName: "\u0416\u0438\u0432\u043E\u0439 \u043C\u043E\u0445"
+    englishName: Living moss
+    russianDescription: "\u0412\u043E\u0441\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442
+      2 \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u044F \u043F\u043E\u0441\u043B\u0435
+      \u043A\u043E\u0440\u043E\u0442\u043A\u043E\u0439 \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0438.
+      \u0421\u0442\u043E\u0438\u0442 2 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u044F.
+      \u041F\u043E\u043B\u0443\u0447\u0435\u043D\u0438\u0435 \u0443\u0440\u043E\u043D\u0430
+      \u043F\u0440\u0435\u0440\u044B\u0432\u0430\u0435\u0442 \u043B\u0435\u0447\u0435\u043D\u0438\u0435;
+      \u043F\u043E\u0442\u0440\u0430\u0447\u0435\u043D\u043D\u043E\u0435 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435
+      \u043D\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442\u0441\u044F."
+    englishDescription: Restores 2 health after a short channel. Costs 2 focus. Taking
+      damage interrupts healing; spent focus is not refunded.
+    russianHint: "\u041F\u043E\u0433\u043E\u0432\u043E\u0440\u0438\u0442\u0435 \u0441
+      \u0425\u0440\u0430\u043D\u0438\u0442\u0435\u043B\u0435\u043C \u0444\u043E\u043D\u0430\u0440\u044F
+      \u0432 \u0437\u0430\u043F\u0430\u0434\u043D\u043E\u0439 \u0440\u043E\u0449\u0435."
+    englishHint: Speak to the Lantern Keeper in the western grove.
+    category: 1
+    icon: {fileID: 21300000, guid: a45ed8857b3a00b40926b1b73e953164, type: 3}
+  - id: rootstep
+    rune: SHIFT
+    russianName: "\u041A\u043E\u0440\u043D\u0435\u0432\u043E\u0439 \u0448\u0430\u0433"
+    englishName: Rootstep
+    russianDescription: "\u041F\u0440\u043E\u0445\u043E\u0434 \u0441\u043A\u0432\u043E\u0437\u044C
+      \u043E\u0442\u043C\u0435\u0447\u0435\u043D\u043D\u044B\u0435 \u0441\u0432\u0435\u0442\u044F\u0449\u0438\u0435\u0441\u044F
+      \u043A\u043E\u0440\u043D\u0438. \u0420\u0430\u0431\u043E\u0442\u0430\u0435\u0442
+      \u0442\u043E\u043B\u044C\u043A\u043E \u0443 \u043A\u043E\u0440\u043D\u0435\u0432\u044B\u0445
+      \u043F\u0435\u0447\u0430\u0442\u0435\u0439, \u043D\u0435 \u0440\u0430\u0441\u0445\u043E\u0434\u0443\u0435\u0442
+      \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435
+      \u0438 \u043D\u0435 \u0434\u0430\u0451\u0442 \u0431\u043E\u0435\u0432\u043E\u0439
+      \u043D\u0435\u0443\u044F\u0437\u0432\u0438\u043C\u043E\u0441\u0442\u0438."
+    englishDescription: Step through marked glowing roots. Works only beside root
+      seals, costs no focus and grants no combat invulnerability.
+    russianHint: "\u041E\u0434\u043E\u043B\u0435\u0439\u0442\u0435 \u043F\u043E\u0434\u0431\u043E\u0441\u0441\u0430
+      Arama."
+    englishHint: Defeat Arama's Regent.
+    category: 1
+    icon: {fileID: 21300000, guid: ff3ae42495c0f04469cf33d6c8699312, type: 3}
+  - id: arama.moss-heart
+    rune: +2
+    russianName: "\u0421\u0435\u0440\u0434\u0446\u0435 \u043C\u0445\u0430"
+    englishName: Moss Heart
+    russianDescription: "\u041F\u043E\u0441\u0442\u043E\u044F\u043D\u043D\u043E \u0443\u0432\u0435\u043B\u0438\u0447\u0438\u0432\u0430\u0435\u0442
+      \u043C\u0430\u043A\u0441\u0438\u043C\u0430\u043B\u044C\u043D\u043E\u0435 \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u0435
+      \u043D\u0430 2 \u0432 Arama. \u041D\u0435 \u0437\u0430\u043D\u0438\u043C\u0430\u0435\u0442
+      \u0441\u043B\u043E\u0442 \u0438 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u0435\u0442
+      \u043F\u043E\u0441\u043B\u0435 \u0437\u0430\u0433\u0440\u0443\u0437\u043A\u0438
+      \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u044F."
+    englishDescription: Permanently adds 2 maximum health in Arama. Uses no slot
+      and survives reloading.
+    russianHint: "\u0412\u0435\u0440\u043D\u0438\u0442\u0435\u0441\u044C \u0441 \u041A\u043E\u0440\u043D\u0435\u0432\u044B\u043C
+      \u0448\u0430\u0433\u043E\u043C \u0432 \u0432\u0435\u0440\u0445\u043D\u0438\u0435
+      \u0437\u0430\u043F\u0430\u0434\u043D\u044B\u0435 \u0440\u0443\u0438\u043D\u044B."
+    englishHint: Return to the upper western ruins with Rootstep.
+    category: 2
+    icon: {fileID: 21300000, guid: 72b8ed3c4c5b2054cae304ab3161dc0b, type: 3}
+  - id: arama.seed-core
+    rune: +1
+    russianName: "\u0421\u0435\u0440\u0434\u0446\u0435\u0432\u0438\u043D\u0430"
+    englishName: Seed Core
+    russianDescription: "\u0414\u043E\u0431\u0430\u0432\u043B\u044F\u0435\u0442 \u0447\u0435\u0442\u0432\u0451\u0440\u0442\u044B\u0439
+      \u0437\u0430\u0440\u044F\u0434 \u0422\u0435\u0440\u043D\u043E\u0432\u043E\u0433\u043E
+      \u043F\u043E\u0431\u0435\u0433\u0430. \u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435
+      \u043E\u0434\u043D\u043E\u0433\u043E \u0437\u0430\u0440\u044F\u0434\u0430 \u0437\u0430\u043D\u0438\u043C\u0430\u0435\u0442
+      2,5 \u0441\u0435\u043A\u0443\u043D\u0434\u044B \u0432\u043C\u0435\u0441\u0442\u043E
+      2."
+    englishDescription: Adds a fourth Thornshoot charge. Each charge regrows in 2.5
+      seconds instead of 2.
+    russianHint: "\u041F\u043E\u0434\u043D\u0438\u043C\u0438\u0442\u0435\u0441\u044C
+      \u043A \u0442\u0430\u0439\u043D\u043E\u043C\u0443 \u0430\u043B\u0442\u0430\u0440\u044E
+      \u043F\u043E\u0434 \u0441\u0442\u0430\u0440\u044B\u043C \u043C\u043E\u0441\u0442\u043E\u043C."
+    englishHint: Climb to the hidden altar beneath the old bridge.
+    category: 2
+    icon: {fileID: 21300000, guid: 828f24c56d8115840939c185b37a4582, type: 3}
+  - id: arama.regent-seal
+    rune: +10
+    russianName: "\u041F\u0435\u0447\u0430\u0442\u044C \u0420\u0435\u0433\u0435\u043D\u0442\u0430"
+    englishName: Regent's seal
+    russianDescription: "\u041F\u043E\u0441\u0442\u043E\u044F\u043D\u043D\u043E \u0443\u0441\u0438\u043B\u0438\u0432\u0430\u0435\u0442
+      \u043E\u0431\u044B\u0447\u043D\u044B\u0439 \u0443\u0434\u0430\u0440 \u043C\u0435\u0447\u043E\u043C
+      \u043D\u0430 10 \u0443\u0440\u043E\u043D\u0430 \u0432 Arama. \u0422\u0435\u0440\u043D\u043E\u0432\u044B\u0439
+      \u0443\u0434\u0430\u0440 \u0442\u0430\u043A\u0436\u0435 \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442
+      \u044D\u0442\u043E \u0443\u0441\u0438\u043B\u0435\u043D\u0438\u0435."
+    englishDescription: Permanently adds 10 basic sword damage in Arama. Thorn cleave
+      benefits from this upgrade too.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439\u0442\u0435 \u0432\u0435\u0440\u0445\u043D\u0438\u0439
+      \u043F\u0443\u0442\u044C \u0432\u043E\u0441\u0442\u043E\u0447\u043D\u0435\u0435
+      \u0430\u0440\u0435\u043D\u044B \u043F\u043E\u0441\u043B\u0435 \u043F\u043E\u0431\u0435\u0434\u044B."
+    englishHint: Explore the upper trail east of the arena after victory.
+    category: 2
+    icon: {fileID: 21300000, guid: 68730af59f483ae4ea60304085395fb0, type: 3}
+  - id: rootdash
+    rune: "\xBB"
+    russianName: "\u041A\u043E\u0440\u043D\u0435\u0432\u043E\u0439 \u0440\u044B\u0432\u043E\u043A"
+    englishName: Root dash
+    russianDescription: "Left Ctrl: \u043A\u043E\u0440\u043E\u0442\u043A\u0438\u0439
+      \u0440\u044B\u0432\u043E\u043A \u043F\u043E \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044E
+      \u0432\u0437\u0433\u043B\u044F\u0434\u0430. \u041E\u0442\u043A\u0430\u0442
+      1.2 \u0441. \u041D\u0435 \u0434\u0430\u0451\u0442 \u043D\u0435\u0443\u044F\u0437\u0432\u0438\u043C\u043E\u0441\u0442\u0438
+      \u0438 \u043D\u0435 \u043F\u0440\u043E\u0445\u043E\u0434\u0438\u0442 \u0441\u043A\u0432\u043E\u0437\u044C
+      \u0441\u0442\u0435\u043D\u044B."
+    englishDescription: 'Left Ctrl: short dash in your facing direction. 1.2 s cooldown.
+      No invulnerability or passage through walls.'
+    russianHint: "\u041C\u0430\u0441\u0442\u0435\u0440\u0441\u0442\u0432\u043E II:
+      20 \u043E\u043F\u044B\u0442\u0430 \u0437\u0430 \u0443\u043D\u0438\u043A\u0430\u043B\u044C\u043D\u044B\u0435
+      \u043F\u043E\u0431\u0435\u0434\u044B."
+    englishHint: 'Mastery II: earn 20 XP from unique victories.'
+    category: 1
+    icon: {fileID: 21300000, guid: bcce6944f0ce10449821d60ba8bbdad7, type: 3}
+  - id: livingmoss
+    rune: +
+    russianName: "\u0416\u0438\u0432\u043E\u0439 \u043C\u043E\u0445"
+    englishName: Living moss
+    russianDescription: "\u0418\u0437\u0443\u0447\u0435\u043D\u043D\u043E\u0435 Q
+      \u043B\u0435\u0447\u0438\u0442 3 HP \u0432\u043C\u0435\u0441\u0442\u043E 2.
+      \u0426\u0435\u043D\u0430 \u043E\u0441\u0442\u0430\u0451\u0442\u0441\u044F 2
+      focus. \u0423\u0440\u043E\u043D \u043F\u0440\u0435\u0440\u044B\u0432\u0430\u0435\u0442
+      \u043B\u0435\u0447\u0435\u043D\u0438\u0435."
+    englishDescription: Learned Q restores 3 HP instead of 2. Still costs 2 focus.
+      Damage interrupts healing.
+    russianHint: "\u041C\u0430\u0441\u0442\u0435\u0440\u0441\u0442\u0432\u043E III:
+      50 \u043E\u043F\u044B\u0442\u0430. Q \u0438\u0437\u0443\u0447\u0430\u0435\u0442\u0441\u044F
+      \u0443 \u0425\u0440\u0430\u043D\u0438\u0442\u0435\u043B\u044F."
+    englishHint: 'Mastery III: 50 XP. Learn Q from the Keeper.'
+    category: 1
+    icon: {fileID: 21300000, guid: 43d791c9c6e71634384d659c4121c363, type: 3}
+  - id: sprout
+    rune: "\u2191"
+    russianName: "\u0420\u043E\u0441\u0442\u043E\u043A"
+    englishName: Sprout
+    russianDescription: "\u041F\u043E\u0432\u0442\u043E\u0440\u043D\u044B\u0439 Space
+      \u0432 \u0432\u043E\u0437\u0434\u0443\u0445\u0435: \u0432\u0442\u043E\u0440\u043E\u0439
+      \u043F\u0440\u044B\u0436\u043E\u043A. \u0412\u043E\u0441\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442\u0441\u044F
+      \u043F\u0440\u0438 \u043F\u0440\u0438\u0437\u0435\u043C\u043B\u0435\u043D\u0438\u0438."
+    englishDescription: Press Space again in midair for a second jump. Resets on
+      landing.
+    russianHint: "\u041F\u043E\u0431\u0435\u0434\u0438 \u041C\u0430\u0442\u0435\u0440\u044C
+      \u043A\u043E\u0440\u043D\u0435\u0439, \u0444\u0438\u043D\u0430\u043B\u044C\u043D\u043E\u0433\u043E
+      \u0431\u043E\u0441\u0441\u0430 Arama."
+    englishHint: Defeat the Mother of Roots, Arama's final boss.
+    category: 1
+    icon: {fileID: 21300000, guid: 03d7be6e7a45ffc48bb679fd67cf8a51, type: 3}
+  - id: arama.dawn-memory
+    rune: '*'
+    russianName: "\u0412\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435
+      \u0440\u0430\u0441\u0441\u0432\u0435\u0442\u0430"
+    englishName: Dawn memory
+    russianDescription: "\u042D\u0445\u043E \u043E\u0441\u0432\u043E\u0431\u043E\u0436\u0434\u0451\u043D\u043D\u043E\u0433\u043E
+      \u043B\u0435\u0441\u0430 \u0443\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442
+      \u043D\u0430 \u041C\u0435\u0434\u043D\u044B\u0435 \u0442\u043E\u043F\u0438
+      Batava.  \u0414\u0430\u0451\u0442 15 \u043E\u043F\u044B\u0442\u0430 \u043E\u0434\u0438\u043D
+      \u0440\u0430\u0437."
+    englishDescription: An echo of the freed forest points to the copper marshes
+      of Batava. Reached with the second jump. Grants 15 XP once.
+    russianHint: "\u0412\u044B\u0441\u043E\u043A\u0438\u0439 \u0443\u0441\u0442\u0443\u043F
+      \u0443 \u0420\u0430\u0441\u0441\u0432\u0435\u0442\u043D\u043E\u0439 \u0430\u0440\u043A\u0438.
+      \u041D\u0443\u0436\u0435\u043D \u0420\u043E\u0441\u0442\u043E\u043A."
+    englishHint: High ledge at the Dawn Arch. Requires Sprout.
+    category: 2
+    icon: {fileID: 21300000, guid: b47f27a91f27b7043836e0ea2c5b2e34, type: 3}
+  - id: tideanchor
+    rune: 2
+    russianName: "\u042F\u043A\u043E\u0440\u044C \u043F\u0440\u0438\u043B\u0438\u0432\u0430"
+    englishName: Tide Anchor
+    russianDescription: "\u041A\u0440\u044E\u043A \u0446\u0435\u043F\u043B\u044F\u0435\u0442\u0441\u044F
+      \u0437\u0430 \u0442\u044F\u0436\u0451\u043B\u044B\u0435 \u043A\u043E\u043B\u044C\u0446\u0430
+      \u0438 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043A\u043B\u0430\u043F\u0430\u043D\u044B
+      \u043D\u0430\u0441\u043E\u0441\u043D\u043E\u0439. \u0412\u044B\u0431\u0435\u0440\u0438
+      \u043A\u0440\u044E\u043A \u043A\u043B\u0430\u0432\u0438\u0448\u0435\u0439 2,
+      \u0443\u043A\u0430\u0436\u0438 \u043A\u043E\u043B\u044C\u0446\u043E \u0438
+      \u043D\u0430\u0436\u043C\u0438 \u041B\u041A\u041C."
+    englishDescription: Hook catches heavy rings and opens pump valves. Equip 2,
+      aim at a ring and click.
+    russianHint: "\u041F\u043E\u0431\u0435\u0434\u0438 \u041F\u0435\u0440\u0435\u0432\u043E\u0437\u0447\u0438\u043A\u0430
+      \u0442\u0440\u044F\u0441\u0438\u043D\u044B."
+    englishHint: Defeat the Marsh Ferryman.
+    category: 1
+    icon: {fileID: 21300000, guid: 91a1b28d076e4c64fa52ab411852dda4, type: 3}
+  - id: dive
+    rune: W/S
+    russianName: "\u041F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u0435"
+    englishName: Dive
+    russianDescription: "\u0412 \u0432\u043E\u0434\u0435 \u0434\u0432\u0438\u0433\u0430\u0439\u0441\u044F
+      WASD / \u0441\u0442\u0440\u0435\u043B\u043A\u0430\u043C\u0438. \u041A\u043E\u0440\u043E\u0442\u043A\u0438\u0435
+      \u0442\u043E\u043D\u043D\u0435\u043B\u0438 \u043F\u0440\u043E\u0445\u043E\u0434\u044F\u0442
+      \u0431\u0435\u0437 \u0442\u0430\u0439\u043C\u0435\u0440\u0430 \u0443\u0434\u0443\u0448\u044C\u044F."
+    englishDescription: Move through water with WASD / arrows. Short tunnels have
+      no drowning timer.
+    russianHint: "\u041F\u043E\u0431\u0435\u0434\u0438 \u0410\u0431\u0431\u0430\u0442\u0430
+      \u0440\u0436\u0430\u0432\u043E\u0433\u043E \u043A\u043E\u043B\u043E\u043A\u043E\u043B\u0430."
+    englishHint: Defeat the Abbot of the Rusted Bell.
+    category: 1
+    icon: {fileID: 21300000, guid: 72132d5dcda52d64b993323462b3c8f2, type: 3}
+  - id: copperspear
+    rune: 4
+    russianName: "\u041C\u0435\u0434\u043D\u043E\u0435 \u043A\u043E\u043F\u044C\u0451"
+    englishName: Copper spear
+    russianDescription: "4 \u2014 \u0441\u043D\u0430\u0440\u044F\u0434\u0438\u0442\u044C,
+      1 \u2014 \u043C\u0435\u0447. \u0414\u0430\u043B\u044C\u043D\u0438\u0439 \u0443\u0437\u043A\u0438\u0439
+      \u0432\u044B\u043F\u0430\u0434, \u0443\u0440\u043E\u043D 85% \u043C\u0435\u0447\u0430,
+      \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435
+      0.9 \u0441\u0435\u043A\u0443\u043D\u0434\u044B. \u0412\u043F\u043B\u043E\u0442\u043D\u0443\u044E
+      \u0441\u043B\u0430\u0431\u0435\u0435, \u0447\u0435\u043C \u043C\u0435\u0447."
+    englishDescription: 4 equip, 1 sword. Longer narrow thrust, 85% sword damage,
+      0.9 second recovery. Less effective at point blank range.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0432\u0435\u0440\u0445\u043D\u0438\u0439
+      \u043C\u043E\u0441\u0442 \u041C\u0435\u0434\u043D\u044B\u0445 \u0431\u0430\u0448\u0435\u043D."
+    englishHint: Explore the upper Copper Tower bridge.
+    category: 0
+    icon: {fileID: 21300000, guid: ac731c4400aa0274e8916d2e51b2f70c, type: 3}
+  - id: tidememory
+    rune: M
+    russianName: "\u0412\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435
+      \u043F\u0440\u0438\u043B\u0438\u0432\u0430"
+    englishName: Tide memory
+    russianDescription: "\u0422\u0430\u0439\u043D\u0438\u043A \u0432 \u0432\u0435\u0440\u0445\u043D\u0435\u0439
+      \u0437\u0430\u0432\u043E\u0434\u0438 Arama, \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B\u0439
+      \u043F\u043E\u0441\u043B\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0435\u043D\u0438\u044F
+      \u0441 \u041F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u0435\u043C.
+      \u0414\u0430\u0451\u0442 15 \u043E\u043F\u044B\u0442\u0430 \u043E\u0434\u0438\u043D
+      \u0440\u0430\u0437."
+    englishDescription: A secret in Arama upper pool reached by returning with Dive.
+      Grants 15 experience once.
+    russianHint: "\u0412\u0435\u0440\u043D\u0438\u0441\u044C \u043A \u0420\u0430\u0441\u0441\u0432\u0435\u0442\u043D\u043E\u0439
+      \u0430\u0440\u043A\u0435 \u043F\u043E\u0441\u043B\u0435 \u0410\u0431\u0431\u0430\u0442\u0430."
+    englishHint: Return to the Dawn Arch after defeating the Abbot.
+    category: 2
+    icon: {fileID: 21300000, guid: 3b98500887e3cc94eb49d3382b72afba, type: 3}
+  - id: batava.reservoir-memory
+    rune: 
+    russianName: "\u041F\u0430\u043C\u044F\u0442\u044C \u043D\u0430\u0441\u043E\u0441\u043D\u043E\u0439"
+    englishName: Pump memory
+    russianDescription: "\u0422\u0430\u0439\u043D\u0438\u043A \u043D\u0430 \u0434\u043D\u0435
+      \u043F\u0435\u0440\u0432\u043E\u0433\u043E \u0440\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440\u0430.
+      \u0414\u0430\u0451\u0442 15 \u043E\u043F\u044B\u0442\u0430."
+    englishDescription: A cache beneath the first reservoir. Grants 15 experience.
+    russianHint: "\u0412\u0435\u0440\u043D\u0438\u0441\u044C \u043A \u0440\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440\u0430\u043C
+      \u0441 \u041F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u0435\u043C."
+    englishHint: Return to the reservoirs with Dive.
+    category: 2
+    icon: {fileID: 21300000, guid: 3b98500887e3cc94eb49d3382b72afba, type: 3}
+  - id: batava.pressure-heart
+    rune: "\u25C8"
+    russianName: "\u0421\u0435\u0440\u0434\u0446\u0435 \u0434\u0430\u0432\u043B\u0435\u043D\u0438\u044F"
+    englishName: Pressure Heart
+    russianDescription: "\u0421\u0435\u0440\u0434\u0446\u0435 \u0421\u043C\u043E\u0442\u0440\u0438\u0442\u0435\u043B\u044F
+      \u0448\u043B\u044E\u0437\u0430. \u041F\u043E\u0441\u0442\u043E\u044F\u043D\u043D\u043E
+      \u0434\u0430\u0451\u0442 +2 \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u044F."
+    englishDescription: The Sluice Warden's core. Permanently grants +2 health.
+    russianHint: "\u041D\u0438\u0436\u043D\u0438\u0439 \u0448\u043B\u044E\u0437 \u043D\u0430\u0441\u043E\u0441\u043D\u043E\u0439."
+    englishHint: The pump hub's lower sluice.
+    category: 2
+    icon: {fileID: 1331838756, guid: 690ea5bdabaab7942a9898973d66ad44, type: 3}
+  - id: vesper.execution-relic
+    rune: "\u25C8"
+    russianName: "\u041E\u0441\u043A\u043E\u043B\u043E\u043A \u0437\u0430\u0442\u043C\u0435\u043D\u0438\u044F"
+    englishName: Eclipse Shard
+    russianDescription: "\u041A\u0430\u0437\u043D\u044C \u0412\u0435\u0441\u043F\u0435\u0440\u0430.
+      \u041A\u043E\u043D\u0442\u0440\u0430\u0442\u0430\u043A\u0430 \u043F\u043E\u0441\u043B\u0435
+      \u043F\u0430\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043D\u0430\u043D\u043E\u0441\u0438\u0442
+      250% \u0432\u043C\u0435\u0441\u0442\u043E 150% \u0443\u0440\u043E\u043D\u0430
+      \u0432 \u0442\u0435\u0447\u0435\u043D\u0438\u0435 1,1 \u0441."
+    englishDescription: Execute Vesper. Counterattacks after a parry deal 250% instead
+      of 150% damage for 1.1 s.
+    russianHint: 
+    englishHint: 
+    category: 2
+    icon: {fileID: -497238660, guid: 875bc6e70902991438efbd68a7a4ebc0, type: 3}
+  - id: batava.wall-cache
+    rune: "\u25C8"
+    russianName: "\u041C\u0435\u0434\u043D\u0430\u044F \u043C\u0430\u043D\u0436\u0435\u0442\u0430"
+    englishName: Copper Cuff
+    russianDescription: "\u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435
+      \u0441\u0442\u043E\u0439\u043A\u043E\u0441\u0442\u0438: 2/\u0441 \u0432\u043C\u0435\u0441\u0442\u043E
+      1,5/\u0441."
+    englishDescription: 'Guard recovery: 2/s instead of 1.5/s.'
+    russianHint: 
+    englishHint: 
+    category: 2
+    icon: {fileID: -1686504392, guid: b6df4b23f9725354eb34d99b6ab0996c, type: 3}
+  - id: arama.wall-cache
+    rune: "\u25C8"
+    russianName: "\u041E\u0441\u043A\u043E\u043B\u043E\u043A \u043A\u043E\u0440\u044B"
+    englishName: Bark Shard
+    russianDescription: "\u041F\u0430\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435
+      \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 1 \u0441\u0442\u043E\u0439\u043A\u043E\u0441\u0442\u0438
+      \u0432\u043C\u0435\u0441\u0442\u043E 0,5."
+    englishDescription: Parries restore 1 guard instead of 0.5.
+    russianHint: 
+    englishHint: 
+    category: 2
+    icon: {fileID: -1094540390, guid: b6df4b23f9725354eb34d99b6ab0996c, type: 3}
+  - id: city.dial-pulse
+    rune: G
+    russianName: "\u0421\u0435\u043A\u0443\u043D\u0434\u0430"
+    englishName: Second Hand
+    russianDescription: "G \xB7 \u041E\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442
+      \u043C\u0435\u0445\u0430\u043D\u0438\u0437\u043C\u044B \u043D\u0430 1,6 \u0441
+      \u0438 \u043F\u0440\u0435\u0440\u044B\u0432\u0430\u0435\u0442 \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0443
+      \u0447\u0430\u0441\u043E\u0432\u044B\u0445 \u0432\u0440\u0430\u0433\u043E\u0432
+      \u0440\u044F\u0434\u043E\u043C. \u0426\u0435\u043D\u0430 1 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435,
+      \u043E\u0442\u043A\u0430\u0442 8 \u0441."
+    englishDescription: "G \xB7 Freeze nearby clockwork for 1.6 s and interrupt clock
+      enemy windups. Cost 1 focus; cooldown 8 s."
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0413\u043E\u0440\u043E\u0434
+      \u043F\u043E\u0433\u0430\u0441\u0448\u0438\u0445 \u0447\u0430\u0441\u043E\u0432."
+    englishHint: Explore the City of Extinguished Clocks.
+    category: 1
+    icon: {fileID: 434203947, guid: 8d1713a1b704404409435e2aca4088cc, type: 3}
+  - id: city.retrograde
+    rune: G
+    russianName: "\u041E\u0431\u0440\u0430\u0442\u043D\u044B\u0439 \u0445\u043E\u0434"
+    englishName: Retrograde
+    russianDescription: "\u0423\u0441\u043F\u0435\u0448\u043D\u043E\u0435 \u043F\u0430\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435
+      \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u0433\u043E\u0442\u043E\u0432\u043D\u043E\u0441\u0442\u044C
+      \u0421\u0435\u043A\u0443\u043D\u0434\u044B."
+    englishDescription: A successful parry refreshes Second Hand.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0413\u043E\u0440\u043E\u0434
+      \u043F\u043E\u0433\u0430\u0441\u0448\u0438\u0445 \u0447\u0430\u0441\u043E\u0432."
+    englishHint: Explore the City of Extinguished Clocks.
+    category: 2
+    icon: {fileID: 434203947, guid: 8d1713a1b704404409435e2aca4088cc, type: 3}
+  - id: city.hourglass
+    rune: G
+    russianName: "\u041F\u0435\u0441\u043E\u0447\u043D\u044B\u0435 \u0447\u0430\u0441\u044B"
+    englishName: Hourglass
+    russianDescription: "\u0421\u0435\u043A\u0443\u043D\u0434\u0430 \u0443\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442
+      \u043C\u0435\u0445\u0430\u043D\u0438\u0437\u043C\u044B \u043D\u0430 0,6 \u0441
+      \u0434\u043E\u043B\u044C\u0448\u0435."
+    englishDescription: Second Hand freezes clockwork for 0.6 s longer.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0413\u043E\u0440\u043E\u0434
+      \u043F\u043E\u0433\u0430\u0441\u0448\u0438\u0445 \u0447\u0430\u0441\u043E\u0432."
+    englishHint: Explore the City of Extinguished Clocks.
+    category: 2
+    icon: {fileID: 1914187145, guid: 8d1713a1b704404409435e2aca4088cc, type: 3}
+  - id: city.silver-thread
+    rune: Ctrl
+    russianName: "\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u0430\u044F \u043D\u0438\u0442\u044C"
+    englishName: Silver Thread
+    russianDescription: "\u041A\u043E\u0440\u043D\u0435\u0432\u043E\u0439 \u0440\u044B\u0432\u043E\u043A
+      \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442\u0441\u044F
+      \u0437\u0430 0,85 \u0441 \u0432\u043C\u0435\u0441\u0442\u043E 1,2 \u0441. \u0421\u0430\u043C
+      \u0440\u044B\u0432\u043E\u043A \u0438\u0437\u0443\u0447\u0430\u0435\u0442\u0441\u044F
+      \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u043E."
+    englishDescription: Root dash cooldown becomes 0.85 s instead of 1.2 s. Learn
+      the dash separately.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0413\u043E\u0440\u043E\u0434
+      \u043F\u043E\u0433\u0430\u0441\u0448\u0438\u0445 \u0447\u0430\u0441\u043E\u0432."
+    englishHint: Explore the City of Extinguished Clocks.
+    category: 2
+    icon: {fileID: -1354661809, guid: 8d1713a1b704404409435e2aca4088cc, type: 3}
+  - id: city.counterweight-cache
+    rune: 
+    russianName: "\u0420\u0435\u0433\u0443\u043B\u044F\u0442\u043E\u0440"
+    englishName: Regulator
+    russianDescription: "\u0421\u0435\u043A\u0443\u043D\u0434\u0430: \u043E\u0442\u043A\u0430\u0442
+      7 \u0441 \u0432\u043C\u0435\u0441\u0442\u043E 8 \u0441."
+    englishDescription: 'Second Hand cooldown: 7 s instead of 8 s.'
+    russianHint: "\u0412\u0435\u0440\u0445\u043D\u044F\u044F \u043D\u0438\u0448\u0430
+      \u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u043E\u0439."
+    englishHint: The upper workshop alcove.
+    category: 2
+    icon: {fileID: -979434459, guid: a50c6eaa89a439c45a0048a05629878a, type: 3}
+  - id: zero.root-memory
+    rune: 
+    russianName: "\u041F\u0430\u043C\u044F\u0442\u044C \u041A\u043E\u0440\u043D\u044F"
+    englishName: Root Memory
+    russianDescription: "\u041F\u0440\u0438 \u043D\u0430\u0445\u043E\u0434\u043A\u0435
+      \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u0435
+      \u0438 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435."
+    englishDescription: Restores health and focus when found.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0438\u0441\u043F\u044B\u0442\u0430\u043D\u0438\u044F
+      \u041D\u0443\u043B\u0435\u0432\u043E\u0433\u043E \u0447\u0430\u0441\u0430."
+    englishHint: Explore the Zero Hour trials.
+    category: 2
+    icon: {fileID: 21300000, guid: b47f27a91f27b7043836e0ea2c5b2e34, type: 3}
+  - id: zero.copper-memory
+    rune: 
+    russianName: "\u041F\u0430\u043C\u044F\u0442\u044C \u041C\u0435\u0434\u0438"
+    englishName: Copper Memory
+    russianDescription: "\u041F\u0440\u0438 \u043D\u0430\u0445\u043E\u0434\u043A\u0435
+      \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u0435
+      \u0438 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435."
+    englishDescription: Restores health and focus when found.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0438\u0441\u043F\u044B\u0442\u0430\u043D\u0438\u044F
+      \u041D\u0443\u043B\u0435\u0432\u043E\u0433\u043E \u0447\u0430\u0441\u0430."
+    englishHint: Explore the Zero Hour trials.
+    category: 2
+    icon: {fileID: 21300000, guid: 3b98500887e3cc94eb49d3382b72afba, type: 3}
+  - id: zero.dial-memory
+    rune: 
+    russianName: "\u041F\u0430\u043C\u044F\u0442\u044C \u0421\u0442\u0440\u0435\u043B\u043A\u0438"
+    englishName: Dial Memory
+    russianDescription: "\u041F\u0440\u0438 \u043D\u0430\u0445\u043E\u0434\u043A\u0435
+      \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u0435
+      \u0438 \u0441\u043E\u0441\u0440\u0435\u0434\u043E\u0442\u043E\u0447\u0435\u043D\u0438\u0435."
+    englishDescription: Restores health and focus when found.
+    russianHint: "\u0418\u0441\u0441\u043B\u0435\u0434\u0443\u0439 \u0438\u0441\u043F\u044B\u0442\u0430\u043D\u0438\u044F
+      \u041D\u0443\u043B\u0435\u0432\u043E\u0433\u043E \u0447\u0430\u0441\u0430."
+    englishHint: Explore the Zero Hour trials.
+    category: 2
+    icon: {fileID: 1914187145, guid: 8d1713a1b704404409435e2aca4088cc, type: 3}

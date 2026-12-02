@@ -1,0 +1,667 @@
+fileFormatVersion: 2
+guid: e011a9e2ac271f443a6ffbeccf77c67f
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VesperSkillsV200
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 818
+        width: 362
+        height: 266
+      alignment: 9
+      pivot: {x: 0.5, y: 0.011278195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138, y: -90}
+        - {x: -99, y: 66}
+        - {x: -72, y: 84}
+        - {x: -70, y: 85}
+        - {x: -57, y: 90}
+        - {x: -54, y: 91}
+        - {x: -12, y: 96}
+        - {x: -5, y: 96}
+        - {x: -1, y: 95}
+        - {x: 2, y: 94}
+        - {x: 7, y: 92}
+        - {x: 11, y: 89}
+        - {x: 16, y: 84}
+        - {x: 129, y: -105}
+        - {x: 129, y: -108}
+        - {x: 128, y: -110}
+        - {x: 122, y: -116}
+        - {x: 114, y: -120}
+        - {x: 108, y: -122}
+        - {x: 101, y: -123}
+        - {x: 49, y: -130}
+        - {x: -63, y: -131}
+        - {x: -90, y: -131}
+        - {x: -95, y: -130}
+        - {x: -98, y: -129}
+        - {x: -125, y: -117}
+        - {x: -138, y: -102}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fe9a6e3c58342b419316d7856da207a
+      internalID: -1937027126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV201
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 817
+        width: 362
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014981274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed9c8c528f741624e902a7c25cfac9ce
+      internalID: -642264803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV202
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 817
+        width: 362
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014981274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6de69b9209d6ff4887d7f89a6b38614
+      internalID: 1582738571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV203
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 817
+        width: 362
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014981274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -136, y: -82.5}
+        - {x: -92, y: 59.5}
+        - {x: -91, y: 62.5}
+        - {x: -89, y: 65.5}
+        - {x: -75, y: 80.5}
+        - {x: -74, y: 81.5}
+        - {x: -70, y: 84.5}
+        - {x: -61, y: 90.5}
+        - {x: -57, y: 92.5}
+        - {x: -52, y: 93.5}
+        - {x: -7, y: 96.5}
+        - {x: 4, y: 96.5}
+        - {x: 7, y: 95.5}
+        - {x: 15, y: 91.5}
+        - {x: 19, y: 88.5}
+        - {x: 21, y: 86.5}
+        - {x: 130, y: -104.5}
+        - {x: 130, y: -107.5}
+        - {x: 129, y: -109.5}
+        - {x: 123, y: -115.5}
+        - {x: 118, y: -118.5}
+        - {x: 114, y: -120.5}
+        - {x: 110, y: -121.5}
+        - {x: 105, y: -122.5}
+        - {x: 50, y: -129.5}
+        - {x: -68, y: -131.5}
+        - {x: -84, y: -131.5}
+        - {x: -92, y: -130.5}
+        - {x: -98, y: -127.5}
+        - {x: -129, y: -103.5}
+        - {x: -136, y: -86.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6899597249b50549af4b7cc80bf2a3e
+      internalID: 1875823105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV204
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 556
+        width: 362
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0116731515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -169, y: -80.5}
+        - {x: -167, y: -74.5}
+        - {x: -102, y: 56.5}
+        - {x: -101, y: 58.5}
+        - {x: -99, y: 61.5}
+        - {x: -89, y: 73.5}
+        - {x: -88, y: 74.5}
+        - {x: -65, y: 85.5}
+        - {x: -62, y: 86.5}
+        - {x: -58, y: 87.5}
+        - {x: -54, y: 87.5}
+        - {x: -3, y: 80.5}
+        - {x: 3, y: 79.5}
+        - {x: 7, y: 78.5}
+        - {x: 13, y: 75.5}
+        - {x: 20, y: 68.5}
+        - {x: 118, y: -111.5}
+        - {x: 119, y: -113.5}
+        - {x: 120, y: -117.5}
+        - {x: 120, y: -122.5}
+        - {x: 118, y: -123.5}
+        - {x: 115, y: -124.5}
+        - {x: -85, y: -126.5}
+        - {x: -106, y: -126.5}
+        - {x: -111, y: -125.5}
+        - {x: -115, y: -124.5}
+        - {x: -169, y: -97.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f15efa7fd19b55348a86354478fe1331
+      internalID: -915394559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV205
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 556
+        width: 362
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0116731515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fdccf6d144240742bffac9b5aef3c81
+      internalID: 377622731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV206
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 556
+        width: 362
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0116731515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64695c7782a06f1429e3310bbd0f7a47
+      internalID: -940652265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV207
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 556
+        width: 362
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0116731515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -153, y: -58.5}
+        - {x: -99, y: 49.5}
+        - {x: -92, y: 55.5}
+        - {x: -74, y: 67.5}
+        - {x: -70, y: 69.5}
+        - {x: -66, y: 70.5}
+        - {x: -17, y: 71.5}
+        - {x: -3, y: 71.5}
+        - {x: 164, y: 25.5}
+        - {x: 164, y: 22.5}
+        - {x: 163, y: 20.5}
+        - {x: 69, y: -123.5}
+        - {x: 68, y: -124.5}
+        - {x: 64, y: -125.5}
+        - {x: -97, y: -126.5}
+        - {x: -124, y: -126.5}
+        - {x: -128, y: -125.5}
+        - {x: -130, y: -124.5}
+        - {x: -131, y: -123.5}
+        - {x: -147, y: -93.5}
+        - {x: -153, y: -62.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e681d268fe6ed624791a81b446f0ba07
+      internalID: -385790738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV208
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 323
+        width: 362
+        height: 219
+      alignment: 9
+      pivot: {x: 0.5, y: -0.23744293}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -141, y: -94.5}
+        - {x: -136, y: -34.5}
+        - {x: -114, y: 1.5}
+        - {x: -113, y: 2.5}
+        - {x: -50, y: 50.5}
+        - {x: -47, y: 52.5}
+        - {x: -26, y: 61.5}
+        - {x: -22, y: 62.5}
+        - {x: -12, y: 62.5}
+        - {x: -8, y: 61.5}
+        - {x: 57, y: 39.5}
+        - {x: 61, y: 37.5}
+        - {x: 71, y: 26.5}
+        - {x: 72, y: 22.5}
+        - {x: 96, y: -87.5}
+        - {x: 96, y: -94.5}
+        - {x: 95, y: -95.5}
+        - {x: 93, y: -96.5}
+        - {x: -136, y: -107.5}
+        - {x: -140, y: -107.5}
+        - {x: -141, y: -104.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1abdc2ef585d174db4b87fd580ed470
+      internalID: -226912511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV209
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 335
+        width: 362
+        height: 207
+      alignment: 9
+      pivot: {x: 0.5, y: -0.30917874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1a12ed14e1a8df429b68ba4c1cb0d50
+      internalID: -322567787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV210
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 335
+        width: 362
+        height: 207
+      alignment: 9
+      pivot: {x: 0.5, y: -0.30917874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f6d9ebb252457849981436a8d2e0405
+      internalID: 2110373433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV211
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 328
+        width: 362
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.014018691}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -158, y: -67}
+        - {x: -153, y: -55}
+        - {x: -151, y: -51}
+        - {x: -95, y: 54}
+        - {x: -93, y: 57}
+        - {x: -90, y: 60}
+        - {x: -88, y: 61}
+        - {x: -67, y: 68}
+        - {x: -60, y: 70}
+        - {x: -16, y: 75}
+        - {x: -9, y: 75}
+        - {x: -5, y: 74}
+        - {x: -2, y: 73}
+        - {x: 4, y: 70}
+        - {x: 8, y: 67}
+        - {x: 12, y: 63}
+        - {x: 130, y: -69}
+        - {x: 130, y: -72}
+        - {x: 129, y: -74}
+        - {x: 123, y: -80}
+        - {x: 120, y: -82}
+        - {x: 116, y: -84}
+        - {x: 110, y: -86}
+        - {x: 106, y: -87}
+        - {x: 28, y: -103}
+        - {x: 22, y: -104}
+        - {x: -84, y: -105}
+        - {x: -114, y: -105}
+        - {x: -119, y: -104}
+        - {x: -139, y: -93}
+        - {x: -158, y: -72}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a7b262cf050114a9a6147cad286ea7
+      internalID: -151575667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV212
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 362
+        height: 288
+      alignment: 9
+      pivot: {x: 0.5, y: 0.010416667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 036aab7fb853b644485b924c5abb8a66
+      internalID: 1730296666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV213
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 14
+        width: 362
+        height: 290
+      alignment: 9
+      pivot: {x: 0.5, y: 0.013793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10fed7eba66b3204fbd00819d70dfe11
+      internalID: 1331549641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV214
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 14
+        width: 362
+        height: 288
+      alignment: 9
+      pivot: {x: 0.5, y: 0.013888889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6874717188c87aa4aa9978481fadfc43
+      internalID: 514065445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperSkillsV215
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 15
+        width: 362
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.01171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -131, y: -67}
+        - {x: -126, y: -47}
+        - {x: -90, y: 70}
+        - {x: -89, y: 73}
+        - {x: -88, y: 75}
+        - {x: -84, y: 79}
+        - {x: -61, y: 95}
+        - {x: -58, y: 97}
+        - {x: -56, y: 98}
+        - {x: -51, y: 99}
+        - {x: -14, y: 101}
+        - {x: 3, y: 101}
+        - {x: 11, y: 97}
+        - {x: 15, y: 94}
+        - {x: 17, y: 92}
+        - {x: 131, y: -95}
+        - {x: 131, y: -99}
+        - {x: 126, y: -104}
+        - {x: 120, y: -108}
+        - {x: 118, y: -109}
+        - {x: 115, y: -110}
+        - {x: 111, y: -111}
+        - {x: 53, y: -124}
+        - {x: 45, y: -125}
+        - {x: -61, y: -126}
+        - {x: -86, y: -126}
+        - {x: -90, y: -125}
+        - {x: -92, y: -124}
+        - {x: -124, y: -101}
+        - {x: -131, y: -75}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a24e12c0db06a124f93e5a01a78eee1a
+      internalID: 917466854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      VesperSkillsV200: -1937027126
+      VesperSkillsV201: -642264803
+      VesperSkillsV202: 1582738571
+      VesperSkillsV203: 1875823105
+      VesperSkillsV204: -915394559
+      VesperSkillsV205: 377622731
+      VesperSkillsV206: -940652265
+      VesperSkillsV207: -385790738
+      VesperSkillsV208: -226912511
+      VesperSkillsV209: -322567787
+      VesperSkillsV210: 2110373433
+      VesperSkillsV211: -151575667
+      VesperSkillsV212: 1730296666
+      VesperSkillsV213: 1331549641
+      VesperSkillsV214: 514065445
+      VesperSkillsV215: 917466854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

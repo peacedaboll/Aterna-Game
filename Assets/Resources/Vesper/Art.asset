@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 855630d80a3c2c64097eac89b7ea116c, type: 3}
+  m_Name: Art
+  m_EditorClassIdentifier: 
+  frames:
+  - {fileID: 1882032299, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: -552061784, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: 1669345411, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: 1551398391, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: 1833870430, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: -829600275, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: 2143125954, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: 1782287118, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: 1814810047, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: -878726533, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: -310992343, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  - {fileID: 1047784097, guid: 4d8f1b0115c6a5541bef80c7d26979b1, type: 3}
+  paintBounds:
+  - m_Center: {x: 0.28999996, y: 1.495, z: 0}
+    m_Extent: {x: 1.29, y: 1.495, z: 0}
+  - m_Center: {x: 0.13000011, y: 1.455, z: 0}
+    m_Extent: {x: 1.44, y: 1.455, z: 0}
+  - m_Center: {x: 0.125, y: 1.655, z: 0}
+    m_Extent: {x: 1.455, y: 1.655, z: 0}
+  - m_Center: {x: -0.059999943, y: 1.35, z: 0}
+    m_Extent: {x: 1.6800001, y: 1.35, z: 0}
+  - m_Center: {x: -0.01999998, y: 1.545, z: 0}
+    m_Extent: {x: 1.37, y: 1.545, z: 0}
+  - m_Center: {x: 0.044999957, y: 1.035, z: 0}
+    m_Extent: {x: 1.7249999, y: 1.035, z: 0}
+  - m_Center: {x: 0.22500002, y: 1.595, z: 0}
+    m_Extent: {x: 1.585, y: 1.595, z: 0}
+  - m_Center: {x: -0.01999998, y: 1.01, z: 0}
+    m_Extent: {x: 1.79, y: 1.01, z: 0}
+  - m_Center: {x: -0.10500002, y: 1.32, z: 0}
+    m_Extent: {x: 1.475, y: 1.33, z: 0}
+  - m_Center: {x: -0.15499997, y: 1.5, z: 0}
+    m_Extent: {x: 1.5350001, y: 1.5, z: 0}
+  - m_Center: {x: -0.15999997, y: 1.375, z: 0}
+    m_Extent: {x: 1.4200001, y: 1.375, z: 0}
+  - m_Center: {x: -0.22000003, y: 1.49, z: 0}
+    m_Extent: {x: 1.3299999, y: 1.49, z: 0}
+  authoredPortrait: {fileID: -497238660, guid: 875bc6e70902991438efbd68a7a4ebc0, type: 3}

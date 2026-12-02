@@ -26,6 +26,8 @@ public class CameraFollow2D : MonoBehaviour
     [SerializeField] private bool followOutsideBounds = true;
 
     private float facingDirection = 1f;
+    public float? AreaHeightOverride { get; set; }
+    public float? AreaXOverride { get; set; }
 
     private void Awake()
     {
@@ -56,10 +58,12 @@ public class CameraFollow2D : MonoBehaviour
         }
 
         // --- Y ---
+        if(AreaXOverride.HasValue)targetX=AreaXOverride.Value;
         float targetY = followY
             ? target.position.y + offset.y
             : lockedY;
 
+        if (AreaHeightOverride.HasValue) targetY = AreaHeightOverride.Value;
         Vector3 desiredPosition = new Vector3(
             targetX,
             targetY,

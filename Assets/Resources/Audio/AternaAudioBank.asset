@@ -1,0 +1,335 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c9d0e62cdfa7c04ea7b0773b0344063, type: 3}
+  m_Name: AternaAudioBank
+  m_EditorClassIdentifier: 
+  menuMusic: {fileID: 8300000, guid: 758a9c63eafed32498ba316b30ea5331, type: 3}
+  explorationMusic: {fileID: 8300000, guid: b1c0bdec96016524c927e238db4c0c2e, type: 3}
+  bossMusic: {fileID: 8300000, guid: 7176739e4cb86574f86fa513c5ceaa48, type: 3}
+  menuGain: 0.23055238
+  explorationGain: 0.25304952
+  bossGain: 0.19953631
+  crossfadeSeconds: 1.4
+  cues:
+  - id: 0
+    clips:
+    - {fileID: 8300000, guid: 6305dc916d1014a498f20dc01b6439e7, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.08
+    pitch: {x: 1.12, y: 1.12}
+    minimumInterval: 0.08
+    ui: 1
+  - id: 1
+    clips:
+    - {fileID: 8300000, guid: a416f47ecbd825245812db6b0235dd11, type: 3}
+    calibration:
+    - 0.8000488
+    gain: 0.28
+    pitch: {x: 1, y: 1}
+    minimumInterval: 0.06
+    ui: 1
+  - id: 2
+    clips:
+    - {fileID: 8300000, guid: a416f47ecbd825245812db6b0235dd11, type: 3}
+    calibration:
+    - 0.8000488
+    gain: 0.1
+    pitch: {x: 1.2, y: 1.2}
+    minimumInterval: 0.12
+    ui: 1
+  - id: 3
+    clips:
+    - {fileID: 8300000, guid: 902b2f829ac43ed45ad639f612edaa3f, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.2
+    pitch: {x: 1, y: 1}
+    minimumInterval: 0.2
+    ui: 1
+  - id: 4
+    clips:
+    - {fileID: 8300000, guid: 2887f19e1e8814f43abb608b8aed1614, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.18
+    pitch: {x: 1, y: 1}
+    minimumInterval: 0.2
+    ui: 1
+  - id: 5
+    clips:
+    - {fileID: 8300000, guid: ec04a3abe518b224ca1ac6931e18e69d, type: 3}
+    - {fileID: 8300000, guid: e695d2372e6f2f84d86b31b22731aee1, type: 3}
+    - {fileID: 8300000, guid: d7da939e56ac11f4b99ea2fef69124ba, type: 3}
+    - {fileID: 8300000, guid: dcd0b8ac2e5740c4189cee4829ec3518, type: 3}
+    calibration:
+    - 0.80002445
+    - 0.80002445
+    - 0.80002445
+    - 0.80002445
+    gain: 0.3
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.12
+    ui: 0
+  - id: 6
+    clips:
+    - {fileID: 8300000, guid: 3030a04c26fd5d542a58ef8a3f7821e2, type: 3}
+    - {fileID: 8300000, guid: 0e26524c617a8d74590fe25842c89bc4, type: 3}
+    calibration:
+    - 0.80002445
+    - 0.8000488
+    gain: 0.25
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.15
+    ui: 0
+  - id: 7
+    clips:
+    - {fileID: 8300000, guid: d7da939e56ac11f4b99ea2fef69124ba, type: 3}
+    - {fileID: 8300000, guid: dcd0b8ac2e5740c4189cee4829ec3518, type: 3}
+    calibration:
+    - 0.80002445
+    - 0.80002445
+    gain: 0.45
+    pitch: {x: 0.8, y: 0.9}
+    minimumInterval: 0.15
+    ui: 0
+  - id: 8
+    clips:
+    - {fileID: 8300000, guid: 3167f953807e3184d82bc4f66d26c3ac, type: 3}
+    - {fileID: 8300000, guid: f3265e88971096048979e0ced5f08622, type: 3}
+    calibration:
+    - 0.80002445
+    - 0.80002445
+    gain: 0.48
+    pitch: {x: 0.85, y: 0.98}
+    minimumInterval: 0.15
+    ui: 0
+  - id: 9
+    clips:
+    - {fileID: 8300000, guid: d6a4a2f34cd506f4396f1ad1efd82a71, type: 3}
+    calibration:
+    - 0.8000488
+    gain: 0.45
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.04
+    ui: 0
+  - id: 10
+    clips:
+    - {fileID: 8300000, guid: d6a4a2f34cd506f4396f1ad1efd82a71, type: 3}
+    calibration:
+    - 0.8000488
+    gain: 0.42
+    pitch: {x: 0.7, y: 0.8}
+    minimumInterval: 0.1
+    ui: 0
+  - id: 11
+    clips:
+    - {fileID: 8300000, guid: 8aa4c32aa9aa53d4bb8f7fb676025235, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.5
+    pitch: {x: 0.65, y: 0.65}
+    minimumInterval: 0.5
+    ui: 1
+  - id: 12
+    clips:
+    - {fileID: 8300000, guid: df0b78c4b3c39424a982c2a6ea2fe07a, type: 3}
+    calibration:
+    - 0.7356226
+    gain: 0.22
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.12
+    ui: 0
+  - id: 13
+    clips:
+    - {fileID: 8300000, guid: ff552955ad73e37459c985c57f822eee, type: 3}
+    calibration:
+    - 0.64191175
+    gain: 0.32
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.08
+    ui: 0
+  - id: 14
+    clips:
+    - {fileID: 8300000, guid: b4c72f3a441e48243b6124e07910515f, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.22
+    pitch: {x: 1.15, y: 1.2}
+    minimumInterval: 0.25
+    ui: 0
+  - id: 15
+    clips:
+    - {fileID: 8300000, guid: 6e433cd74e1a1cb489cd016979c06cec, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.25
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.25
+    ui: 0
+  - id: 16
+    clips:
+    - {fileID: 8300000, guid: 7888dbee532b4f64a930f6161dc2aaa2, type: 3}
+    - {fileID: 8300000, guid: 9f060438c986c844abc2c093a00dbc26, type: 3}
+    calibration:
+    - 0.80002445
+    - 0.80002445
+    gain: 0.44
+    pitch: {x: 1.12, y: 1.22}
+    minimumInterval: 0.15
+    ui: 0
+  - id: 17
+    clips:
+    - {fileID: 8300000, guid: 7888dbee532b4f64a930f6161dc2aaa2, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.25
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.04
+    ui: 0
+  - id: 18
+    clips:
+    - {fileID: 8300000, guid: 82ef3e4198606784d958eb220c37c2ad, type: 3}
+    calibration:
+    - 0.8000488
+    gain: 0.4
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.2
+    ui: 0
+  - id: 19
+    clips:
+    - {fileID: 8300000, guid: b1987c0d36771bc4092e700f78ca7646, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.22
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.12
+    ui: 0
+  - id: 20
+    clips:
+    - {fileID: 8300000, guid: c31f16d9786f694428a946b95e481f8d, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.4
+    pitch: {x: 1, y: 1}
+    minimumInterval: 0.12
+    ui: 1
+  - id: 21
+    clips:
+    - {fileID: 8300000, guid: b0d7faea18b9b8644b09da509400025e, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.5
+    pitch: {x: 0.85, y: 0.85}
+    minimumInterval: 0.3
+    ui: 1
+  - id: 22
+    clips:
+    - {fileID: 8300000, guid: c31f16d9786f694428a946b95e481f8d, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.3
+    pitch: {x: 0.8, y: 0.8}
+    minimumInterval: 1
+    ui: 1
+  - id: 23
+    clips:
+    - {fileID: 8300000, guid: 106247694008d614d94916a5cbcc5464, type: 3}
+    - {fileID: 8300000, guid: b88daf01379f1d9488ea4eef36260136, type: 3}
+    calibration:
+    - 0.80002445
+    - 0.8000488
+    gain: 0.25
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.2
+    ui: 0
+  - id: 24
+    clips:
+    - {fileID: 8300000, guid: 9f060438c986c844abc2c093a00dbc26, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.38
+    pitch: {x: 0.8, y: 0.9}
+    minimumInterval: 0.12
+    ui: 0
+  - id: 25
+    clips:
+    - {fileID: 8300000, guid: c6c4158d3e919f14f987c23dde9bf46c, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.45
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.12
+    ui: 0
+  - id: 26
+    clips:
+    - {fileID: 8300000, guid: 7888dbee532b4f64a930f6161dc2aaa2, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.45
+    pitch: {x: 0.7, y: 0.8}
+    minimumInterval: 0.08
+    ui: 0
+  - id: 27
+    clips:
+    - {fileID: 8300000, guid: ff9a2c48d4314f341ab405f703a6fb93, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.4
+    pitch: {x: 0.65, y: 0.65}
+    minimumInterval: 0.5
+    ui: 0
+  - id: 28
+    clips:
+    - {fileID: 8300000, guid: ece4b931163cdc24691df8cc06905777, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.38
+    pitch: {x: 0.75, y: 0.8}
+    minimumInterval: 0.4
+    ui: 0
+  - id: 29
+    clips:
+    - {fileID: 8300000, guid: 8aa4c32aa9aa53d4bb8f7fb676025235, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.6
+    pitch: {x: 0.7, y: 0.7}
+    minimumInterval: 0.3
+    ui: 0
+  - id: 30
+    clips:
+    - {fileID: 8300000, guid: b4c72f3a441e48243b6124e07910515f, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.5
+    pitch: {x: 0.6, y: 0.65}
+    minimumInterval: 0.3
+    ui: 0
+  - id: 31
+    clips:
+    - {fileID: 8300000, guid: 248cb1d9aa4e35e48a94a71072051a3f, type: 3}
+    calibration:
+    - 0.8000488
+    gain: 0.48
+    pitch: {x: 0.65, y: 0.65}
+    minimumInterval: 1
+    ui: 1
+  - id: 32
+    clips:
+    - {fileID: 8300000, guid: b0d7faea18b9b8644b09da509400025e, type: 3}
+    calibration:
+    - 0.80002445
+    gain: 0.48
+    pitch: {x: 1, y: 1}
+    minimumInterval: 1
+    ui: 1

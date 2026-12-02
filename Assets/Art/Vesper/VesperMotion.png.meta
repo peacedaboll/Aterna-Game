@@ -1,0 +1,709 @@
+fileFormatVersion: 2
+guid: 4d8f1b0115c6a5541bef80c7d26979b1
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VesperMotion00
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 763
+        width: 264
+        height: 305
+      alignment: 9
+      pivot: {x: 0.3901515, y: 0.009836066}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -130, y: -98.5}
+        - {x: -123, y: 13.5}
+        - {x: -110, y: 100.5}
+        - {x: -100, y: 116.5}
+        - {x: -91, y: 125.5}
+        - {x: -77, y: 135.5}
+        - {x: -61, y: 145.5}
+        - {x: -56, y: 148.5}
+        - {x: -54, y: 149.5}
+        - {x: -50, y: 150.5}
+        - {x: -38, y: 150.5}
+        - {x: -34, y: 149.5}
+        - {x: -31, y: 148.5}
+        - {x: -28, y: 146.5}
+        - {x: -24, y: 143.5}
+        - {x: -22, y: 141.5}
+        - {x: 130, y: -118.5}
+        - {x: 130, y: -121.5}
+        - {x: 126, y: -125.5}
+        - {x: 120, y: -128.5}
+        - {x: 117, y: -129.5}
+        - {x: 113, y: -130.5}
+        - {x: 107, y: -131.5}
+        - {x: 3, y: -148.5}
+        - {x: -44, y: -150.5}
+        - {x: -65, y: -150.5}
+        - {x: -74, y: -149.5}
+        - {x: -108, y: -139.5}
+        - {x: -130, y: -103.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c1e7a236556d4438045652a71b4f37
+      internalID: 1882032299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion01
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 764
+        width: 294
+        height: 297
+      alignment: 9
+      pivot: {x: 0.45578232, y: 0.01010101}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -145, y: -67.5}
+        - {x: -97, y: 103.5}
+        - {x: -95, y: 107.5}
+        - {x: -94, y: 108.5}
+        - {x: -74, y: 126.5}
+        - {x: -62, y: 133.5}
+        - {x: -37, y: 145.5}
+        - {x: -33, y: 146.5}
+        - {x: -23, y: 146.5}
+        - {x: -18, y: 145.5}
+        - {x: -10, y: 141.5}
+        - {x: -4, y: 135.5}
+        - {x: 145, y: -90.5}
+        - {x: 145, y: -94.5}
+        - {x: 144, y: -96.5}
+        - {x: 142, y: -98.5}
+        - {x: 138, y: -101.5}
+        - {x: 135, y: -103.5}
+        - {x: 127, y: -107.5}
+        - {x: 30, y: -143.5}
+        - {x: 27, y: -144.5}
+        - {x: -64, y: -146.5}
+        - {x: -92, y: -146.5}
+        - {x: -104, y: -145.5}
+        - {x: -108, y: -144.5}
+        - {x: -134, y: -97.5}
+        - {x: -145, y: -72.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeba13372eedc5844a5a798686e184e7
+      internalID: -552061784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion02
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 765
+        width: 297
+        height: 293
+      alignment: 9
+      pivot: {x: 0.45791245, y: -0.13993174}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -146.5, y: -74.5}
+        - {x: -143.5, y: -40.5}
+        - {x: -94.5, y: 104.5}
+        - {x: -80.5, y: 119.5}
+        - {x: -78.5, y: 121.5}
+        - {x: -58.5, y: 133.5}
+        - {x: -40.5, y: 143.5}
+        - {x: -37.5, y: 144.5}
+        - {x: -21.5, y: 144.5}
+        - {x: -18.5, y: 143.5}
+        - {x: -12.5, y: 140.5}
+        - {x: -6.5, y: 134.5}
+        - {x: 146.5, y: -89.5}
+        - {x: 146.5, y: -93.5}
+        - {x: 140.5, y: -99.5}
+        - {x: 137.5, y: -101.5}
+        - {x: 133.5, y: -103.5}
+        - {x: 33.5, y: -142.5}
+        - {x: 30.5, y: -143.5}
+        - {x: 26.5, y: -144.5}
+        - {x: -112.5, y: -144.5}
+        - {x: -129.5, y: -127.5}
+        - {x: -142.5, y: -105.5}
+        - {x: -143.5, y: -103.5}
+        - {x: -145.5, y: -96.5}
+        - {x: -146.5, y: -79.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c1f57c895a04dd40b55b0496a51f772
+      internalID: 1669345411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion03
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 765
+        width: 342
+        height: 276
+      alignment: 9
+      pivot: {x: 0.51754385, y: 0.010869565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -169, y: -47}
+        - {x: -164, y: -5}
+        - {x: -161, y: 1}
+        - {x: -158, y: 6}
+        - {x: -58, y: 122}
+        - {x: -54, y: 126}
+        - {x: -52, y: 127}
+        - {x: -24, y: 136}
+        - {x: -16, y: 136}
+        - {x: 43, y: 135}
+        - {x: 49, y: 134}
+        - {x: 54, y: 132}
+        - {x: 56, y: 131}
+        - {x: 65, y: 122}
+        - {x: 169, y: -80}
+        - {x: 169, y: -84}
+        - {x: 163, y: -90}
+        - {x: 156, y: -94}
+        - {x: 154, y: -95}
+        - {x: 148, y: -97}
+        - {x: 144, y: -98}
+        - {x: -68, y: -136}
+        - {x: -89, y: -136}
+        - {x: -91, y: -135}
+        - {x: -103, y: -125}
+        - {x: -108, y: -120}
+        - {x: -169, y: -51}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4cc601a1101a842aa47289f90fe4ba
+      internalID: 1551398391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion04
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 402
+        width: 280
+        height: 315
+      alignment: 9
+      pivot: {x: 0.50714284, y: 0.00952381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138, y: -86.5}
+        - {x: -123, y: 111.5}
+        - {x: -122, y: 112.5}
+        - {x: -120, y: 113.5}
+        - {x: -66, y: 139.5}
+        - {x: -45, y: 143.5}
+        - {x: 30, y: 154.5}
+        - {x: 37, y: 155.5}
+        - {x: 66, y: 155.5}
+        - {x: 73, y: 154.5}
+        - {x: 79, y: 153.5}
+        - {x: 83, y: 152.5}
+        - {x: 86, y: 151.5}
+        - {x: 94, y: 148.5}
+        - {x: 103, y: 144.5}
+        - {x: 111, y: 139.5}
+        - {x: 119, y: 133.5}
+        - {x: 126, y: 126.5}
+        - {x: 130, y: 121.5}
+        - {x: 132, y: 118.5}
+        - {x: 136, y: 111.5}
+        - {x: 137, y: 108.5}
+        - {x: 138, y: 104.5}
+        - {x: 138, y: 100.5}
+        - {x: 115, y: -151.5}
+        - {x: 113, y: -152.5}
+        - {x: -90, y: -155.5}
+        - {x: -112, y: -155.5}
+        - {x: -116, y: -154.5}
+        - {x: -138, y: -90.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7efa9e9f585ea51418ec096a52c5c12b
+      internalID: 1833870430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion05
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 402
+        width: 351
+        height: 213
+      alignment: 9
+      pivot: {x: 0.4871795, y: 0.014084507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -173.5, y: -52.5}
+        - {x: -172.5, y: -49.5}
+        - {x: -95.5, y: 83.5}
+        - {x: -94.5, y: 84.5}
+        - {x: -70.5, y: 103.5}
+        - {x: -65.5, y: 104.5}
+        - {x: -57.5, y: 104.5}
+        - {x: -49.5, y: 103.5}
+        - {x: 0.5, y: 94.5}
+        - {x: 3.5, y: 93.5}
+        - {x: 9.5, y: 90.5}
+        - {x: 14.5, y: 85.5}
+        - {x: 173.5, y: -76.5}
+        - {x: 173.5, y: -80.5}
+        - {x: 170.5, y: -84.5}
+        - {x: 168.5, y: -86.5}
+        - {x: 164.5, y: -89.5}
+        - {x: 158.5, y: -93.5}
+        - {x: 154.5, y: -95.5}
+        - {x: 148.5, y: -97.5}
+        - {x: 140.5, y: -99.5}
+        - {x: 133.5, y: -100.5}
+        - {x: -138.5, y: -104.5}
+        - {x: -159.5, y: -104.5}
+        - {x: -163.5, y: -103.5}
+        - {x: -173.5, y: -57.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fb010fffc06b5146ae854308992fa65
+      internalID: -829600275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion06
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 402
+        width: 268
+        height: 336
+      alignment: 9
+      pivot: {x: 0.51865673, y: 0.008928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -132, y: -158}
+        - {x: -122, y: -87}
+        - {x: -111, y: -33}
+        - {x: -94, y: 35}
+        - {x: -79, y: 54}
+        - {x: -77, y: 56}
+        - {x: -74, y: 58}
+        - {x: 93, y: 166}
+        - {x: 97, y: 166}
+        - {x: 102, y: 164}
+        - {x: 104, y: 163}
+        - {x: 109, y: 160}
+        - {x: 112, y: 158}
+        - {x: 119, y: 152}
+        - {x: 121, y: 150}
+        - {x: 127, y: 141}
+        - {x: 130, y: 135}
+        - {x: 132, y: 127}
+        - {x: 132, y: 108}
+        - {x: 99, y: -162}
+        - {x: 98, y: -163}
+        - {x: 57, y: -164}
+        - {x: -108, y: -166}
+        - {x: -127, y: -166}
+        - {x: -132, y: -165}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6fc612e8fc678a4892d8f795d15c700
+      internalID: 2143125954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion07
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 403
+        width: 369
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5121951, y: 0.014423077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -182.5, y: -57}
+        - {x: -181.5, y: -53}
+        - {x: -177.5, y: -41}
+        - {x: -114.5, y: 82}
+        - {x: -112.5, y: 83}
+        - {x: -86.5, y: 94}
+        - {x: -82.5, y: 95}
+        - {x: -31.5, y: 102}
+        - {x: -16.5, y: 102}
+        - {x: 182.5, y: 71}
+        - {x: 182.5, y: 66}
+        - {x: 181.5, y: 64}
+        - {x: 31.5, y: -100}
+        - {x: 26.5, y: -101}
+        - {x: -3.5, y: -102}
+        - {x: -165.5, y: -102}
+        - {x: -169.5, y: -98}
+        - {x: -170.5, y: -96}
+        - {x: -175.5, y: -83}
+        - {x: -182.5, y: -63}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef16931bf8f4e6f46b9433b1984898d9
+      internalID: 1782287118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion08
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 78
+        width: 301
+        height: 272
+      alignment: 9
+      pivot: {x: 0.53488374, y: 0.014705882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -148.5, y: -95}
+        - {x: -146.5, y: -85}
+        - {x: -145.5, y: -81}
+        - {x: -143.5, y: -74}
+        - {x: -142.5, y: -71}
+        - {x: -136.5, y: -55}
+        - {x: -135.5, y: -53}
+        - {x: -129.5, y: -42}
+        - {x: -126.5, y: -37}
+        - {x: -121.5, y: -29}
+        - {x: -30.5, y: 108}
+        - {x: -5.5, y: 133}
+        - {x: -3.5, y: 134}
+        - {x: 10.5, y: 134}
+        - {x: 82.5, y: 117}
+        - {x: 86.5, y: 115}
+        - {x: 93.5, y: 110}
+        - {x: 138.5, y: 43}
+        - {x: 143.5, y: 32}
+        - {x: 147.5, y: 15}
+        - {x: 148.5, y: 9}
+        - {x: 148.5, y: 6}
+        - {x: 45.5, y: -88}
+        - {x: -56.5, y: -134}
+        - {x: -59.5, y: -134}
+        - {x: -144.5, y: -126}
+        - {x: -145.5, y: -125}
+        - {x: -147.5, y: -120}
+        - {x: -148.5, y: -115}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f0a91a682330d6449af83c8301db29d
+      internalID: 1814810047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion09
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 35
+        width: 313
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5495208, y: 0.009803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -154.5, y: -119}
+        - {x: -153.5, y: -113}
+        - {x: -151.5, y: -105}
+        - {x: -148.5, y: -95}
+        - {x: -147.5, y: -92}
+        - {x: -80.5, y: 95}
+        - {x: -74.5, y: 107}
+        - {x: -56.5, y: 123}
+        - {x: -53.5, y: 125}
+        - {x: -51.5, y: 126}
+        - {x: -19.5, y: 138}
+        - {x: -0.5, y: 145}
+        - {x: 3.5, y: 146}
+        - {x: 116.5, y: 151}
+        - {x: 124.5, y: 151}
+        - {x: 129.5, y: 149}
+        - {x: 144.5, y: 141}
+        - {x: 148.5, y: 137}
+        - {x: 149.5, y: 135}
+        - {x: 154.5, y: 112}
+        - {x: 154.5, y: 108}
+        - {x: 113.5, y: -149}
+        - {x: 112.5, y: -150}
+        - {x: -32.5, y: -151}
+        - {x: -151.5, y: -151}
+        - {x: -152.5, y: -150}
+        - {x: -153.5, y: -147}
+        - {x: -154.5, y: -142}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38d9e004e899924abcc15fccfa62f79
+      internalID: -878726533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion10
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 36
+        width: 290
+        height: 281
+      alignment: 9
+      pivot: {x: 0.55517244, y: 0.010676157}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -143, y: -76.5}
+        - {x: -140, y: 68.5}
+        - {x: -132, y: 95.5}
+        - {x: -131, y: 97.5}
+        - {x: -129, y: 99.5}
+        - {x: -106, y: 121.5}
+        - {x: -82, y: 133.5}
+        - {x: -69, y: 138.5}
+        - {x: -66, y: 138.5}
+        - {x: 47, y: 87.5}
+        - {x: 57, y: 81.5}
+        - {x: 58, y: 80.5}
+        - {x: 143, y: -119.5}
+        - {x: 143, y: -122.5}
+        - {x: 142, y: -124.5}
+        - {x: 138, y: -127.5}
+        - {x: 135, y: -129.5}
+        - {x: 129, y: -132.5}
+        - {x: 126, y: -133.5}
+        - {x: 122, y: -134.5}
+        - {x: 117, y: -135.5}
+        - {x: 69, y: -137.5}
+        - {x: -83, y: -138.5}
+        - {x: -107, y: -138.5}
+        - {x: -109, y: -137.5}
+        - {x: -143, y: -83.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bfd3705a29987c4f8e57d94057a1d4e
+      internalID: -310992343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VesperMotion11
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 36
+        width: 272
+        height: 304
+      alignment: 9
+      pivot: {x: 0.5808824, y: 0.009868421}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -134, y: -139}
+        - {x: -25, y: 30}
+        - {x: -22, y: 34}
+        - {x: 99, y: 150}
+        - {x: 103, y: 150}
+        - {x: 107, y: 148}
+        - {x: 110, y: 146}
+        - {x: 116, y: 141}
+        - {x: 118, y: 139}
+        - {x: 122, y: 134}
+        - {x: 124, y: 131}
+        - {x: 127, y: 126}
+        - {x: 131, y: 117}
+        - {x: 132, y: 114}
+        - {x: 133, y: 109}
+        - {x: 134, y: 101}
+        - {x: 134, y: 86}
+        - {x: 102, y: -146}
+        - {x: 101, y: -147}
+        - {x: 91, y: -148}
+        - {x: 35, y: -149}
+        - {x: -31, y: -150}
+        - {x: -75, y: -150}
+        - {x: -117, y: -148}
+        - {x: -134, y: -143}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 998074047541fb94b9196f5dc9eb212d
+      internalID: 1047784097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      VesperMotion00: 1882032299
+      VesperMotion01: -552061784
+      VesperMotion02: 1669345411
+      VesperMotion03: 1551398391
+      VesperMotion04: 1833870430
+      VesperMotion05: -829600275
+      VesperMotion06: 2143125954
+      VesperMotion07: 1782287118
+      VesperMotion08: 1814810047
+      VesperMotion09: -878726533
+      VesperMotion10: -310992343
+      VesperMotion11: 1047784097
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

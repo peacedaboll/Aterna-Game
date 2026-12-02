@@ -1,0 +1,578 @@
+fileFormatVersion: 2
+guid: ccb13705eaad98e4184c3b00283a1e62
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SluiceWarden00
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 464
+        width: 330
+        height: 360
+      alignment: 9
+      pivot: {x: 0.49545455, y: 0.011111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -163, y: 80}
+        - {x: -160, y: 92}
+        - {x: -138, y: 147}
+        - {x: -137, y: 149}
+        - {x: -135, y: 152}
+        - {x: -131, y: 156}
+        - {x: -103, y: 175}
+        - {x: -99, y: 177}
+        - {x: -96, y: 178}
+        - {x: -78, y: 178}
+        - {x: 4, y: 161}
+        - {x: 7, y: 160}
+        - {x: 25, y: 148}
+        - {x: 29, y: 145}
+        - {x: 31, y: 143}
+        - {x: 150, y: -50}
+        - {x: 153, y: -56}
+        - {x: 163, y: -97}
+        - {x: 163, y: -106}
+        - {x: 162, y: -112}
+        - {x: 160, y: -119}
+        - {x: 157, y: -125}
+        - {x: 152, y: -132}
+        - {x: 134, y: -153}
+        - {x: 128, y: -159}
+        - {x: 124, y: -161}
+        - {x: 119, y: -162}
+        - {x: 62, y: -173}
+        - {x: 50, y: -174}
+        - {x: -92, y: -178}
+        - {x: -124, y: -178}
+        - {x: -133, y: -177}
+        - {x: -141, y: -176}
+        - {x: -144, y: -175}
+        - {x: -145, y: -174}
+        - {x: -156, y: -110}
+        - {x: -163, y: 70}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215d6d082473dc244afc9240bffedea1
+      internalID: -1848528953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SluiceWarden01
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 464
+        width: 334
+        height: 358
+      alignment: 9
+      pivot: {x: 0.5194611, y: 0.008379889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -165, y: -68}
+        - {x: -155, y: 82}
+        - {x: -152, y: 94}
+        - {x: -130, y: 146}
+        - {x: -128, y: 150}
+        - {x: -126, y: 153}
+        - {x: -123, y: 156}
+        - {x: -93, y: 175}
+        - {x: -90, y: 176}
+        - {x: -84, y: 177}
+        - {x: -76, y: 177}
+        - {x: -68, y: 176}
+        - {x: 12, y: 159}
+        - {x: 15, y: 158}
+        - {x: 17, y: 157}
+        - {x: 29, y: 149}
+        - {x: 36, y: 144}
+        - {x: 40, y: 140}
+        - {x: 155, y: -52}
+        - {x: 156, y: -54}
+        - {x: 157, y: -57}
+        - {x: 164, y: -89}
+        - {x: 165, y: -96}
+        - {x: 165, y: -101}
+        - {x: 164, y: -109}
+        - {x: 163, y: -113}
+        - {x: 159, y: -121}
+        - {x: 156, y: -125}
+        - {x: 137, y: -148}
+        - {x: 134, y: -151}
+        - {x: 129, y: -155}
+        - {x: 121, y: -157}
+        - {x: -6, y: -177}
+        - {x: -18, y: -177}
+        - {x: -130, y: -174}
+        - {x: -134, y: -173}
+        - {x: -158, y: -162}
+        - {x: -161, y: -160}
+        - {x: -162, y: -159}
+        - {x: -165, y: -77}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae0c850bd4f65a42b92aa9f24229d47
+      internalID: -810999061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SluiceWarden02
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 464
+        width: 330
+        height: 420
+      alignment: 9
+      pivot: {x: 0.6166667, y: 0.007142857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -163, y: 162}
+        - {x: -162, y: 170}
+        - {x: -160, y: 175}
+        - {x: -159, y: 177}
+        - {x: -157, y: 180}
+        - {x: -148, y: 192}
+        - {x: -145, y: 195}
+        - {x: -139, y: 198}
+        - {x: -123, y: 205}
+        - {x: -118, y: 207}
+        - {x: -113, y: 208}
+        - {x: -99, y: 208}
+        - {x: -94, y: 207}
+        - {x: -87, y: 205}
+        - {x: 86, y: 119}
+        - {x: 90, y: 117}
+        - {x: 93, y: 115}
+        - {x: 101, y: 108}
+        - {x: 108, y: 101}
+        - {x: 111, y: 95}
+        - {x: 112, y: 91}
+        - {x: 163, y: -198}
+        - {x: 163, y: -203}
+        - {x: 161, y: -204}
+        - {x: 146, y: -205}
+        - {x: -70, y: -208}
+        - {x: -117, y: -208}
+        - {x: -127, y: -207}
+        - {x: -132, y: -206}
+        - {x: -133, y: -205}
+        - {x: -163, y: 152}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab28db1e37104a448810f54a2bc9cee
+      internalID: 763863933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SluiceWarden03
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 466
+        width: 465
+        height: 340
+      alignment: 9
+      pivot: {x: 0.5193548, y: 0.00882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -230.5, y: -159}
+        - {x: -229.5, y: -154}
+        - {x: -202.5, y: -42}
+        - {x: -157.5, y: 87}
+        - {x: -153.5, y: 96}
+        - {x: -151.5, y: 100}
+        - {x: -118.5, y: 139}
+        - {x: -112.5, y: 146}
+        - {x: -105.5, y: 153}
+        - {x: -103.5, y: 154}
+        - {x: -100.5, y: 155}
+        - {x: -57.5, y: 168}
+        - {x: -46.5, y: 168}
+        - {x: -40.5, y: 166}
+        - {x: -28.5, y: 160}
+        - {x: 210.5, y: 38}
+        - {x: 213.5, y: 36}
+        - {x: 215.5, y: 33}
+        - {x: 218.5, y: 27}
+        - {x: 228.5, y: 3}
+        - {x: 231.5, y: -6}
+        - {x: 231.5, y: -20}
+        - {x: 229.5, y: -28}
+        - {x: 214.5, y: -58}
+        - {x: 208.5, y: -66}
+        - {x: 207.5, y: -67}
+        - {x: 62.5, y: -163}
+        - {x: 60.5, y: -164}
+        - {x: 48.5, y: -165}
+        - {x: -161.5, y: -168}
+        - {x: -215.5, y: -168}
+        - {x: -222.5, y: -167}
+        - {x: -227.5, y: -166}
+        - {x: -229.5, y: -165}
+        - {x: -230.5, y: -163}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc35eaaf39ddc924dad10c4f5886ca80
+      internalID: 2099774472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SluiceWarden04
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 17
+        width: 326
+        height: 428
+      alignment: 9
+      pivot: {x: 0.44018406, y: 0.009345794}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -161, y: 161}
+        - {x: -160, y: 171}
+        - {x: -158, y: 177}
+        - {x: -155, y: 183}
+        - {x: -153, y: 186}
+        - {x: -135, y: 206}
+        - {x: -132, y: 208}
+        - {x: -120, y: 212}
+        - {x: -98, y: 212}
+        - {x: 55, y: 182}
+        - {x: 63, y: 179}
+        - {x: 85, y: 169}
+        - {x: 88, y: 166}
+        - {x: 98, y: 150}
+        - {x: 113, y: 123}
+        - {x: 116, y: 117}
+        - {x: 161, y: -202}
+        - {x: 161, y: -206}
+        - {x: 160, y: -207}
+        - {x: 123, y: -208}
+        - {x: -111, y: -212}
+        - {x: -129, y: -212}
+        - {x: -145, y: -211}
+        - {x: -154, y: -210}
+        - {x: -155, y: -209}
+        - {x: -161, y: 155}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 652ff1f6851f7784392d84fe96656c80
+      internalID: 1585510864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SluiceWarden05
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 20
+        width: 389
+        height: 337
+      alignment: 9
+      pivot: {x: 0.52313626, y: 0.008902078}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -192.5, y: 70.5}
+        - {x: -191.5, y: 74.5}
+        - {x: -190.5, y: 77.5}
+        - {x: -188.5, y: 81.5}
+        - {x: -167.5, y: 109.5}
+        - {x: -159.5, y: 117.5}
+        - {x: -156.5, y: 119.5}
+        - {x: -88.5, y: 162.5}
+        - {x: -82.5, y: 165.5}
+        - {x: -79.5, y: 166.5}
+        - {x: -40.5, y: 166.5}
+        - {x: 127.5, y: 114.5}
+        - {x: 129.5, y: 113.5}
+        - {x: 132.5, y: 110.5}
+        - {x: 140.5, y: 92.5}
+        - {x: 182.5, y: -59.5}
+        - {x: 190.5, y: -92.5}
+        - {x: 191.5, y: -97.5}
+        - {x: 192.5, y: -103.5}
+        - {x: 192.5, y: -107.5}
+        - {x: 191.5, y: -114.5}
+        - {x: 190.5, y: -119.5}
+        - {x: 186.5, y: -127.5}
+        - {x: 184.5, y: -130.5}
+        - {x: 167.5, y: -154.5}
+        - {x: 164.5, y: -157.5}
+        - {x: 158.5, y: -162.5}
+        - {x: 149.5, y: -165.5}
+        - {x: -51.5, y: -166.5}
+        - {x: -110.5, y: -166.5}
+        - {x: -121.5, y: -165.5}
+        - {x: -126.5, y: -164.5}
+        - {x: -128.5, y: -163.5}
+        - {x: -191.5, y: 61.5}
+        - {x: -192.5, y: 65.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01df4b524292cb64eb6af523f5501d53
+      internalID: -637496499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SluiceWarden06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 16
+        width: 406
+        height: 298
+      alignment: 9
+      pivot: {x: 0.57019705, y: 0.013422819}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -201, y: -122}
+        - {x: -200, y: -118}
+        - {x: -123, y: 77}
+        - {x: -119, y: 86}
+        - {x: -117, y: 89}
+        - {x: -75, y: 138}
+        - {x: -70, y: 143}
+        - {x: -64, y: 146}
+        - {x: -61, y: 147}
+        - {x: -10, y: 147}
+        - {x: -4, y: 145}
+        - {x: 0, y: 143}
+        - {x: 63, y: 105}
+        - {x: 66, y: 103}
+        - {x: 71, y: 98}
+        - {x: 77, y: 90}
+        - {x: 85, y: 79}
+        - {x: 192, y: -70}
+        - {x: 194, y: -73}
+        - {x: 200, y: -85}
+        - {x: 201, y: -90}
+        - {x: 201, y: -101}
+        - {x: 198, y: -127}
+        - {x: 197, y: -131}
+        - {x: 196, y: -133}
+        - {x: 194, y: -135}
+        - {x: 189, y: -139}
+        - {x: 186, y: -140}
+        - {x: 180, y: -141}
+        - {x: 172, y: -142}
+        - {x: -44, y: -147}
+        - {x: -85, y: -147}
+        - {x: -190, y: -141}
+        - {x: -200, y: -140}
+        - {x: -201, y: -138}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2705cbc7b8b287a4998c17023853976a
+      internalID: 273306823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SluiceWarden07
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 13
+        width: 472
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5370763, y: 0.014018691}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -234, y: -79}
+        - {x: -232, y: -75}
+        - {x: -124, y: 78}
+        - {x: -121, y: 82}
+        - {x: -116, y: 87}
+        - {x: -110, y: 90}
+        - {x: -101, y: 94}
+        - {x: -97, y: 95}
+        - {x: -48, y: 105}
+        - {x: -37, y: 105}
+        - {x: -34, y: 104}
+        - {x: -29, y: 102}
+        - {x: 193, y: -13}
+        - {x: 200, y: -17}
+        - {x: 221, y: -35}
+        - {x: 227, y: -41}
+        - {x: 231, y: -47}
+        - {x: 233, y: -51}
+        - {x: 234, y: -55}
+        - {x: 234, y: -67}
+        - {x: 233, y: -84}
+        - {x: 231, y: -89}
+        - {x: 230, y: -91}
+        - {x: 229, y: -92}
+        - {x: 227, y: -93}
+        - {x: 223, y: -94}
+        - {x: 216, y: -95}
+        - {x: 42, y: -105}
+        - {x: -3, y: -105}
+        - {x: -95, y: -103}
+        - {x: -167, y: -101}
+        - {x: -178, y: -100}
+        - {x: -230, y: -92}
+        - {x: -232, y: -91}
+        - {x: -233, y: -90}
+        - {x: -234, y: -88}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc049cb941d5ae643b1ad093fc6596c0
+      internalID: 1649447952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SluiceWarden00: -1848528953
+      SluiceWarden01: -810999061
+      SluiceWarden02: 763863933
+      SluiceWarden03: 2099774472
+      SluiceWarden04: 1585510864
+      SluiceWarden05: -637496499
+      SluiceWarden06: 273306823
+      SluiceWarden07: 1649447952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

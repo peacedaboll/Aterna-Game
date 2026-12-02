@@ -1,14 +1,7 @@
 using UnityEngine;
-
-public class DestructibleWall : MonoBehaviour
+public class DestructibleWall:MonoBehaviour
 {
-    public void DestroyWall()
-    {
-        Debug.Log("БАБАХ! Стена разрушена!");
-
-        // Здесь позже можно добавить эффект взрыва или партиклы
-
-        // Уничтожаем саму стену
-        Destroy(gameObject);
-    }
+    [Min(1)]public int seedHits=1;int received;
+    public void HitBySeed(){received++;if(received>=seedHits)DestroyWall();else Aterna.Arama.BriarBurst.Spawn(transform.position,Vector2.up,5);}
+    public void DestroyWall(){Aterna.Audio.AternaAudio.At(Aterna.Audio.SoundCue.Break,transform.position);Destroy(gameObject);}
 }

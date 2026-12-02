@@ -1,0 +1,882 @@
+fileFormatVersion: 2
+guid: 9e46d3b8b8ed122448c39b5724d1ebf7
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 110.588234
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Air_00
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 950
+        width: 247
+        height: 289
+      alignment: 9
+      pivot: {x: 0.6101214, y: 0.50592315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -121.5, y: -93.5}
+        - {x: -113.5, y: -6.5}
+        - {x: -112.5, y: -2.5}
+        - {x: -89.5, y: 52.5}
+        - {x: -88.5, y: 54.5}
+        - {x: -87.5, y: 55.5}
+        - {x: -63.5, y: 77.5}
+        - {x: -0.5, y: 128.5}
+        - {x: 17.5, y: 137.5}
+        - {x: 29.5, y: 142.5}
+        - {x: 42.5, y: 142.5}
+        - {x: 44.5, y: 141.5}
+        - {x: 49.5, y: 138.5}
+        - {x: 110.5, y: 100.5}
+        - {x: 113.5, y: 98.5}
+        - {x: 120.5, y: 91.5}
+        - {x: 121.5, y: 88.5}
+        - {x: 121.5, y: 76.5}
+        - {x: 112.5, y: -16.5}
+        - {x: 110.5, y: -20.5}
+        - {x: 99.5, y: -37.5}
+        - {x: 24.5, y: -101.5}
+        - {x: -30.5, y: -141.5}
+        - {x: -32.5, y: -142.5}
+        - {x: -38.5, y: -142.5}
+        - {x: -85.5, y: -141.5}
+        - {x: -119.5, y: -107.5}
+        - {x: -120.5, y: -105.5}
+        - {x: -121.5, y: -97.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9def7eb599ec7642a2f6288d0ee2a54
+      internalID: 741360587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_01
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1022
+        width: 236
+        height: 214
+      alignment: 9
+      pivot: {x: 0.6724576, y: 0.3280925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -116, y: -28}
+        - {x: -115, y: -25}
+        - {x: -90, y: 22}
+        - {x: -86, y: 28}
+        - {x: -74, y: 44}
+        - {x: -67, y: 51}
+        - {x: -49, y: 66}
+        - {x: 1, y: 97}
+        - {x: 30, y: 105}
+        - {x: 40, y: 105}
+        - {x: 44, y: 104}
+        - {x: 49, y: 102}
+        - {x: 56, y: 99}
+        - {x: 59, y: 97}
+        - {x: 108, y: 60}
+        - {x: 115, y: 52}
+        - {x: 116, y: 50}
+        - {x: 116, y: 38}
+        - {x: 115, y: 35}
+        - {x: 90, y: -26}
+        - {x: 88, y: -30}
+        - {x: 76, y: -44}
+        - {x: 26, y: -98}
+        - {x: 24, y: -100}
+        - {x: 22, y: -101}
+        - {x: -33, y: -105}
+        - {x: -36, y: -105}
+        - {x: -73, y: -100}
+        - {x: -105, y: -84}
+        - {x: -106, y: -83}
+        - {x: -108, y: -79}
+        - {x: -116, y: -51}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cf5fb6afefaae349af238c623dd21d0
+      internalID: 66104248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_02
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 939
+        width: 280
+        height: 296
+      alignment: 9
+      pivot: {x: 0.6617142, y: 0.5176074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138, y: -50}
+        - {x: -136, y: -33}
+        - {x: -125, y: -4}
+        - {x: -102, y: 54}
+        - {x: -98, y: 60}
+        - {x: -24, y: 138}
+        - {x: 6, y: 146}
+        - {x: 20, y: 146}
+        - {x: 30, y: 144}
+        - {x: 35, y: 142}
+        - {x: 37, y: 141}
+        - {x: 40, y: 139}
+        - {x: 46, y: 133}
+        - {x: 100, y: 77}
+        - {x: 105, y: 70}
+        - {x: 106, y: 68}
+        - {x: 138, y: -136}
+        - {x: 138, y: -142}
+        - {x: 137, y: -144}
+        - {x: 135, y: -146}
+        - {x: 125, y: -146}
+        - {x: -109, y: -95}
+        - {x: -110, y: -94}
+        - {x: -138, y: -53}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3941fbf5eeac724b956ab1d4e62bdcf
+      internalID: -1870714478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_03
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 932
+        width: 276
+        height: 205
+      alignment: 9
+      pivot: {x: 0.66195637, y: 0.7181063}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -136, y: -94.5}
+        - {x: -129, y: -33.5}
+        - {x: -119, y: -19.5}
+        - {x: -114, y: -14.5}
+        - {x: -62, y: 35.5}
+        - {x: -33, y: 62.5}
+        - {x: 25, y: 93.5}
+        - {x: 29, y: 95.5}
+        - {x: 63, y: 100.5}
+        - {x: 71, y: 100.5}
+        - {x: 76, y: 99.5}
+        - {x: 80, y: 97.5}
+        - {x: 89, y: 90.5}
+        - {x: 97, y: 82.5}
+        - {x: 99, y: 78.5}
+        - {x: 132, y: 0.5}
+        - {x: 136, y: -94.5}
+        - {x: 136, y: -98.5}
+        - {x: 129, y: -99.5}
+        - {x: 121, y: -100.5}
+        - {x: 118, y: -100.5}
+        - {x: -116, y: -98.5}
+        - {x: -136, y: -97.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf92cb173b692774e937af45dd416220
+      internalID: -1402436793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_04
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 638
+        width: 270
+        height: 289
+      alignment: 9
+      pivot: {x: 0.55444443, y: 0.5024629}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -133, y: -90.5}
+        - {x: -126, y: -7.5}
+        - {x: -103, y: 48.5}
+        - {x: -102, y: 50.5}
+        - {x: -77, y: 75.5}
+        - {x: -14, y: 128.5}
+        - {x: -12, y: 129.5}
+        - {x: 9, y: 138.5}
+        - {x: 17, y: 141.5}
+        - {x: 20, y: 142.5}
+        - {x: 23, y: 142.5}
+        - {x: 31, y: 141.5}
+        - {x: 37, y: 138.5}
+        - {x: 133, y: 70.5}
+        - {x: 133, y: 66.5}
+        - {x: 101, y: -19.5}
+        - {x: 88, y: -37.5}
+        - {x: 86, y: -39.5}
+        - {x: 13, y: -101.5}
+        - {x: -45, y: -142.5}
+        - {x: -51, y: -142.5}
+        - {x: -97, y: -141.5}
+        - {x: -132, y: -107.5}
+        - {x: -133, y: -105.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 830f498d076685846ab4f975bc2e10c6
+      internalID: 1280428189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_05
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 713
+        width: 256
+        height: 212
+      alignment: 9
+      pivot: {x: 0.61601555, y: 0.3264707}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -126, y: -26}
+        - {x: -125, y: -23}
+        - {x: -101, y: 23}
+        - {x: -97, y: 29}
+        - {x: -84, y: 45}
+        - {x: -62, y: 67}
+        - {x: -11, y: 96}
+        - {x: -7, y: 98}
+        - {x: 20, y: 104}
+        - {x: 32, y: 104}
+        - {x: 37, y: 103}
+        - {x: 45, y: 99}
+        - {x: 50, y: 95}
+        - {x: 126, y: 21}
+        - {x: 126, y: 17}
+        - {x: 64, y: -48}
+        - {x: 10, y: -102}
+        - {x: 2, y: -104}
+        - {x: -4, y: -104}
+        - {x: -47, y: -103}
+        - {x: -84, y: -97}
+        - {x: -116, y: -81}
+        - {x: -117, y: -80}
+        - {x: -118, y: -78}
+        - {x: -119, y: -75}
+        - {x: -126, y: -48}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad71e6e7462dfe40b5b8dd56d27b3bc
+      internalID: 79736247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_06
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 627
+        width: 280
+        height: 297
+      alignment: 9
+      pivot: {x: 0.65814275, y: 0.5192316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138, y: -48.5}
+        - {x: -137, y: -35.5}
+        - {x: -125, y: -4.5}
+        - {x: -101, y: 56.5}
+        - {x: -97, y: 61.5}
+        - {x: -24, y: 138.5}
+        - {x: 7, y: 146.5}
+        - {x: 22, y: 146.5}
+        - {x: 26, y: 145.5}
+        - {x: 33, y: 142.5}
+        - {x: 39, y: 139.5}
+        - {x: 47, y: 132.5}
+        - {x: 133, y: 50.5}
+        - {x: 138, y: -136.5}
+        - {x: 138, y: -144.5}
+        - {x: 136, y: -146.5}
+        - {x: 125, y: -146.5}
+        - {x: -64, y: -105.5}
+        - {x: -110, y: -95.5}
+        - {x: -111, y: -94.5}
+        - {x: -138, y: -54.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c99820771f84045b89d666463b371a
+      internalID: -1136405358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_07
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 621
+        width: 298
+        height: 204
+      alignment: 9
+      pivot: {x: 0.61308706, y: 0.72162646}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -147, y: -94}
+        - {x: -138, y: -34}
+        - {x: -136, y: -30}
+        - {x: -129, y: -21}
+        - {x: -123, y: -14}
+        - {x: -46, y: 61}
+        - {x: 14, y: 93}
+        - {x: 18, y: 95}
+        - {x: 23, y: 97}
+        - {x: 50, y: 100}
+        - {x: 61, y: 100}
+        - {x: 64, y: 99}
+        - {x: 70, y: 96}
+        - {x: 77, y: 91}
+        - {x: 83, y: 86}
+        - {x: 86, y: 83}
+        - {x: 147, y: 2}
+        - {x: 147, y: -2}
+        - {x: 87, y: -99}
+        - {x: 78, y: -100}
+        - {x: -10, y: -100}
+        - {x: -146, y: -98}
+        - {x: -147, y: -97}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535afbfdf7f59dc4496cb73bd7fc254b
+      internalID: -1949634937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_08
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 318
+        width: 220
+        height: 289
+      alignment: 9
+      pivot: {x: 0.49909085, y: 0.50592303}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -108, y: -79.5}
+        - {x: -95, y: 48.5}
+        - {x: -93, y: 54.5}
+        - {x: -39, y: 127.5}
+        - {x: -37, y: 129.5}
+        - {x: -18, y: 139.5}
+        - {x: -12, y: 141.5}
+        - {x: -6, y: 142.5}
+        - {x: 3, y: 142.5}
+        - {x: 15, y: 137.5}
+        - {x: 19, y: 135.5}
+        - {x: 20, y: 134.5}
+        - {x: 33, y: 120.5}
+        - {x: 107, y: 27.5}
+        - {x: 108, y: 14.5}
+        - {x: 108, y: 10.5}
+        - {x: 97, y: -141.5}
+        - {x: 92, y: -142.5}
+        - {x: -36, y: -142.5}
+        - {x: -102, y: -135.5}
+        - {x: -108, y: -82.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51848fb19794240408c06a270a635f63
+      internalID: 2076422408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_09
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 318
+        width: 214
+        height: 275
+      alignment: 9
+      pivot: {x: 0.55514014, y: 0.5353155}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -105, y: -80.5}
+        - {x: -104, y: -74.5}
+        - {x: -80, y: 57.5}
+        - {x: -78, y: 61.5}
+        - {x: -61, y: 80.5}
+        - {x: -60, y: 81.5}
+        - {x: -55, y: 85.5}
+        - {x: 14, y: 130.5}
+        - {x: 19, y: 133.5}
+        - {x: 45, y: 135.5}
+        - {x: 54, y: 135.5}
+        - {x: 56, y: 134.5}
+        - {x: 67, y: 128.5}
+        - {x: 68, y: 127.5}
+        - {x: 75, y: 119.5}
+        - {x: 78, y: 113.5}
+        - {x: 79, y: 110.5}
+        - {x: 82, y: 95.5}
+        - {x: 105, y: -129.5}
+        - {x: 105, y: -133.5}
+        - {x: 94, y: -134.5}
+        - {x: -19, y: -135.5}
+        - {x: -32, y: -135.5}
+        - {x: -42, y: -134.5}
+        - {x: -48, y: -133.5}
+        - {x: -92, y: -121.5}
+        - {x: -105, y: -88.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86c6df279c8cf714781293cb959c6433
+      internalID: -1904646309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_10
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 335
+        width: 151
+        height: 294
+      alignment: 9
+      pivot: {x: 0.6643709, y: 0.51092434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -73.5, y: -79}
+        - {x: -71.5, y: -56}
+        - {x: -61.5, y: 35}
+        - {x: -57.5, y: 45}
+        - {x: -26.5, y: 118}
+        - {x: -25.5, y: 120}
+        - {x: -22.5, y: 124}
+        - {x: -13.5, y: 133}
+        - {x: -9.5, y: 136}
+        - {x: -6.5, y: 138}
+        - {x: -4.5, y: 139}
+        - {x: 6.5, y: 143}
+        - {x: 17.5, y: 145}
+        - {x: 25.5, y: 145}
+        - {x: 27.5, y: 144}
+        - {x: 34.5, y: 140}
+        - {x: 39.5, y: 135}
+        - {x: 43.5, y: 123}
+        - {x: 58.5, y: 64}
+        - {x: 65.5, y: 25}
+        - {x: 73.5, y: -24}
+        - {x: 73.5, y: -29}
+        - {x: 72.5, y: -33}
+        - {x: 37.5, y: -142}
+        - {x: 35.5, y: -143}
+        - {x: -35.5, y: -145}
+        - {x: -39.5, y: -145}
+        - {x: -64.5, y: -123}
+        - {x: -65.5, y: -120}
+        - {x: -73.5, y: -90}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2682e5a2bd0b6c14c8c1fe5cca406ac7
+      internalID: -1479901439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_11
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 331
+        width: 146
+        height: 285
+      alignment: 9
+      pivot: {x: 0.7041099, y: 0.49898863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -71, y: -74.5}
+        - {x: -46, y: 49.5}
+        - {x: -44, y: 55.5}
+        - {x: -38, y: 67.5}
+        - {x: -2, y: 126.5}
+        - {x: 3, y: 132.5}
+        - {x: 5, y: 134.5}
+        - {x: 8, y: 135.5}
+        - {x: 35, y: 140.5}
+        - {x: 44, y: 140.5}
+        - {x: 48, y: 139.5}
+        - {x: 50, y: 138.5}
+        - {x: 56, y: 134.5}
+        - {x: 60, y: 130.5}
+        - {x: 64, y: 125.5}
+        - {x: 67, y: 121.5}
+        - {x: 68, y: 119.5}
+        - {x: 71, y: 111.5}
+        - {x: 71, y: 95.5}
+        - {x: 50, y: -28.5}
+        - {x: 31, y: -134.5}
+        - {x: 30, y: -135.5}
+        - {x: 23, y: -139.5}
+        - {x: 21, y: -140.5}
+        - {x: 13, y: -140.5}
+        - {x: -33, y: -135.5}
+        - {x: -71, y: -88.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f39530ab9a5df64584af74382279a6d
+      internalID: -1832242294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_12
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 34
+        width: 222
+        height: 268
+      alignment: 9
+      pivot: {x: 0.5711711, y: 0.54929763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -109, y: -126}
+        - {x: -105, y: -105}
+        - {x: -103, y: -95}
+        - {x: -63, y: 21}
+        - {x: -19, y: 107}
+        - {x: -13, y: 114}
+        - {x: -3, y: 122}
+        - {x: 11, y: 130}
+        - {x: 14, y: 131}
+        - {x: 19, y: 132}
+        - {x: 28, y: 132}
+        - {x: 35, y: 129}
+        - {x: 44, y: 123}
+        - {x: 45, y: 122}
+        - {x: 56, y: 105}
+        - {x: 70, y: 70}
+        - {x: 109, y: -43}
+        - {x: 109, y: -55}
+        - {x: 88, y: -129}
+        - {x: 87, y: -130}
+        - {x: -4, y: -132}
+        - {x: -11, y: -132}
+        - {x: -109, y: -130}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40819aa3d82fa44386d7e237b27242a
+      internalID: -422313011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_13
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 35
+        width: 254
+        height: 197
+      alignment: 9
+      pivot: {x: 0.719685, y: 0.74726784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -125, y: -88.5}
+        - {x: -35, y: 37.5}
+        - {x: -15, y: 58.5}
+        - {x: -10, y: 62.5}
+        - {x: -7, y: 64.5}
+        - {x: 55, y: 92.5}
+        - {x: 81, y: 96.5}
+        - {x: 91, y: 96.5}
+        - {x: 102, y: 93.5}
+        - {x: 105, y: 91.5}
+        - {x: 106, y: 90.5}
+        - {x: 109, y: 86.5}
+        - {x: 111, y: 83.5}
+        - {x: 114, y: 78.5}
+        - {x: 120, y: 67.5}
+        - {x: 121, y: 65.5}
+        - {x: 122, y: 62.5}
+        - {x: 125, y: -89.5}
+        - {x: 125, y: -92.5}
+        - {x: 124, y: -93.5}
+        - {x: 121, y: -94.5}
+        - {x: 111, y: -95.5}
+        - {x: -63, y: -96.5}
+        - {x: -71, y: -96.5}
+        - {x: -91, y: -95.5}
+        - {x: -125, y: -92.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4823538f272c0469b417e6d090284c
+      internalID: -1135529011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_14
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 38
+        width: 315
+        height: 121
+      alignment: 9
+      pivot: {x: 0.7057778, y: 1.2083616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -155.5, y: -48.5}
+        - {x: -120.5, y: -12.5}
+        - {x: -119.5, y: -11.5}
+        - {x: -89.5, y: 11.5}
+        - {x: -85.5, y: 14.5}
+        - {x: -27.5, y: 47.5}
+        - {x: -24.5, y: 48.5}
+        - {x: 31.5, y: 57.5}
+        - {x: 111.5, y: 58.5}
+        - {x: 117.5, y: 58.5}
+        - {x: 137.5, y: 51.5}
+        - {x: 141.5, y: 49.5}
+        - {x: 146.5, y: 44.5}
+        - {x: 152.5, y: 32.5}
+        - {x: 155.5, y: 19.5}
+        - {x: 155.5, y: 14.5}
+        - {x: 140.5, y: -54.5}
+        - {x: 139.5, y: -55.5}
+        - {x: 136.5, y: -56.5}
+        - {x: 132.5, y: -57.5}
+        - {x: -83.5, y: -58.5}
+        - {x: -98.5, y: -58.5}
+        - {x: -155.5, y: -52.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dbd310230262ef49924214ec635444d
+      internalID: -1216688126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Air_15
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 39
+        width: 350
+        height: 90
+      alignment: 9
+      pivot: {x: 0.61657155, y: 1.6356863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -173, y: -36}
+        - {x: -122, y: 7}
+        - {x: -114, y: 11}
+        - {x: -50, y: 37}
+        - {x: -31, y: 41}
+        - {x: 22, y: 43}
+        - {x: 28, y: 43}
+        - {x: 74, y: 40}
+        - {x: 129, y: 35}
+        - {x: 142, y: 30}
+        - {x: 145, y: 28}
+        - {x: 153, y: 22}
+        - {x: 157, y: 18}
+        - {x: 159, y: 15}
+        - {x: 161, y: 11}
+        - {x: 172, y: -19}
+        - {x: 173, y: -34}
+        - {x: 173, y: -38}
+        - {x: 166, y: -40}
+        - {x: 121, y: -42}
+        - {x: -52, y: -43}
+        - {x: -115, y: -43}
+        - {x: -150, y: -42}
+        - {x: -173, y: -40}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf20583f6a6ea51479848cbd6fa516d6
+      internalID: 1917783388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Air_00: 741360587
+      Air_01: 66104248
+      Air_02: -1870714478
+      Air_03: -1402436793
+      Air_04: 1280428189
+      Air_05: 79736247
+      Air_06: -1136405358
+      Air_07: -1949634937
+      Air_08: 2076422408
+      Air_09: -1904646309
+      Air_10: -1479901439
+      Air_11: -1832242294
+      Air_12: -422313011
+      Air_13: -1135529011
+      Air_14: -1216688126
+      Air_15: 1917783388
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "settings.title": "SETTINGS",
+  "settings.volume": "Volume",
+  "settings.resolution": "Resolution",
+  "settings.language": "Language",
+  "settings.fullscreen": "Fullscreen",
+  "settings.enabled": "On",
+  "settings.confirm_save": "SAVE SETTINGS?",
+  "pause.title": "PAUSED",
+  "pause.confirm_menu": "RETURN TO THE MAIN MENU?",
+  "button.back": "BACK",
+  "button.resume": "RESUME",
+  "button.main_menu": "MAIN MENU",
+  "button.quit": "QUIT GAME",
+  "button.yes": "YES",
+  "button.no": "NO"
+}

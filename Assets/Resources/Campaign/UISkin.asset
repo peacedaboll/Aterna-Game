@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e14cadcf15a7ac4899bc2fd13762ddd, type: 3}
+  m_Name: UISkin
+  m_EditorClassIdentifier: 
+  panel: {fileID: 358774785, guid: 7baeab943e4dd4243ac96fe2d946a190, type: 3}
+  button: {fileID: -2031279186, guid: 4115a4b938a5d5f499dd812a75c60a3c, type: 3}
+  font: {fileID: 11400000, guid: f8db0b1915704074bbd9d32c2d8474fa, type: 2}

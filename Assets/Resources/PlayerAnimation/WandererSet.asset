@@ -1,0 +1,288 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f686a8da2aed3d45901f8fee3470122, type: 3}
+  m_Name: WandererSet
+  m_EditorClassIdentifier: 
+  controller: {fileID: 9100000, guid: d8c3674dc3f449c418566bd0ed053626, type: 2}
+  material: {fileID: 2100000, guid: 26d411eed31ca5f439f7f4071a803ca1, type: 2}
+  actions:
+  - name: SwordIdle
+    clip: {fileID: 7400000, guid: 37301326f4c631248a4214f49d563d1e, type: 2}
+    sprites:
+    - {fileID: -425847287, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: -716127496, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: -176694900, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: 1957875431, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    loop: 1
+    duration: 1.3333334
+  - name: SwordRun
+    clip: {fileID: 7400000, guid: b7274326b3d4d134f8c4c0e5378c03ca, type: 2}
+    sprites:
+    - {fileID: -1688796735, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: 664290912, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: -1186054364, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: 271138969, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    loop: 1
+    duration: 0.44444445
+  - name: SwordRise
+    clip: {fileID: 7400000, guid: a3f6a91b08f12314e8738123c68f245e, type: 2}
+    sprites:
+    - {fileID: 1399358250, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: SwordApex
+    clip: {fileID: 7400000, guid: da0a200e790e15b48b34f7346a41bc6e, type: 2}
+    sprites:
+    - {fileID: 1534874370, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: SwordFall
+    clip: {fileID: 7400000, guid: 6313601f92c1373439927974d025261d, type: 2}
+    sprites:
+    - {fileID: 429570892, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: SwordLand
+    clip: {fileID: 7400000, guid: a298e96c22d5b8742bff64078558b738, type: 2}
+    sprites:
+    - {fileID: 2123067057, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: SwordAttack
+    clip: {fileID: 7400000, guid: a1a9b8c4cc96e4f43ba29dd1579cdf19, type: 2}
+    sprites:
+    - {fileID: 1688263693, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: 878153264, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: 511590351, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    - {fileID: -1137901689, guid: 139f4d26567a9384fa7bd44099230e60, type: 3}
+    loop: 0
+    duration: 0.43
+  - name: HookIdle
+    clip: {fileID: 7400000, guid: 5390709d40a0deb4db0fe39c5879764c, type: 2}
+    sprites:
+    - {fileID: -157015661, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 1
+    duration: 0.33333334
+  - name: HookRun
+    clip: {fileID: 7400000, guid: 00846aec40a35074995e3ebff975fd9a, type: 2}
+    sprites:
+    - {fileID: 140025560, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    - {fileID: -338883339, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    - {fileID: -1335192403, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    - {fileID: -1234463627, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    loop: 1
+    duration: 0.44444445
+  - name: HookCast
+    clip: {fileID: 7400000, guid: 6a7a8b918630db1448a34011d8583f85, type: 2}
+    sprites:
+    - {fileID: -969703980, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    - {fileID: -1826230802, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 0
+    duration: 0.22
+  - name: HookPull
+    clip: {fileID: 7400000, guid: 4e43f6f3fab235e488538156393fb9ae, type: 2}
+    sprites:
+    - {fileID: -1584475604, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 1
+    duration: 0.33333334
+  - name: GunIdle
+    clip: {fileID: 7400000, guid: ca110b292244aaa4baeebe9e798418b6, type: 2}
+    sprites:
+    - {fileID: 1370305849, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 1
+    duration: 0.33333334
+  - name: GunRun
+    clip: {fileID: 7400000, guid: 302e9aee570328943900c8c933ddc46e, type: 2}
+    sprites:
+    - {fileID: -837948953, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    - {fileID: 1486100649, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    - {fileID: -583119724, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    - {fileID: 105399308, guid: bc05150c82f0a0b4d9b648c3304f805c, type: 3}
+    loop: 1
+    duration: 0.44444445
+  - name: GunFire
+    clip: {fileID: 7400000, guid: 56abe8237ccdafe4aa63faa0b7138349, type: 2}
+    sprites:
+    - {fileID: 1011915494, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 0
+    duration: 0.16666667
+  - name: HookRise
+    clip: {fileID: 7400000, guid: 871a067e8e0fdc549ab1ca105a281f38, type: 2}
+    sprites:
+    - {fileID: 741360587, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: HookApex
+    clip: {fileID: 7400000, guid: 0e0b4fae4f10d574e8373e39259a80af, type: 2}
+    sprites:
+    - {fileID: 66104248, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: HookFall
+    clip: {fileID: 7400000, guid: 2380e725eeb34534cb87aa6eaff0eb71, type: 2}
+    sprites:
+    - {fileID: -1870714478, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: HookLand
+    clip: {fileID: 7400000, guid: cb9e4ca4d5dbbf849969823b1d5b3859, type: 2}
+    sprites:
+    - {fileID: -1402436793, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: GunRise
+    clip: {fileID: 7400000, guid: b5473c02830e3ef4b91d35ff8673237c, type: 2}
+    sprites:
+    - {fileID: 1280428189, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: GunApex
+    clip: {fileID: 7400000, guid: 8c3c46d37ce758544b327e07f00af53a, type: 2}
+    sprites:
+    - {fileID: 79736247, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: GunFall
+    clip: {fileID: 7400000, guid: 815136a74a8695f48b5fd2c480a3f4e1, type: 2}
+    sprites:
+    - {fileID: -1136405358, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: GunLand
+    clip: {fileID: 7400000, guid: 3b4574e093061e145a741fa73cfe9bbf, type: 2}
+    sprites:
+    - {fileID: -1949634937, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.1
+  - name: Heal
+    clip: {fileID: 7400000, guid: c04b1e3a9ea44b84cb3145de2fd56140, type: 2}
+    sprites:
+    - {fileID: 1773214697, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    - {fileID: 1550206896, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 0
+    duration: 0.8
+  - name: Heavy
+    clip: {fileID: 7400000, guid: e746422bdecc6c7499bae8c798a449e3, type: 2}
+    sprites:
+    - {fileID: 1380565578, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    - {fileID: -158817043, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    - {fileID: -1384068146, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    - {fileID: -19143258, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 0
+    duration: 0.45000002
+  - name: Rootstep
+    clip: {fileID: 7400000, guid: 60dd3d363f655d34bbb29cc427e55b9d, type: 2}
+    sprites:
+    - {fileID: 1550206896, guid: 30986cd3109524a4bbacacc255054115, type: 3}
+    loop: 0
+    duration: 0.300003
+  - name: Hurt
+    clip: {fileID: 7400000, guid: e03bbbb61fcf01548b08e5c660a0b41c, type: 2}
+    sprites:
+    - {fileID: 2076422408, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    - {fileID: -1904646309, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.2
+  - name: Captured
+    clip: {fileID: 7400000, guid: 4d6b641a50f012e40b32eb91e31aba86, type: 2}
+    sprites:
+    - {fileID: -1479901439, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    - {fileID: -1832242294, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 1
+    duration: 0.5
+  - name: Death
+    clip: {fileID: 7400000, guid: 2ea486a4659afdf4aad98484100b366e, type: 2}
+    sprites:
+    - {fileID: -422313011, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    - {fileID: -1135529011, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    - {fileID: -1216688126, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    - {fileID: 1917783388, guid: 9e46d3b8b8ed122448c39b5724d1ebf7, type: 3}
+    loop: 0
+    duration: 0.5
+  - name: Dash
+    clip: {fileID: 7400000, guid: 8273a9b0a86cd65438d31f6a582b0f93, type: 2}
+    sprites:
+    - {fileID: 1498626261, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    - {fileID: -739764129, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    - {fileID: 580199928, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    - {fileID: 668660532, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    loop: 0
+    duration: 0.21
+  - name: Sprout
+    clip: {fileID: 7400000, guid: ad6e7d5075df8d34fa2c4fe8c22f516f, type: 2}
+    sprites:
+    - {fileID: -1510748321, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    - {fileID: -1303508292, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    - {fileID: 1602513099, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    - {fileID: 1877989617, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    loop: 0
+    duration: 0.2625
+  - name: GunUpIdle
+    clip: {fileID: 7400000, guid: f177cafcb2fa4fe47bc27cfdf4ef8b81, type: 2}
+    sprites:
+    - {fileID: -2085237222, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    loop: 1
+    duration: 0.33333334
+  - name: GunUpFire
+    clip: {fileID: 7400000, guid: b07be162b501eba46b578d556435ea3d, type: 2}
+    sprites:
+    - {fileID: -1231655409, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    loop: 0
+    duration: 0.16666667
+  - name: GunDownIdle
+    clip: {fileID: 7400000, guid: 8fde7a6c4db579140b7721d0525c539a, type: 2}
+    sprites:
+    - {fileID: 1388872326, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    loop: 1
+    duration: 0.33333334
+  - name: GunDownFire
+    clip: {fileID: 7400000, guid: 1a3fefe0034825a46bf76656d3e8014b, type: 2}
+    sprites:
+    - {fileID: 1109459662, guid: 17f6ba423188b0847b5fffac6875d3d5, type: 3}
+    loop: 0
+    duration: 0.16666667
+  - name: Guard
+    clip: {fileID: 7400000, guid: 799760f193c25c645af24e9b7faa5e58, type: 2}
+    sprites:
+    - {fileID: 1468989551, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1594380750, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1468989551, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1594380750, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    loop: 1
+    duration: 0.33333334
+  - name: WallSlide
+    clip: {fileID: 7400000, guid: 9973479ec260a3e4e967fcb4179925fe, type: 2}
+    sprites:
+    - {fileID: -1773504590, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: -1521726468, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: -2139242300, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1674510039, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    loop: 1
+    duration: 0.33333334
+  - name: WallJump
+    clip: {fileID: 7400000, guid: af096ce3dc1410a478fc8a76dd08652f, type: 2}
+    sprites:
+    - {fileID: 1142905765, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1440751011, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1138170579, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1138170579, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    loop: 0
+    duration: 0.33333334
+  - name: Parry
+    clip: {fileID: 7400000, guid: e6677c341e0c7814fa532e2ea762900f, type: 2}
+    sprites:
+    - {fileID: 1643246634, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1408772139, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: 1013144579, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    - {fileID: -1809085795, guid: 7c7d698f60492d44694ffb038ae60aff, type: 3}
+    loop: 0
+    duration: 0.33333334

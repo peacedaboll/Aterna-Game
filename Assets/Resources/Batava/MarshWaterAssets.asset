@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d08daa86ca6923c448fbce9f5315f089, type: 3}
+  m_Name: MarshWaterAssets
+  m_EditorClassIdentifier: 
+  surface:
+  - {fileID: 1504711099, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  - {fileID: -1057840937, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  - {fileID: 467204625, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  - {fileID: -1485834019, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  - {fileID: 1086331824, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  - {fileID: -1078759268, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  - {fileID: -357372830, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  - {fileID: -337357219, guid: e2cf829d520d3554bac2ed8ad347f3f4, type: 3}
+  splash:
+  - {fileID: -1713019190, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  - {fileID: 1205628533, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  - {fileID: 489484230, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  - {fileID: 2115814709, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  surge:
+  - {fileID: -395771564, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  - {fileID: 554744345, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  - {fileID: -1397075161, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  - {fileID: 76190135, guid: eb832cd23fa28b14e82afb6825969bf1, type: 3}
+  depth: {fileID: 2800000, guid: b58fe25288d1c754b9d59b1f4fa8f9cb, type: 3}
+  bodyMaterial: {fileID: 2100000, guid: 6fc00316fd3f71c479d3ddf19afe7b59, type: 2}
+  warningMaterial: {fileID: 2100000, guid: 3962ec0c8cdf6004c90293b5fb2867ee, type: 2}
+  surfaceMaterial: {fileID: 2100000, guid: 3f38d20f71c78a5478d7c992dbde0040, type: 2}

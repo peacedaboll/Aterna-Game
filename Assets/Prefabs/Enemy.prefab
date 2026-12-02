@@ -189,7 +189,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 0}
   moveSpeed: 4
-  chaseRange: 3
-  attackRange: 3
+  chaseRange: 6
+  attackRange: 1.1
+  patrolRadius: 2
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 8
   damage: 3
   attackCooldown: 3

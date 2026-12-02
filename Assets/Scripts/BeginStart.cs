@@ -7,6 +7,7 @@ public class BeginStart : MonoBehaviour
 {
     public void PressStart()
     {
-        SceneManager.LoadScene("ChoiseCharacter");
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(CharacterSelection.PlayDestination);
     }
 }

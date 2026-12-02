@@ -1,0 +1,58 @@
+using System;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEditor.U2D.Sprites;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using TMPro;
+using Aterna.Arama;
+
+[InitializeOnLoad]
+public static class MetroidRefinementInstaller
+{
+    const string Sheet="Assets/Art/PlayerAbilities/WandererTechniques.png";
+    static Sprite[] frames,walkFrames;static Transform root;
+    static MetroidRefinementInstaller(){EditorApplication.update+=()=>{
+        if(EditorApplication.isCompiling||EditorApplication.isPlayingOrWillChangePlaymode||!File.Exists("Temp/metroid-refine.request"))return;
+        File.Delete("Temp/metroid-refine.request");try{Install();File.WriteAllText("Temp/metroid-refine.result","PASS");}catch(Exception e){File.WriteAllText("Temp/metroid-refine.result",e.ToString());Debug.LogException(e);}
+    };}
+    [MenuItem("Tools/Aterna/Install Exploration Refinement")]
+    public static void Install(){
+        if(SceneManager.GetActiveScene().isDirty)throw new Exception("Save manual scene edits before refining levels.");
+        Directory.CreateDirectory("Temp/RefinementBackup");foreach(var name in new[]{"Arama","Traning"})if(!File.Exists("Temp/RefinementBackup/"+name+".unity"))File.Copy("Assets/Scenes/"+name+".unity","Temp/RefinementBackup/"+name+".unity");
+        ImportArt();TrainingRebuild.Build();var scene=SceneManager.GetActiveScene();var player=UnityEngine.Object.FindObjectOfType<PlayerController>().gameObject;Configure(player);
+        root=GameObject.Find("Training — Keeper's Courtyard").transform;Bramble("Training dry brambles",new Vector2(70,1.8f),new Vector2(.65f,3.6f),"");
+        EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);
+        scene=EditorSceneManager.OpenScene("Assets/Scenes/Arama.unity");player=UnityEngine.Object.FindObjectOfType<PlayerController>().gameObject;Configure(player);
+        var old=GameObject.Find("Exploration refinement");if(old)UnityEngine.Object.DestroyImmediate(old);root=new GameObject("Exploration refinement").transform;AramaLevelBuilder.SetAuthoringRoot(root);
+        var wallpaper=GameObject.Find("Rootways masonry backdrop");if(wallpaper)wallpaper.SetActive(false);
+        var ceiling=GameObject.Find("Under-cache ceiling");if(ceiling)ceiling.transform.position=new Vector3(ceiling.transform.position.x,-6.3f,0);
+        foreach(var roof in new[]{new Vector3(108,-4.3f,56),new Vector3(144,-4.6f,16),new Vector3(183,-4.3f,62)}){var block=new GameObject("Vault roof masonry");block.transform.SetParent(root);block.transform.position=new Vector3(roof.x,roof.y);var stone=block.AddComponent<SpriteRenderer>();stone.sprite=AramaLevelBuilder.SpriteAt("Assets/Art/Arama/Rootways/Rootways_Wall.png");stone.drawMode=SpriteDrawMode.Tiled;stone.size=new Vector2(roof.z,3.8f);stone.sortingOrder=-1;stone.color=new Color(.3f,.4f,.42f);}
+        var atmosphere=player.GetComponent<SanctuaryAtmosphere>();if(!atmosphere)atmosphere=player.AddComponent<SanctuaryAtmosphere>();atmosphere.backdrop=AramaLevelBuilder.SpriteAt("Assets/Art/Arama/Sanctuary/RootSanctuary.png");
+        foreach(var room in new[]{new Vector3(70,-11.8f,24),new Vector3(99,-12,24),new Vector3(127,-13,22),new Vector3(153,-12,20),new Vector3(178,-13,18),new Vector3(201,-12,20),new Vector3(219,-12,10)}){
+            var backing=new GameObject("Masonry foundation "+room.x);backing.transform.SetParent(root);backing.transform.position=new Vector3(room.x,room.y-3.6f);var sr=backing.AddComponent<SpriteRenderer>();sr.sprite=AramaLevelBuilder.SpriteAt("Assets/Art/Arama/Rootways/Rootways_Wall.png");sr.drawMode=SpriteDrawMode.Tiled;sr.size=new Vector2(room.z-.2f,6);sr.color=new Color(.35f,.48f,.5f);sr.sortingOrder=-2;
+            var arch=AramaLevelBuilder.Art("Vault arch "+room.x,AramaLevelBuilder.Named("Arama_RuinedArch"),new Vector2(room.x-3,room.y),5.6f,-3);arch.color=new Color(.55f,.7f,.63f);
+            AramaLevelBuilder.Art("Sanctuary light",AramaLevelBuilder.SpriteAt("Assets/Images/Lamp.png"),new Vector2(room.x+3,room.y),1.8f,-1);
+        }
+        var shrine=AramaLevelBuilder.Art("Cleave rune shrine",AramaLevelBuilder.Named("Arama_CrystalRocks"),new Vector2(73,-3),1.4f,5);shrine.color=new Color(1,.75f,.3f);var rune=shrine.gameObject.AddComponent<CircleCollider2D>();rune.isTrigger=true;rune.radius=.8f/shrine.transform.localScale.x;shrine.gameObject.AddComponent<CleaveRunePickup>();
+        Bramble("Seed garden dry brambles",new Vector2(131.5f,-8.3f),new Vector2(.65f,3.4f),"arama.seed-vault-cleared");
+        foreach(var cp in UnityEngine.Object.FindObjectsOfType<AramaCheckpoint>()){
+            var rest=cp.GetComponent<LanternRest>();if(!rest)rest=cp.gameObject.AddComponent<LanternRest>();if(!rest.hint){rest.hint=Label("Lantern rest hint",cp.transform.position+Vector3.up*3,"E · отдых");rest.hint.transform.SetParent(cp.transform,true);}
+        }
+        foreach(var label in UnityEngine.Object.FindObjectsOfType<TextMeshPro>(true))if(!label.GetComponent<RootwaysLabel>()&&!label.GetComponentInParent<LanternKeeper>()&&!label.GetComponentInParent<AramaCheckpoint>()&&!label.GetComponent<NearbyWorldHint>())label.gameObject.AddComponent<NearbyWorldHint>();
+        var hud=UnityEngine.Object.FindObjectOfType<PlayerHUD>();var hudData=new SerializedObject(hud);var notePanel=(GameObject)hudData.FindProperty("notificationPanel").objectReferenceValue;var note=(TMP_Text)hudData.FindProperty("notificationText").objectReferenceValue;if(notePanel){var rect=notePanel.GetComponent<RectTransform>();rect.anchorMin=rect.anchorMax=new Vector2(.5f,1);rect.anchoredPosition=new Vector2(0,-300);rect.sizeDelta=new Vector2(800,90);note.enableAutoSizing=true;note.fontSizeMin=18;note.fontSizeMax=22;}
+        var catalog=AssetDatabase.LoadAssetAtPath<InventoryCatalog>("Assets/Resources/Inventory/PlayerInventory.asset");var entry=catalog.entries.First(e=>e.id=="cleave");entry.russianName="Терновый размах";entry.russianDescription="Размах мечом: 150% урона и разрушение сухих зарослей. Цена: 1 сосредоточение. Нужна опора. Урон прерывает замах.";entry.englishDescription="A sword cleave: 150% damage and breaks dry brambles. Costs 1 focus. Requires solid footing. Incoming damage interrupts the windup.";entry.russianHint="Найди руну на острове за первым крюковым ущельем.";entry.englishHint="Find its rune on the island beyond the first grapple ravine.";EditorUtility.SetDirty(catalog);
+        foreach(var entry2 in catalog.entries.Where(e=>e.id=="sword")){entry2.russianDescription="Попадания мечом возвращают сосредоточение. Это запас для изученных приёмов: R стоит 1, Q — 2. Полный запас для применения не нужен.";entry2.englishDescription="Sword hits restore focus. It powers learned techniques: R costs 1, Q costs 2. You do not need a full meter to use them.";}
+        EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);AssetDatabase.SaveAssets();
+    }
+    static void Configure(GameObject player){var v=player.GetComponent<PlayerTechniqueVisual>();if(!v)v=player.AddComponent<PlayerTechniqueVisual>();v.frames=frames;v.walkFrames=walkFrames;}
+    static TextMeshPro Label(string name,Vector3 position,string content){var go=new GameObject(name);go.transform.SetParent(root);go.transform.position=position;var t=go.AddComponent<TextMeshPro>();t.font=AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/Art/UI/AternaUI/AternaUI SDF.asset");t.fontSize=3;t.text=content;t.alignment=TextAlignmentOptions.Center;t.rectTransform.sizeDelta=new Vector2(10,2);t.GetComponent<MeshRenderer>().sortingOrder=9;return t;}
+    static void Bramble(string name,Vector2 position,Vector2 size,string id){var go=new GameObject(name);go.transform.SetParent(root);go.transform.position=position;go.layer=3;go.tag="Ground";go.AddComponent<BoxCollider2D>().size=size;go.AddComponent<TechniqueBramble>().persistentId=id;var art=new GameObject("Dry amber thorn seal");art.transform.SetParent(go.transform,false);var sr=art.AddComponent<SpriteRenderer>();sr.sprite=AramaLevelBuilder.SpriteAt("Assets/Art/Arama/Encounters/Obstacles/BrambleBarrier.png");sr.sortingOrder=5;art.transform.localScale=new Vector3(size.x*2/sr.sprite.bounds.size.x,size.y/sr.sprite.bounds.size.y,1);sr.color=new Color(1,.65f,.36f);}
+    static void ImportArt(){AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);var ti=(TextureImporter)AssetImporter.GetAtPath(Sheet);ti.textureType=TextureImporterType.Sprite;ti.spriteImportMode=SpriteImportMode.Multiple;ti.alphaIsTransparency=true;ti.mipmapEnabled=false;ti.textureCompression=TextureImporterCompression.Uncompressed;ti.maxTextureSize=2048;ti.SaveAndReimport();var texture=AssetDatabase.LoadAssetAtPath<Texture2D>(Sheet);ti.spritePixelsPerUnit=texture.height/3f*.92f/2.65f;
+        var factory=new SpriteDataProviderFactories();factory.Init();var provider=factory.GetSpriteEditorDataProviderFromObject(ti);provider.InitSpriteEditorDataProvider();var previous=provider.GetSpriteRects();var cells=new SpriteRect[12];for(int i=0;i<12;i++){float w=texture.width/4f,h=texture.height/3f;string name="Technique_"+i.ToString("D2");int x=Mathf.RoundToInt(i%4*w),x2=Mathf.RoundToInt((i%4+1)*w),y=Mathf.RoundToInt((2-i/4)*h),y2=Mathf.RoundToInt((3-i/4)*h);cells[i]=new SpriteRect{name=name,rect=new Rect(x,y,x2-x,y2-y),alignment=SpriteAlignment.Center,pivot=new Vector2(.5f,.5f),spriteID=previous.FirstOrDefault(s=>s.name==name)?.spriteID??GUID.Generate()};}provider.SetSpriteRects(cells);provider.GetDataProvider<ISpriteNameFileIdDataProvider>().SetNameFileIdPairs(cells.Select(s=>new SpriteNameFileIdPair(s.name,s.spriteID)));provider.Apply();ti.SaveAndReimport();frames=AssetDatabase.LoadAllAssetsAtPath(Sheet).OfType<Sprite>().OrderBy(s=>s.name).ToArray();
+        ImportRun();if(AssetDatabase.LoadAssetAtPath<PlayerAnimationSet>(PlayerAnimationInstaller.SetPath))PlayerAnimationInstaller.NormalizeTechniqueAssets();var bg=(TextureImporter)AssetImporter.GetAtPath("Assets/Art/Arama/Sanctuary/RootSanctuary.png");bg.textureType=TextureImporterType.Sprite;bg.spriteImportMode=SpriteImportMode.Single;bg.mipmapEnabled=false;bg.textureCompression=TextureImporterCompression.Uncompressed;bg.SaveAndReimport();AssetDatabase.SaveAssets();
+    }
+    static void ImportRun(){const string path="Assets/Art/PlayerAbilities/WandererArmedRun.png";var ti=(TextureImporter)AssetImporter.GetAtPath(path);ti.textureType=TextureImporterType.Sprite;ti.spriteImportMode=SpriteImportMode.Multiple;ti.alphaIsTransparency=true;ti.mipmapEnabled=false;ti.textureCompression=TextureImporterCompression.Uncompressed;ti.maxTextureSize=2048;ti.SaveAndReimport();var texture=AssetDatabase.LoadAssetAtPath<Texture2D>(path);ti.spritePixelsPerUnit=texture.height/2f*.92f/2.65f;var factory=new SpriteDataProviderFactories();factory.Init();var p=factory.GetSpriteEditorDataProviderFromObject(ti);p.InitSpriteEditorDataProvider();var old=p.GetSpriteRects();var cells=new SpriteRect[8];for(int i=0;i<8;i++){float w=texture.width/4f,h=texture.height/2f;string name="ArmedRun_"+i;int x=Mathf.RoundToInt(i%4*w),x2=Mathf.RoundToInt((i%4+1)*w),y=Mathf.RoundToInt((1-i/4)*h),y2=Mathf.RoundToInt((2-i/4)*h);cells[i]=new SpriteRect{name=name,rect=new Rect(x,y,x2-x,y2-y),alignment=SpriteAlignment.Center,pivot=new Vector2(.5f,.5f),spriteID=old.FirstOrDefault(s=>s.name==name)?.spriteID??GUID.Generate()};}p.SetSpriteRects(cells);p.GetDataProvider<ISpriteNameFileIdDataProvider>().SetNameFileIdPairs(cells.Select(s=>new SpriteNameFileIdPair(s.name,s.spriteID)));p.Apply();ti.SaveAndReimport();walkFrames=AssetDatabase.LoadAllAssetsAtPath(path).OfType<Sprite>().OrderBy(s=>s.name).ToArray();}
+}

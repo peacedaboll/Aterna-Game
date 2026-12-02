@@ -1,0 +1,325 @@
+fileFormatVersion: 2
+guid: b1205553fb6c44f4f87f45bd9718acbb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 111.203766
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MorGrath_DeathStagger
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 643
+        width: 532
+        height: 608
+      alignment: 9
+      pivot: {x: 0.5323309, y: 0.02524667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -264, y: 152}
+        - {x: -258, y: 169}
+        - {x: -257, y: 171}
+        - {x: -247, y: 181}
+        - {x: -232, y: 194}
+        - {x: -182, y: 235}
+        - {x: -141, y: 267}
+        - {x: -45, y: 296}
+        - {x: 17, y: 302}
+        - {x: 20, y: 302}
+        - {x: 125, y: 292}
+        - {x: 150, y: 242}
+        - {x: 158, y: 220}
+        - {x: 256, y: -64}
+        - {x: 259, y: -89}
+        - {x: 264, y: -139}
+        - {x: 264, y: -145}
+        - {x: 241, y: -219}
+        - {x: 191, y: -297}
+        - {x: 190, y: -298}
+        - {x: 169, y: -299}
+        - {x: 125, y: -301}
+        - {x: -132, y: -302}
+        - {x: -197, y: -302}
+        - {x: -208, y: -301}
+        - {x: -233, y: -297}
+        - {x: -264, y: 139}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 759323ede28ca9342b26a3ff97ee8275
+      internalID: 833703790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_DeathCollapse
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 644
+        width: 549
+        height: 526
+      alignment: 9
+      pivot: {x: 0.6251366, y: 0.027281322}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -272.5, y: 53}
+        - {x: -250.5, y: 138}
+        - {x: -101.5, y: 232}
+        - {x: -29.5, y: 261}
+        - {x: -24.5, y: 261}
+        - {x: 46.5, y: 244}
+        - {x: 49.5, y: 243}
+        - {x: 54.5, y: 241}
+        - {x: 56.5, y: 240}
+        - {x: 62.5, y: 236}
+        - {x: 65.5, y: 232}
+        - {x: 242.5, y: -71}
+        - {x: 243.5, y: -73}
+        - {x: 271.5, y: -136}
+        - {x: 272.5, y: -139}
+        - {x: 272.5, y: -144}
+        - {x: 271.5, y: -174}
+        - {x: 270.5, y: -177}
+        - {x: 269.5, y: -179}
+        - {x: 230.5, y: -256}
+        - {x: 229.5, y: -257}
+        - {x: 216.5, y: -258}
+        - {x: 133.5, y: -261}
+        - {x: -151.5, y: -261}
+        - {x: -187.5, y: -260}
+        - {x: -201.5, y: -256}
+        - {x: -202.5, y: -255}
+        - {x: -271.5, y: 32}
+        - {x: -272.5, y: 50}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc3de006c9a1bc4db52d4855448b402
+      internalID: 828547076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_DeathShatter
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 18
+        width: 289
+        height: 220
+      alignment: 9
+      pivot: {x: 0.21176475, y: 0.06068182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -142.5, y: -100}
+        - {x: -67.5, y: 25}
+        - {x: -64.5, y: 29}
+        - {x: -56.5, y: 39}
+        - {x: -52.5, y: 43}
+        - {x: -49.5, y: 45}
+        - {x: -47.5, y: 46}
+        - {x: -31.5, y: 53}
+        - {x: 101.5, y: 108}
+        - {x: 106.5, y: 108}
+        - {x: 108.5, y: 107}
+        - {x: 112.5, y: 104}
+        - {x: 121.5, y: 95}
+        - {x: 127.5, y: 88}
+        - {x: 132.5, y: 79}
+        - {x: 133.5, y: 77}
+        - {x: 138.5, y: 65}
+        - {x: 140.5, y: 60}
+        - {x: 141.5, y: 57}
+        - {x: 142.5, y: 53}
+        - {x: 142.5, y: 48}
+        - {x: 128.5, y: -103}
+        - {x: 117.5, y: -104}
+        - {x: 21.5, y: -108}
+        - {x: -21.5, y: -108}
+        - {x: -86.5, y: -107}
+        - {x: -120.5, y: -106}
+        - {x: -140.5, y: -105}
+        - {x: -142.5, y: -104}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7466dbc477b92144d8fc6ee64c4300ca
+      internalID: 167438969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MorGrath_DeathEmbers
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 16
+        width: 472
+        height: 106
+      alignment: 9
+      pivot: {x: 0.6233051, y: 0.14481132}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -234, y: -42}
+        - {x: -233, y: -41}
+        - {x: -218, y: -27}
+        - {x: -200, y: -15}
+        - {x: -155, y: 11}
+        - {x: -143, y: 17}
+        - {x: -140, y: 18}
+        - {x: -44, y: 49}
+        - {x: -34, y: 51}
+        - {x: -19, y: 51}
+        - {x: 139, y: 30}
+        - {x: 145, y: 28}
+        - {x: 159, y: 21}
+        - {x: 220, y: -24}
+        - {x: 234, y: -38}
+        - {x: 234, y: -42}
+        - {x: 213, y: -46}
+        - {x: 203, y: -47}
+        - {x: 149, y: -49}
+        - {x: 27, y: -51}
+        - {x: -19, y: -51}
+        - {x: -108, y: -50}
+        - {x: -219, y: -48}
+        - {x: -231, y: -47}
+        - {x: -234, y: -46}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f861a317df0539846b2ab09269d109ac
+      internalID: 49919430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MorGrath_DeathCollapse: 828547076
+      MorGrath_DeathEmbers: 49919430
+      MorGrath_DeathShatter: 167438969
+      MorGrath_DeathStagger: 833703790
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

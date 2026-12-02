@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: bc05150c82f0a0b4d9b648c3304f805c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 147.45099
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ArmedRun_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 474
+        width: 389
+        height: 384
+      alignment: 9
+      pivot: {x: 0.6488432, y: 0.50767976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -192.5, y: -56}
+        - {x: -191.5, y: -52}
+        - {x: -180.5, y: -29}
+        - {x: -176.5, y: -24}
+        - {x: -36.5, y: 123}
+        - {x: -35.5, y: 124}
+        - {x: 53.5, y: 180}
+        - {x: 63.5, y: 185}
+        - {x: 74.5, y: 189}
+        - {x: 78.5, y: 190}
+        - {x: 93.5, y: 190}
+        - {x: 99.5, y: 189}
+        - {x: 108.5, y: 187}
+        - {x: 111.5, y: 186}
+        - {x: 120.5, y: 180}
+        - {x: 128.5, y: 174}
+        - {x: 130.5, y: 172}
+        - {x: 180.5, y: 73}
+        - {x: 182.5, y: 67}
+        - {x: 192.5, y: -178}
+        - {x: 192.5, y: -182}
+        - {x: 185.5, y: -189}
+        - {x: 182.5, y: -190}
+        - {x: 126.5, y: -190}
+        - {x: -120.5, y: -154}
+        - {x: -152.5, y: -122}
+        - {x: -192.5, y: -61}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca09f90f27b8fa34da5d5a1374651c06
+      internalID: 140025560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArmedRun_1
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 500
+        width: 362
+        height: 362
+      alignment: 9
+      pivot: {x: 0.64861876, y: 0.53577083}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -179, y: -34}
+        - {x: -178, y: -28}
+        - {x: -144, y: 26}
+        - {x: -140, y: 32}
+        - {x: -135, y: 39}
+        - {x: -129, y: 46}
+        - {x: -49, y: 117}
+        - {x: -38, y: 125}
+        - {x: -35, y: 127}
+        - {x: 36, y: 167}
+        - {x: 63, y: 177}
+        - {x: 83, y: 179}
+        - {x: 96, y: 179}
+        - {x: 101, y: 178}
+        - {x: 115, y: 174}
+        - {x: 117, y: 173}
+        - {x: 132, y: 158}
+        - {x: 177, y: 80}
+        - {x: 179, y: 76}
+        - {x: 179, y: 65}
+        - {x: 135, y: -43}
+        - {x: 134, y: -45}
+        - {x: 127, y: -52}
+        - {x: 43, y: -131}
+        - {x: 39, y: -133}
+        - {x: -102, y: -179}
+        - {x: -111, y: -179}
+        - {x: -179, y: -46}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eae1fff7df8a7d408b65423f35cc8b3
+      internalID: -338883339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArmedRun_2
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 473
+        width: 364
+        height: 384
+      alignment: 9
+      pivot: {x: 0.6395606, y: 0.50767976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -180, y: -70}
+        - {x: -170, y: -37}
+        - {x: -166, y: -29}
+        - {x: -164, y: -26}
+        - {x: -136, y: 13}
+        - {x: -53, y: 119}
+        - {x: -50, y: 122}
+        - {x: 46, y: 181}
+        - {x: 48, y: 182}
+        - {x: 60, y: 187}
+        - {x: 63, y: 188}
+        - {x: 71, y: 190}
+        - {x: 87, y: 190}
+        - {x: 102, y: 187}
+        - {x: 111, y: 183}
+        - {x: 121, y: 175}
+        - {x: 124, y: 172}
+        - {x: 125, y: 170}
+        - {x: 171, y: 60}
+        - {x: 180, y: -179}
+        - {x: 180, y: -182}
+        - {x: 175, y: -188}
+        - {x: 171, y: -189}
+        - {x: 151, y: -190}
+        - {x: 148, y: -190}
+        - {x: 111, y: -189}
+        - {x: -107, y: -140}
+        - {x: -154, y: -116}
+        - {x: -180, y: -75}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aee6b33981ff4041b2123739f975eb1
+      internalID: -1335192403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArmedRun_3
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 478
+        width: 354
+        height: 381
+      alignment: 9
+      pivot: {x: 0.662147, y: 0.5090526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -175, y: -47.5}
+        - {x: -174, y: -42.5}
+        - {x: -173, y: -38.5}
+        - {x: -165, y: -20.5}
+        - {x: -164, y: -18.5}
+        - {x: -162, y: -15.5}
+        - {x: -41, y: 118.5}
+        - {x: -39, y: 120.5}
+        - {x: -31, y: 126.5}
+        - {x: 33, y: 168.5}
+        - {x: 46, y: 176.5}
+        - {x: 70, y: 187.5}
+        - {x: 73, y: 188.5}
+        - {x: 100, y: 188.5}
+        - {x: 106, y: 187.5}
+        - {x: 113, y: 185.5}
+        - {x: 119, y: 183.5}
+        - {x: 126, y: 178.5}
+        - {x: 134, y: 170.5}
+        - {x: 136, y: 167.5}
+        - {x: 137, y: 165.5}
+        - {x: 174, y: 71.5}
+        - {x: 175, y: 68.5}
+        - {x: 175, y: 58.5}
+        - {x: 117, y: -65.5}
+        - {x: 116, y: -67.5}
+        - {x: 22, y: -186.5}
+        - {x: 20, y: -187.5}
+        - {x: 16, y: -188.5}
+        - {x: -8, y: -188.5}
+        - {x: -33, y: -181.5}
+        - {x: -38, y: -179.5}
+        - {x: -40, y: -178.5}
+        - {x: -43, y: -176.5}
+        - {x: -175, y: -57.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eec2ebc79bed24f408f1f84b27193bba
+      internalID: -1234463627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArmedRun_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 30
+        width: 398
+        height: 384
+      alignment: 9
+      pivot: {x: 0.6341709, y: 0.50507563}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -197, y: -55}
+        - {x: -192, y: -45}
+        - {x: -186, y: -36}
+        - {x: -52, y: 124}
+        - {x: -46, y: 129}
+        - {x: -41, y: 133}
+        - {x: 47, y: 179}
+        - {x: 65, y: 188}
+        - {x: 75, y: 190}
+        - {x: 90, y: 190}
+        - {x: 95, y: 189}
+        - {x: 104, y: 186}
+        - {x: 112, y: 183}
+        - {x: 116, y: 181}
+        - {x: 126, y: 171}
+        - {x: 197, y: 69}
+        - {x: 197, y: 66}
+        - {x: 187, y: -184}
+        - {x: 181, y: -189}
+        - {x: 172, y: -190}
+        - {x: 124, y: -190}
+        - {x: -125, y: -156}
+        - {x: -158, y: -123}
+        - {x: -197, y: -61}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae106c1ee274be4dba760513eba182e
+      internalID: -837948953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArmedRun_5
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 53
+        width: 381
+        height: 366
+      alignment: 9
+      pivot: {x: 0.61364824, y: 0.5326476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -188.5, y: -26}
+        - {x: -166.5, y: 37}
+        - {x: -159.5, y: 51}
+        - {x: -157.5, y: 54}
+        - {x: -155.5, y: 56}
+        - {x: -147.5, y: 62}
+        - {x: -137.5, y: 69}
+        - {x: -44.5, y: 132}
+        - {x: -41.5, y: 134}
+        - {x: -39.5, y: 135}
+        - {x: 48.5, y: 176}
+        - {x: 52.5, y: 177}
+        - {x: 69.5, y: 181}
+        - {x: 76.5, y: 181}
+        - {x: 85.5, y: 180}
+        - {x: 90.5, y: 179}
+        - {x: 106.5, y: 175}
+        - {x: 107.5, y: 174}
+        - {x: 122.5, y: 158}
+        - {x: 188.5, y: 71}
+        - {x: 188.5, y: 66}
+        - {x: 123.5, y: -43}
+        - {x: 115.5, y: -51}
+        - {x: 30.5, y: -131}
+        - {x: 28.5, y: -132}
+        - {x: -111.5, y: -181}
+        - {x: -116.5, y: -181}
+        - {x: -118.5, y: -180}
+        - {x: -119.5, y: -179}
+        - {x: -122.5, y: -173}
+        - {x: -188.5, y: -38}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c24721c383cc040933672d6b911fd6
+      internalID: 1486100649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArmedRun_6
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 30
+        width: 384
+        height: 382
+      alignment: 9
+      pivot: {x: 0.6114585, y: 0.51033777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -190, y: -70}
+        - {x: -188, y: -62}
+        - {x: -181, y: -38}
+        - {x: -179, y: -32}
+        - {x: -177, y: -28}
+        - {x: -174, y: -23}
+        - {x: -64, y: 122}
+        - {x: -61, y: 125}
+        - {x: -50, y: 131}
+        - {x: 39, y: 179}
+        - {x: 57, y: 188}
+        - {x: 60, y: 189}
+        - {x: 84, y: 189}
+        - {x: 104, y: 183}
+        - {x: 115, y: 173}
+        - {x: 190, y: 61}
+        - {x: 190, y: 57}
+        - {x: 171, y: -181}
+        - {x: 166, y: -187}
+        - {x: 164, y: -188}
+        - {x: 156, y: -189}
+        - {x: 105, y: -189}
+        - {x: 99, y: -188}
+        - {x: -118, y: -140}
+        - {x: -166, y: -107}
+        - {x: -190, y: -74}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b0c18101e671f4daa237e8632fef57
+      internalID: -583119724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArmedRun_7
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 34
+        width: 389
+        height: 381
+      alignment: 9
+      pivot: {x: 0.6025708, y: 0.5090526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -192.5, y: -42.5}
+        - {x: -191.5, y: -38.5}
+        - {x: -185.5, y: -20.5}
+        - {x: -182.5, y: -14.5}
+        - {x: -177.5, y: -7.5}
+        - {x: -64.5, y: 114.5}
+        - {x: -61.5, y: 117.5}
+        - {x: -55.5, y: 122.5}
+        - {x: -45.5, y: 129.5}
+        - {x: 15.5, y: 167.5}
+        - {x: 28.5, y: 175.5}
+        - {x: 54.5, y: 188.5}
+        - {x: 81.5, y: 188.5}
+        - {x: 89.5, y: 187.5}
+        - {x: 98.5, y: 184.5}
+        - {x: 107.5, y: 180.5}
+        - {x: 111.5, y: 176.5}
+        - {x: 118.5, y: 168.5}
+        - {x: 192.5, y: 57.5}
+        - {x: 192.5, y: 53.5}
+        - {x: 96.5, y: -69.5}
+        - {x: 5.5, y: -185.5}
+        - {x: 3.5, y: -187.5}
+        - {x: 0.5, y: -188.5}
+        - {x: -24.5, y: -188.5}
+        - {x: -51.5, y: -179.5}
+        - {x: -56.5, y: -177.5}
+        - {x: -59.5, y: -175.5}
+        - {x: -137.5, y: -110.5}
+        - {x: -192.5, y: -58.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62d17a16cab808b449cbaf8ea7d1f190
+      internalID: 105399308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ArmedRun_0: 140025560
+      ArmedRun_1: -338883339
+      ArmedRun_2: -1335192403
+      ArmedRun_3: -1234463627
+      ArmedRun_4: -837948953
+      ArmedRun_5: 1486100649
+      ArmedRun_6: -583119724
+      ArmedRun_7: 105399308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using System.Linq;
 using UnityEngine.SceneManagement;
 
 public class PauseMenuController : MonoBehaviour
@@ -12,10 +13,15 @@ public class PauseMenuController : MonoBehaviour
     [Header("Scene")]
     [SerializeField] private string mainMenuSceneName = "MainMenu";
 
+    [SerializeField] private SettingsMenuController settingsMenu;
+    private GameOverMenu gameOver;
+    private Aterna.Arama.AramaEndUI ending;
     public bool IsPaused { get; private set; }
 
     private void Awake()
     {
+        ending = FindObjectOfType<Aterna.Arama.AramaEndUI>(true);
+        gameOver = FindObjectsOfType<GameOverMenu>(true).FirstOrDefault(g => g.gameObject.name == "GameOverPanel");
         Time.timeScale = 1f;
         IsPaused = false;
 
@@ -31,6 +37,14 @@ public class PauseMenuController : MonoBehaviour
 
     private void Update()
     {
+        if(CampaignCinematic.Active&&!IsPaused)return;
+        if(ClockWorld.MapOpen||ClockWorld.MapClosedFrame==Time.frameCount)return;
+        if (Aterna.Batava.BatavaWorld.MapOpen || Aterna.Batava.BatavaWorld.MapClosedFrame == Time.frameCount) return;
+        if (InventoryUI.IsOpen || InventoryUI.LastCloseFrame == Time.frameCount) return;
+        if (Aterna.Arama.RootwaysMap.IsOpen || Aterna.Arama.RootwaysMap.LastCloseFrame == Time.frameCount) return;
+        if (ending && ending.IsOpen) return;
+        if (gameOver && gameOver.gameObject.activeInHierarchy) return;
+        if ((settingsMenu && settingsMenu.gameObject.activeInHierarchy) || SettingsMenuController.LastCloseFrame == Time.frameCount) return;
         if (!Input.GetKeyDown(KeyCode.Escape))
             return;
 
@@ -51,7 +65,10 @@ public class PauseMenuController : MonoBehaviour
 
     public void PauseGame()
     {
-        IsPaused = true;
+        if(CampaignCinematic.Active)return;
+        var hud = FindObjectOfType<PlayerHUD>();
+        if (hud) hud.CloseCharacterPanel();
+        if (!IsPaused) Aterna.Audio.AternaAudio.Play(Aterna.Audio.SoundCue.Pause); IsPaused = true;
         Time.timeScale = 0f;
 
         if (pauseRoot != null)
@@ -66,12 +83,15 @@ public class PauseMenuController : MonoBehaviour
 
     public void ResumeGame()
     {
+        if (IsPaused) Aterna.Audio.AternaAudio.Play(Aterna.Audio.SoundCue.Resume);
         IsPaused = false;
         Time.timeScale = 1f;
 
         if (pauseRoot != null)
             pauseRoot.SetActive(false);
     }
+
+    public void OpenSettings() { if (!IsPaused) PauseGame(); if (settingsMenu) settingsMenu.OpenSettings(); }
 
     public void OpenExitConfirmation()
     {
@@ -87,7 +107,7 @@ public class PauseMenuController : MonoBehaviour
         if (string.IsNullOrWhiteSpace(mainMenuSceneName))
         {
             Debug.LogError(
-                "PauseMenuController: не указана сцена главного меню.",
+                "PauseMenuController: РЅРµ СѓРєР°Р·Р°РЅР° СЃС†РµРЅР° РіР»Р°РІРЅРѕРіРѕ РјРµРЅСЋ.",
                 this);
             return;
         }
@@ -95,13 +115,14 @@ public class PauseMenuController : MonoBehaviour
         if (!Application.CanStreamedLevelBeLoaded(mainMenuSceneName))
         {
             Debug.LogError(
-                "PauseMenuController: сцена '" +
+                "PauseMenuController: СЃС†РµРЅР° '" +
                 mainMenuSceneName +
-                "' недоступна. Проверь имя сцены и Build Settings.",
+                "' РЅРµРґРѕСЃС‚СѓРїРЅР°. РџСЂРѕРІРµСЂСЊ РёРјСЏ СЃС†РµРЅС‹ Рё Build Settings.",
                 this);
             return;
         }
 
+        gameOver = FindObjectsOfType<GameOverMenu>(true).FirstOrDefault(g => g.gameObject.name == "GameOverPanel");
         Time.timeScale = 1f;
         IsPaused = false;
 
@@ -119,7 +140,7 @@ public class PauseMenuController : MonoBehaviour
 
     public void QuitGame()
     {
-        Time.timeScale = 1f;
-        Application.Quit();
+        // The in-game action returns to the main menu after the existing confirmation.
+        OpenExitConfirmation();
     }
 }

@@ -14,14 +14,23 @@ public class PlayerGrapple : MonoBehaviour
     private Rigidbody2D rb;
     private Camera mainCamera;
     private bool isGrappling = false;
+    public bool IsGrappling => isGrappling;
     private Vector2 grapplePoint;
     private float originalGravity;
+    private Health health;
+    private PlayerController controller;
+    private readonly RaycastHit2D[] grappleHits = new RaycastHit2D[32];
+    public Vector2 GrapplePoint => grapplePoint;
+    public float StartedAt {get;private set;} = -100;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        health = GetComponent<Health>();
+        controller = GetComponent<PlayerController>();
+        if (!equipment) equipment = GetComponent<PlayerEquipment>();
         mainCamera = Camera.main;
-        originalGravity = rb.gravityScale; // Запоминаем твою гравитацию (например, 3)
+        originalGravity = rb.gravityScale; // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, 3)
 
         if (lineRenderer != null)
             lineRenderer.enabled = false;
@@ -29,10 +38,20 @@ public class PlayerGrapple : MonoBehaviour
 
     private void Update()
     {
-        if (equipment == null || equipment.currentItem != PlayerEquipment.EquippedItem.GrappleHook)
+        if(VesperPlayer.Selected)return;
+        if (health && health.IsDead || controller && controller.IsControlLocked)
+        {
+            if (isGrappling) StopGrapple();
             return;
+        }
+        if (Time.timeScale <= 0) return;
+        if (equipment == null || equipment.currentItem != PlayerEquipment.EquippedItem.GrappleHook)
+        {
+            if (isGrappling) StopGrapple();
+            return;
+        }
 
-        // Если мы уже летим, нажатие ПРОБЕЛА или ЛКМ отцепит нас
+        // пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ
         if (isGrappling)
         {
             if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0))
@@ -42,18 +61,12 @@ public class PlayerGrapple : MonoBehaviour
             }
         }
 
-        // Выстрел крюком (только если еще не летим)
+        // пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ)
         if (!isGrappling && Input.GetMouseButtonDown(0))
         {
             Vector3 mousePos = mainCamera.ScreenToWorldPoint(Input.mousePosition);
             mousePos.z = 0f;
-            Vector2 direction = (mousePos - transform.position).normalized;
-            RaycastHit2D hit = Physics2D.Raycast(transform.position, direction, maxDistance, grappleLayer);
-
-            if (hit.collider != null)
-            {
-                StartGrapple(hit.point);
-            }
+            TryStartGrapple(mousePos);
         }
     }
 
@@ -61,16 +74,18 @@ public class PlayerGrapple : MonoBehaviour
     {
         if (isGrappling)
         {
-            // Тянем к точке
+            if(VesperPlayer.Selected){StopGrapple();return;}
+        if (health && health.IsDead || controller && controller.IsControlLocked) { StopGrapple(); return; }
+            // пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ
             Vector2 direction = (grapplePoint - (Vector2)transform.position).normalized;
             rb.velocity = direction * pullSpeed;
 
-            // Обновляем веревку
+            // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
             if (lineRenderer != null)
                 lineRenderer.SetPosition(1, transform.position);
 
-            // Если мы долетели (дистанция стала меньше 2 метров) - отцепляемся
-            // 2 метра - это безопасное расстояние, чтобы не врезаться в стену намертво
+            // пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ (пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ 2 пїЅпїЅпїЅпїЅпїЅпїЅ) - пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+            // 2 пїЅпїЅпїЅпїЅпїЅ - пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
             if (Vector2.Distance(transform.position, grapplePoint) < 2f)
             {
                 StopGrapple();
@@ -80,7 +95,7 @@ public class PlayerGrapple : MonoBehaviour
 
     private void StartGrapple(Vector2 point)
     {
-        isGrappling = true;
+        isGrappling = true; StartedAt=Time.time; Aterna.Audio.AternaAudio.At(Aterna.Audio.SoundCue.Grapple, transform.position);
         grapplePoint = point;
         rb.gravityScale = 0f;
 
@@ -92,12 +107,51 @@ public class PlayerGrapple : MonoBehaviour
         }
     }
 
-    private void StopGrapple()
+    public bool TryStartGrapple(Vector2 worldPoint){return VesperPlayer.Selected?TryShadowChain(worldPoint):FindAnchor(worldPoint,false);}
+    public bool TryShadowChain(Vector2 worldPoint){var v=GetComponent<VesperPlayer>();return VesperPlayer.Selected&&v&&v.ChainSelected&&FindAnchor(worldPoint,true); }
+    bool FindAnchor(Vector2 worldPoint,bool shadow)
+    {
+        if (!isActiveAndEnabled || Time.timeScale <= 0f || !equipment || !shadow&&!equipment.hasGrappleHook ||
+            (GetComponent<PlayerAbilities>() && GetComponent<PlayerAbilities>().IsBusy) ||
+            !shadow&&equipment.currentItem != PlayerEquipment.EquippedItem.GrappleHook ||
+            (health && health.IsDead) || (controller && controller.IsControlLocked)) return false;
+        Vector2 direction = worldPoint - (Vector2)transform.position;
+        if (direction.sqrMagnitude < .001f) return false;
+        // Cyan grapple anchors ARE triggers. Exclude the boss, not every trigger.
+        var filter = new ContactFilter2D(); filter.SetLayerMask(grappleLayer); filter.useTriggers = true;
+        int count = Physics2D.Raycast(transform.position, direction.normalized, filter, grappleHits, maxDistance);
+        for (int i = 0; i < count; i++)
+        {
+            var hit = grappleHits[i];
+            if (!hit.collider || hit.collider.transform.root == transform.root ||
+                hit.collider.GetComponentInParent<Aterna.Arama.AramaBoss>()) continue;
+            // Anchors are triggers, but solid terrain in front of them blocks a pull.
+            var obstruction = Physics2D.Linecast(transform.position, hit.point, 1 << 3);
+            if (obstruction)
+            {
+                var platform = obstruction.collider.GetComponent<PlatformEffector2D>();
+                if (!obstruction.collider.usedByEffector || !platform || Mathf.Abs(Mathf.DeltaAngle(platform.rotationalOffset,0)) > 1f) return false;
+            }
+            var heavyRing=hit.collider.GetComponent<Aterna.Batava.BatavaAnchor>();
+            if(VesperPlayer.Selected){var vesper=GetComponent<VesperPlayer>();bool cast=vesper&&vesper.TryShadowAnchor(hit.collider.bounds.center);if(cast&&heavyRing)heavyRing.Activate();if(cast)hit.collider.GetComponent<ClockAnchor>()?.Activate();return cast;}
+            if(heavyRing)heavyRing.Activate();
+            StartGrapple(hit.point);
+            return true;
+        }
+        return false;
+    }
+
+    public void StopGrapple()
     {
         isGrappling = false;
-        rb.gravityScale = originalGravity; // Возвращаем гравитацию
+        rb.velocity = Vector2.ClampMagnitude(rb.velocity, 7f);
+        rb.gravityScale = originalGravity; // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
 
         if (lineRenderer != null)
             lineRenderer.enabled = false;
+    }
+    private void OnDisable()
+    {
+        if (isGrappling && rb != null) StopGrapple();
     }
 }

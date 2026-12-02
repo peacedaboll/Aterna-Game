@@ -29,4 +29,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/CTown.unity
     guid: b25baf05a137dd445be1b669e6cbe0d5
+  - enabled: 1
+    path: Assets/Scenes/ZeroHour.unity
+    guid: 1669eff62fa73f7499a875f5055762e9
   m_configObjects: {}

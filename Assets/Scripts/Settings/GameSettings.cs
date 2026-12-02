@@ -11,6 +11,7 @@ public enum GameLanguage
 [Serializable]
 public sealed class SettingsData
 {
+    public GameDifficulty difficulty;
     public int resolutionIndex;
     public bool windowed;
     public float volume;
@@ -20,6 +21,7 @@ public sealed class SettingsData
     {
         return new SettingsData
         {
+            difficulty = difficulty,
             resolutionIndex = resolutionIndex,
             windowed = windowed,
             volume = volume,
@@ -48,6 +50,29 @@ public static class GameSettings
 
     private static readonly List<Vector2Int> availableResolutions = new List<Vector2Int>();
     private static bool initialized;
+    private static SettingsData applied;
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetSession() { initialized=false; applied=null; availableResolutions.Clear(); }
+    private static GameLanguage runtimeLanguage;
+    public static GameLanguage RuntimeLanguage { get { Initialize(); return runtimeLanguage; } }
+    public static event Action<Vector2Int, bool> DisplayApplied;
+    public static void PreviewLanguage(GameLanguage value) { Initialize(); runtimeLanguage = value; LanguageChanged?.Invoke(value); }
+    public static void PreviewVolume(float value) { AudioListener.volume = Mathf.Clamp01(value); }
+    public static void PreviewSettings(SettingsData settings)
+    {
+        Initialize();
+        var preview = Normalize(settings);
+        runtimeLanguage = preview.language;
+        ApplyRuntime(preview);
+        LanguageChanged?.Invoke(runtimeLanguage);
+    }
+    public static void CancelPreview() { Initialize(); PreviewSettings(current); }
+    public static void ReloadFromPreferences()
+    {
+        initialized = false;
+        applied = null;
+        Initialize();
+    }
 
     private static SettingsData current = new SettingsData
     {
@@ -57,6 +82,7 @@ public static class GameSettings
         language = GameLanguage.Russian
     };
 
+    public static GameDifficulty RuntimeDifficulty {get {Initialize();return current.difficulty;}}
     public static event Action<GameLanguage> LanguageChanged;
 
     public static SettingsData Current
@@ -119,6 +145,7 @@ public static class GameSettings
         current = Normalize(new SettingsData
         {
             resolutionIndex = resolutionIndex,
+            difficulty = (GameDifficulty)Mathf.Clamp(PlayerPrefs.GetInt("Settings.Difficulty",0),0,2),
             windowed = PlayerPrefs.GetInt(WindowedKey, 0) == 1,
             volume = PlayerPrefs.GetFloat(VolumeKey, 1f),
             language = languageIndex == (int)GameLanguage.English
@@ -127,11 +154,12 @@ public static class GameSettings
         });
 
         initialized = true;
+        runtimeLanguage = current.language;
         ApplyRuntime(current);
         LanguageChanged?.Invoke(current.language);
     }
 
-    public static void SaveAndApply(SettingsData settings)
+    public static void SaveAndApply(SettingsData settings, bool persistImmediately = true)
     {
         Initialize();
 
@@ -142,6 +170,7 @@ public static class GameSettings
         }
 
         current = Normalize(settings);
+        runtimeLanguage = current.language;
         ApplyRuntime(current);
 
         Vector2Int resolution = GetResolution(current.resolutionIndex);
@@ -151,7 +180,8 @@ public static class GameSettings
         PlayerPrefs.SetInt(WindowedKey, current.windowed ? 1 : 0);
         PlayerPrefs.SetFloat(VolumeKey, current.volume);
         PlayerPrefs.SetInt(LanguageKey, (int)current.language);
-        PlayerPrefs.Save();
+        PlayerPrefs.SetInt("Settings.Difficulty",(int)current.difficulty);
+        if (persistImmediately) PlayerPrefs.Save();
 
         LanguageChanged?.Invoke(current.language);
     }
@@ -173,8 +203,7 @@ public static class GameSettings
         if (currentSize.x >= 800 && currentSize.y >= 600 && !availableResolutions.Contains(currentSize))
             availableResolutions.Add(currentSize);
 
-        if (availableResolutions.Count == 0)
-            availableResolutions.AddRange(FallbackResolutions);
+        foreach (var size in FallbackResolutions) if (!availableResolutions.Contains(size)) availableResolutions.Add(size);
 
         availableResolutions.Sort((a, b) =>
         {
@@ -216,6 +245,7 @@ public static class GameSettings
     {
         return new SettingsData
         {
+            difficulty = (GameDifficulty)Mathf.Clamp((int)data.difficulty,0,2),
             resolutionIndex = Mathf.Clamp(data.resolutionIndex, 0, availableResolutions.Count - 1),
             windowed = data.windowed,
             volume = Mathf.Clamp01(data.volume),
@@ -230,9 +260,12 @@ public static class GameSettings
         Vector2Int resolution = GetResolution(settings.resolutionIndex);
         FullScreenMode mode = settings.windowed
             ? FullScreenMode.Windowed
-            : FullScreenMode.ExclusiveFullScreen;
+            : FullScreenMode.FullScreenWindow;
 
-        Screen.SetResolution(resolution.x, resolution.y, mode);
+        bool displayChanged = applied == null || applied.resolutionIndex != settings.resolutionIndex || applied.windowed != settings.windowed;
+        if (displayChanged) Screen.SetResolution(resolution.x, resolution.y, mode);
         AudioListener.volume = settings.volume;
+        applied = settings.Clone();
+        if (displayChanged) DisplayApplied?.Invoke(resolution, settings.windowed);
     }
 }

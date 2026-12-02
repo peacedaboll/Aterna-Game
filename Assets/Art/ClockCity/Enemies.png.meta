@@ -1,0 +1,874 @@
+fileFormatVersion: 2
+guid: 55995a8fd448b4248a4ea5c111cb3a1c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemies00
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 932
+        width: 172
+        height: 285
+      alignment: 9
+      pivot: {x: 0.45639536, y: 0.014035088}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -84, y: -25.5}
+        - {x: -29, y: 115.5}
+        - {x: -27, y: 117.5}
+        - {x: 45, y: 140.5}
+        - {x: 49, y: 140.5}
+        - {x: 77, y: 101.5}
+        - {x: 80, y: 96.5}
+        - {x: 81, y: 94.5}
+        - {x: 82, y: 91.5}
+        - {x: 83, y: 87.5}
+        - {x: 84, y: 81.5}
+        - {x: 84, y: 76.5}
+        - {x: 83, y: 70.5}
+        - {x: 82, y: 66.5}
+        - {x: 26, y: -133.5}
+        - {x: 24, y: -135.5}
+        - {x: 22, y: -136.5}
+        - {x: -22, y: -140.5}
+        - {x: -34, y: -140.5}
+        - {x: -39, y: -139.5}
+        - {x: -42, y: -138.5}
+        - {x: -46, y: -136.5}
+        - {x: -76, y: -118.5}
+        - {x: -82, y: -99.5}
+        - {x: -84, y: -86.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14cdeca44321f7c4eaec0c5c5720c122
+      internalID: 1345684474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies01
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 933
+        width: 201
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5497512, y: 0.014981274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -98.5, y: -65.5}
+        - {x: -96.5, y: -48.5}
+        - {x: -85.5, y: -13.5}
+        - {x: -84.5, y: -10.5}
+        - {x: -83.5, y: -8.5}
+        - {x: -57.5, y: 41.5}
+        - {x: -6.5, y: 118.5}
+        - {x: -3.5, y: 121.5}
+        - {x: 75.5, y: 131.5}
+        - {x: 78.5, y: 131.5}
+        - {x: 79.5, y: 130.5}
+        - {x: 95.5, y: 99.5}
+        - {x: 97.5, y: 95.5}
+        - {x: 98.5, y: 92.5}
+        - {x: 98.5, y: 75.5}
+        - {x: 89.5, y: -105.5}
+        - {x: 87.5, y: -109.5}
+        - {x: 78.5, y: -118.5}
+        - {x: 75.5, y: -120.5}
+        - {x: 65.5, y: -126.5}
+        - {x: 59.5, y: -129.5}
+        - {x: -36.5, y: -131.5}
+        - {x: -42.5, y: -131.5}
+        - {x: -49.5, y: -130.5}
+        - {x: -52.5, y: -129.5}
+        - {x: -62.5, y: -125.5}
+        - {x: -66.5, y: -123.5}
+        - {x: -67.5, y: -122.5}
+        - {x: -93.5, y: -95.5}
+        - {x: -98.5, y: -72.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09371c069bc784040a4017bb2c69fbf0
+      internalID: -1142110157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies02
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 936
+        width: 208
+        height: 259
+      alignment: 9
+      pivot: {x: 0.56971157, y: 0.011583012}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -102, y: -50.5}
+        - {x: 4, y: 118.5}
+        - {x: 5, y: 119.5}
+        - {x: 82, y: 127.5}
+        - {x: 86, y: 127.5}
+        - {x: 100, y: 90.5}
+        - {x: 101, y: 87.5}
+        - {x: 102, y: 83.5}
+        - {x: 102, y: 72.5}
+        - {x: 79, y: -122.5}
+        - {x: 76, y: -124.5}
+        - {x: 74, y: -125.5}
+        - {x: 71, y: -126.5}
+        - {x: 67, y: -127.5}
+        - {x: -50, y: -127.5}
+        - {x: -54, y: -126.5}
+        - {x: -58, y: -124.5}
+        - {x: -63, y: -119.5}
+        - {x: -102, y: -66.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b5ee62557f02884c807389ac28f26ab
+      internalID: -2071703026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies03
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 934
+        width: 231
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.015686275}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -113.5, y: -49.5}
+        - {x: -111.5, y: 117.5}
+        - {x: -107.5, y: 120.5}
+        - {x: -105.5, y: 121.5}
+        - {x: -100.5, y: 123.5}
+        - {x: -95.5, y: 124.5}
+        - {x: -81.5, y: 125.5}
+        - {x: -70.5, y: 125.5}
+        - {x: -64.5, y: 124.5}
+        - {x: 12.5, y: 99.5}
+        - {x: 15.5, y: 98.5}
+        - {x: 17.5, y: 97.5}
+        - {x: 105.5, y: 24.5}
+        - {x: 108.5, y: 21.5}
+        - {x: 113.5, y: 13.5}
+        - {x: 113.5, y: 8.5}
+        - {x: 92.5, y: -121.5}
+        - {x: 86.5, y: -123.5}
+        - {x: -75.5, y: -125.5}
+        - {x: -82.5, y: -125.5}
+        - {x: -89.5, y: -124.5}
+        - {x: -91.5, y: -123.5}
+        - {x: -92.5, y: -122.5}
+        - {x: -112.5, y: -91.5}
+        - {x: -113.5, y: -53.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d79fd4943ec444fa85a50a793aaadd
+      internalID: 586922403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies04
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 641
+        width: 273
+        height: 229
+      alignment: 9
+      pivot: {x: 0.48168498, y: 0.013100437}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -134.5, y: -63.5}
+        - {x: -127.5, y: -23.5}
+        - {x: -78.5, y: 54.5}
+        - {x: -73.5, y: 59.5}
+        - {x: -17.5, y: 112.5}
+        - {x: -9.5, y: 112.5}
+        - {x: 104.5, y: 83.5}
+        - {x: 107.5, y: 82.5}
+        - {x: 111.5, y: 80.5}
+        - {x: 119.5, y: 72.5}
+        - {x: 134.5, y: 55.5}
+        - {x: 134.5, y: 51.5}
+        - {x: 61.5, y: -106.5}
+        - {x: 60.5, y: -107.5}
+        - {x: 57.5, y: -108.5}
+        - {x: 53.5, y: -109.5}
+        - {x: -107.5, y: -112.5}
+        - {x: -124.5, y: -112.5}
+        - {x: -127.5, y: -111.5}
+        - {x: -129.5, y: -109.5}
+        - {x: -134.5, y: -68.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f8f0671b7b47af4c9dd1f9de0921cac
+      internalID: -1871130318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies05
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 641
+        width: 236
+        height: 225
+      alignment: 9
+      pivot: {x: 0.45127118, y: 0.013333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -116, y: -74.5}
+        - {x: -104, y: 21.5}
+        - {x: -88, y: 79.5}
+        - {x: -82, y: 96.5}
+        - {x: -81, y: 98.5}
+        - {x: -79, y: 101.5}
+        - {x: -71, y: 106.5}
+        - {x: -69, y: 107.5}
+        - {x: -54, y: 110.5}
+        - {x: -37, y: 110.5}
+        - {x: 42, y: 94.5}
+        - {x: 47, y: 90.5}
+        - {x: 50, y: 87.5}
+        - {x: 116, y: -93.5}
+        - {x: 116, y: -97.5}
+        - {x: 68, y: -108.5}
+        - {x: -66, y: -110.5}
+        - {x: -85, y: -110.5}
+        - {x: -88, y: -109.5}
+        - {x: -90, y: -107.5}
+        - {x: -116, y: -78.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41db8859233eb8942a3269a6e48d54a9
+      internalID: -1035300830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies06
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 638
+        width: 255
+        height: 173
+      alignment: 9
+      pivot: {x: 0.5156863, y: 0.01734104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -125.5, y: -68.5}
+        - {x: -121.5, y: -52.5}
+        - {x: -33.5, y: 57.5}
+        - {x: -30.5, y: 59.5}
+        - {x: -28.5, y: 60.5}
+        - {x: 0.5, y: 73.5}
+        - {x: 3.5, y: 74.5}
+        - {x: 52.5, y: 84.5}
+        - {x: 60.5, y: 84.5}
+        - {x: 62.5, y: 83.5}
+        - {x: 63.5, y: 82.5}
+        - {x: 65.5, y: 78.5}
+        - {x: 125.5, y: -66.5}
+        - {x: 125.5, y: -69.5}
+        - {x: 124.5, y: -70.5}
+        - {x: 97.5, y: -82.5}
+        - {x: 94.5, y: -83.5}
+        - {x: 89.5, y: -84.5}
+        - {x: 68.5, y: -84.5}
+        - {x: -72.5, y: -82.5}
+        - {x: -101.5, y: -78.5}
+        - {x: -124.5, y: -73.5}
+        - {x: -125.5, y: -72.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26383d9e1fd0d1d46a92da1884ddc3ad
+      internalID: -717828515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies07
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 640
+        width: 280
+        height: 77
+      alignment: 9
+      pivot: {x: 0.51964283, y: 0.038961038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -138, y: -18.5}
+        - {x: -137, y: -15.5}
+        - {x: -135, y: -11.5}
+        - {x: -133, y: -8.5}
+        - {x: -132, y: -7.5}
+        - {x: -95, y: 26.5}
+        - {x: -85, y: 33.5}
+        - {x: -81, y: 35.5}
+        - {x: -19, y: 36.5}
+        - {x: 30, y: 36.5}
+        - {x: 53, y: 34.5}
+        - {x: 79, y: 28.5}
+        - {x: 81, y: 27.5}
+        - {x: 96, y: 17.5}
+        - {x: 138, y: -14.5}
+        - {x: 138, y: -18.5}
+        - {x: 137, y: -19.5}
+        - {x: 120, y: -33.5}
+        - {x: 116, y: -35.5}
+        - {x: 113, y: -36.5}
+        - {x: 95, y: -36.5}
+        - {x: -28, y: -34.5}
+        - {x: -122, y: -29.5}
+        - {x: -134, y: -27.5}
+        - {x: -136, y: -26.5}
+        - {x: -137, y: -25.5}
+        - {x: -138, y: -23.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 453f8d2d55efd114385411747026c494
+      internalID: 1113524801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies08
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 353
+        width: 243
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5493827, y: 0.01863354}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -119.5, y: -41.5}
+        - {x: -118.5, y: -38.5}
+        - {x: -115.5, y: -31.5}
+        - {x: -87.5, y: 28.5}
+        - {x: -86.5, y: 30.5}
+        - {x: -84.5, y: 32.5}
+        - {x: -79.5, y: 36.5}
+        - {x: -71.5, y: 40.5}
+        - {x: -64.5, y: 43.5}
+        - {x: -61.5, y: 44.5}
+        - {x: -47.5, y: 48.5}
+        - {x: 75.5, y: 78.5}
+        - {x: 89.5, y: 78.5}
+        - {x: 93.5, y: 77.5}
+        - {x: 97.5, y: 75.5}
+        - {x: 101.5, y: 72.5}
+        - {x: 109.5, y: 64.5}
+        - {x: 113.5, y: 56.5}
+        - {x: 115.5, y: 51.5}
+        - {x: 116.5, y: 46.5}
+        - {x: 119.5, y: -5.5}
+        - {x: 119.5, y: -12.5}
+        - {x: 117.5, y: -70.5}
+        - {x: 89.5, y: -75.5}
+        - {x: 20.5, y: -78.5}
+        - {x: 15.5, y: -78.5}
+        - {x: -24.5, y: -74.5}
+        - {x: -89.5, y: -65.5}
+        - {x: -118.5, y: -48.5}
+        - {x: -119.5, y: -47.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfecd7dd80e673e418cb61e2a89977c5
+      internalID: 1282790088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies09
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 354
+        width: 216
+        height: 244
+      alignment: 9
+      pivot: {x: 0.5393519, y: 0.012295082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -106, y: 118}
+        - {x: -105, y: 119}
+        - {x: -102, y: 120}
+        - {x: -85, y: 120}
+        - {x: -4, y: 110}
+        - {x: 0, y: 109}
+        - {x: 3, y: 108}
+        - {x: 11, y: 104}
+        - {x: 93, y: 39}
+        - {x: 100, y: 32}
+        - {x: 104, y: 24}
+        - {x: 106, y: 16}
+        - {x: 106, y: 0}
+        - {x: 105, y: -33}
+        - {x: 102, y: -114}
+        - {x: 101, y: -115}
+        - {x: 75, y: -118}
+        - {x: 5, y: -120}
+        - {x: 0, y: -120}
+        - {x: -61, y: -118}
+        - {x: -62, y: -117}
+        - {x: -104, y: 5}
+        - {x: -106, y: 112}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c40415e455219074389b8d95403f4fae
+      internalID: -1800632198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies10
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 353
+        width: 221
+        height: 174
+      alignment: 9
+      pivot: {x: 0.58144796, y: 0.022988506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -108.5, y: -66}
+        - {x: -107.5, y: -5}
+        - {x: -103.5, y: 3}
+        - {x: -101.5, y: 6}
+        - {x: -92.5, y: 15}
+        - {x: -86.5, y: 20}
+        - {x: -76.5, y: 26}
+        - {x: -72.5, y: 28}
+        - {x: 70.5, y: 85}
+        - {x: 84.5, y: 85}
+        - {x: 87.5, y: 84}
+        - {x: 91.5, y: 82}
+        - {x: 95.5, y: 79}
+        - {x: 101.5, y: 73}
+        - {x: 105.5, y: 65}
+        - {x: 107.5, y: 59}
+        - {x: 108.5, y: 53}
+        - {x: 108.5, y: 43}
+        - {x: 106.5, y: -73}
+        - {x: 105.5, y: -74}
+        - {x: 21.5, y: -85}
+        - {x: -90.5, y: -85}
+        - {x: -92.5, y: -84}
+        - {x: -108.5, y: -72}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d80081eae0ab846b4a4c856fc5f76c
+      internalID: 340771192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies11
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 353
+        width: 264
+        height: 233
+      alignment: 9
+      pivot: {x: 0.5056818, y: 0.017167382}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -130, y: 112.5}
+        - {x: -128, y: 114.5}
+        - {x: -109, y: 114.5}
+        - {x: -101, y: 113.5}
+        - {x: -26, y: 102.5}
+        - {x: -17, y: 99.5}
+        - {x: 81, y: 51.5}
+        - {x: 87, y: 48.5}
+        - {x: 90, y: 46.5}
+        - {x: 95, y: 41.5}
+        - {x: 98, y: 36.5}
+        - {x: 101, y: 30.5}
+        - {x: 126, y: -31.5}
+        - {x: 129, y: -43.5}
+        - {x: 130, y: -48.5}
+        - {x: 130, y: -55.5}
+        - {x: 129, y: -62.5}
+        - {x: 128, y: -65.5}
+        - {x: 97, y: -109.5}
+        - {x: -3, y: -114.5}
+        - {x: -6, y: -114.5}
+        - {x: -63, y: -111.5}
+        - {x: -65, y: -110.5}
+        - {x: -116, y: -3.5}
+        - {x: -130, y: 107.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf361646b588184eae05d3ec095513e
+      internalID: 143737187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies12
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 51
+        width: 261
+        height: 230
+      alignment: 9
+      pivot: {x: 0.5114943, y: 0.017391304}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -128.5, y: 27}
+        - {x: -125.5, y: 109}
+        - {x: -122.5, y: 112}
+        - {x: -118.5, y: 113}
+        - {x: -94.5, y: 113}
+        - {x: -88.5, y: 112}
+        - {x: -76.5, y: 109}
+        - {x: -71.5, y: 107}
+        - {x: -55.5, y: 99}
+        - {x: 118.5, y: 2}
+        - {x: 121.5, y: -1}
+        - {x: 127.5, y: -15}
+        - {x: 128.5, y: -18}
+        - {x: 128.5, y: -25}
+        - {x: 127.5, y: -29}
+        - {x: 125.5, y: -36}
+        - {x: 123.5, y: -41}
+        - {x: 95.5, y: -108}
+        - {x: 94.5, y: -109}
+        - {x: -9.5, y: -113}
+        - {x: -12.5, y: -113}
+        - {x: -70.5, y: -111}
+        - {x: -116.5, y: -31}
+        - {x: -128.5, y: 22}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b0151a606c5557439d6b98ebf602d3a
+      internalID: -1871414628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies13
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 51
+        width: 220
+        height: 229
+      alignment: 9
+      pivot: {x: 0.57045454, y: 0.01746725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -108, y: 109.5}
+        - {x: -107, y: 111.5}
+        - {x: -103, y: 112.5}
+        - {x: -88, y: 112.5}
+        - {x: -81, y: 111.5}
+        - {x: -75, y: 110.5}
+        - {x: -67, y: 108.5}
+        - {x: -61, y: 106.5}
+        - {x: -51, y: 102.5}
+        - {x: 85, y: 31.5}
+        - {x: 91, y: 27.5}
+        - {x: 95, y: 22.5}
+        - {x: 99, y: 15.5}
+        - {x: 101, y: 11.5}
+        - {x: 102, y: 8.5}
+        - {x: 103, y: 3.5}
+        - {x: 108, y: -100.5}
+        - {x: 108, y: -108.5}
+        - {x: 28, y: -112.5}
+        - {x: 25, y: -112.5}
+        - {x: -61, y: -111.5}
+        - {x: -62, y: -110.5}
+        - {x: -94, y: -9.5}
+        - {x: -108, y: 105.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac29fb0343d5334294440b20baa4397
+      internalID: -679358763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies14
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 53
+        width: 232
+        height: 134
+      alignment: 9
+      pivot: {x: 0.57974136, y: 0.02238806}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -114, y: 54}
+        - {x: -111, y: 57}
+        - {x: -107, y: 59}
+        - {x: -99, y: 61}
+        - {x: -94, y: 62}
+        - {x: -88, y: 63}
+        - {x: -80, y: 64}
+        - {x: -69, y: 65}
+        - {x: -61, y: 65}
+        - {x: -44, y: 64}
+        - {x: 90, y: 49}
+        - {x: 96, y: 46}
+        - {x: 101, y: 42}
+        - {x: 105, y: 34}
+        - {x: 107, y: 26}
+        - {x: 108, y: 20}
+        - {x: 114, y: -59}
+        - {x: 114, y: -64}
+        - {x: 69, y: -65}
+        - {x: 63, y: -65}
+        - {x: -34, y: -64}
+        - {x: -77, y: -61}
+        - {x: -89, y: -49}
+        - {x: -108, y: -19}
+        - {x: -114, y: 48}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a28b33ecdf2db1045b5f86c4beb94454
+      internalID: 793005253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies15
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 53
+        width: 268
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5242537, y: 0.044444446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -132, y: -30}
+        - {x: -128, y: -18}
+        - {x: -113, y: 19}
+        - {x: -112, y: 21}
+        - {x: -108, y: 25}
+        - {x: -105, y: 27}
+        - {x: -97, y: 31}
+        - {x: -94, y: 32}
+        - {x: -73, y: 38}
+        - {x: -69, y: 39}
+        - {x: -60, y: 41}
+        - {x: -46, y: 43}
+        - {x: -12, y: 43}
+        - {x: -4, y: 42}
+        - {x: 3, y: 41}
+        - {x: 16, y: 39}
+        - {x: 58, y: 29}
+        - {x: 60, y: 28}
+        - {x: 117, y: -1}
+        - {x: 132, y: -22}
+        - {x: 132, y: -27}
+        - {x: 111, y: -37}
+        - {x: 68, y: -41}
+        - {x: -72, y: -43}
+        - {x: -90, y: -43}
+        - {x: -104, y: -42}
+        - {x: -109, y: -41}
+        - {x: -131, y: -36}
+        - {x: -132, y: -35}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5282ab78718cc149812f35fab0bf75b
+      internalID: 888978772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Enemies00: 1345684474
+      Enemies01: -1142110157
+      Enemies02: -2071703026
+      Enemies03: 586922403
+      Enemies04: -1871130318
+      Enemies05: -1035300830
+      Enemies06: -717828515
+      Enemies07: 1113524801
+      Enemies08: 1282790088
+      Enemies09: -1800632198
+      Enemies10: 340771192
+      Enemies11: 143737187
+      Enemies12: -1871414628
+      Enemies13: -679358763
+      Enemies14: 793005253
+      Enemies15: 888978772
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

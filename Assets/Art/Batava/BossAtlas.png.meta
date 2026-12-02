@@ -1,0 +1,648 @@
+fileFormatVersion: 2
+guid: 9d091398ad9695146afa90511f6bffa5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BossAtlas00
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 755
+        width: 237
+        height: 311
+      alignment: 9
+      pivot: {x: 0.3628692, y: 0.01607717}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -116.5, y: 72.5}
+        - {x: -115.5, y: 74.5}
+        - {x: -107.5, y: 84.5}
+        - {x: -94.5, y: 98.5}
+        - {x: -90.5, y: 102.5}
+        - {x: -21.5, y: 153.5}
+        - {x: -18.5, y: 153.5}
+        - {x: 23.5, y: 148.5}
+        - {x: 49.5, y: 129.5}
+        - {x: 89.5, y: 83.5}
+        - {x: 116.5, y: -144.5}
+        - {x: 116.5, y: -148.5}
+        - {x: 85.5, y: -152.5}
+        - {x: 6.5, y: -153.5}
+        - {x: -20.5, y: -153.5}
+        - {x: -69.5, y: -150.5}
+        - {x: -72.5, y: -149.5}
+        - {x: -73.5, y: -148.5}
+        - {x: -115.5, y: 59.5}
+        - {x: -116.5, y: 69.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f3411f16f3112446888eec55b814fd2
+      internalID: 1695625728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas01
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 759
+        width: 278
+        height: 300
+      alignment: 9
+      pivot: {x: 0.41007194, y: 0.013333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -137, y: -140}
+        - {x: -120, y: 59}
+        - {x: -118, y: 65}
+        - {x: -117, y: 67}
+        - {x: -98, y: 89}
+        - {x: -97, y: 90}
+        - {x: -33, y: 148}
+        - {x: -30, y: 148}
+        - {x: 12, y: 143}
+        - {x: 37, y: 129}
+        - {x: 80, y: 87}
+        - {x: 81, y: 86}
+        - {x: 137, y: -67}
+        - {x: 137, y: -70}
+        - {x: 129, y: -114}
+        - {x: 117, y: -141}
+        - {x: 116, y: -143}
+        - {x: 114, y: -144}
+        - {x: 95, y: -147}
+        - {x: 85, y: -148}
+        - {x: -134, y: -148}
+        - {x: -136, y: -147}
+        - {x: -137, y: -146}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bea3627c606b1cc4ab1add811a5508a0
+      internalID: -1956368766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas02
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 759
+        width: 270
+        height: 298
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.013422819}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -133, y: -141}
+        - {x: -118, y: 57}
+        - {x: -76, y: 139}
+        - {x: -32, y: 147}
+        - {x: -29, y: 147}
+        - {x: 18, y: 132}
+        - {x: 63, y: 102}
+        - {x: 67, y: 99}
+        - {x: 70, y: 96}
+        - {x: 71, y: 94}
+        - {x: 133, y: -65}
+        - {x: 133, y: -69}
+        - {x: 107, y: -137}
+        - {x: 103, y: -141}
+        - {x: 101, y: -142}
+        - {x: 92, y: -143}
+        - {x: -120, y: -147}
+        - {x: -131, y: -147}
+        - {x: -133, y: -145}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41509a415ae786f4ab9888b01dd3e08f
+      internalID: -598074246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas03
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 758
+        width: 333
+        height: 327
+      alignment: 9
+      pivot: {x: 0.47147146, y: 0.018348623}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -164.5, y: 20.5}
+        - {x: -162.5, y: 22.5}
+        - {x: -72.5, y: 73.5}
+        - {x: -66.5, y: 76.5}
+        - {x: 44.5, y: 126.5}
+        - {x: 136.5, y: 161.5}
+        - {x: 143.5, y: 161.5}
+        - {x: 146.5, y: 158.5}
+        - {x: 164.5, y: -93.5}
+        - {x: 164.5, y: -97.5}
+        - {x: 162.5, y: -113.5}
+        - {x: 138.5, y: -155.5}
+        - {x: 136.5, y: -157.5}
+        - {x: 132.5, y: -158.5}
+        - {x: 113.5, y: -159.5}
+        - {x: 67.5, y: -161.5}
+        - {x: 64.5, y: -161.5}
+        - {x: -89.5, y: -159.5}
+        - {x: -93.5, y: -158.5}
+        - {x: -164.5, y: 13.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c17a5aca5c03e3489044952df7b0281
+      internalID: 46822923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 465
+        width: 381
+        height: 246
+      alignment: 9
+      pivot: {x: 0.5144357, y: 0.016260162}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -188.5, y: 19}
+        - {x: -187.5, y: 20}
+        - {x: -184.5, y: 22}
+        - {x: 15.5, y: 121}
+        - {x: 19.5, y: 121}
+        - {x: 57.5, y: 114}
+        - {x: 98.5, y: 106}
+        - {x: 150.5, y: 41}
+        - {x: 188.5, y: -44}
+        - {x: 188.5, y: -48}
+        - {x: 187.5, y: -83}
+        - {x: 172.5, y: -118}
+        - {x: 170.5, y: -119}
+        - {x: 152.5, y: -120}
+        - {x: 84.5, y: -121}
+        - {x: 78.5, y: -121}
+        - {x: -55.5, y: -118}
+        - {x: -70.5, y: -117}
+        - {x: -72.5, y: -116}
+        - {x: -188.5, y: 12}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8264460d95d1af47badf2fe98bd74ea
+      internalID: -230122659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas05
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 464
+        width: 254
+        height: 284
+      alignment: 9
+      pivot: {x: 0.38976377, y: 0.014084507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -125, y: -129}
+        - {x: -92, y: 75}
+        - {x: -91, y: 80}
+        - {x: -84, y: 113}
+        - {x: -82, y: 119}
+        - {x: -71, y: 138}
+        - {x: -67, y: 140}
+        - {x: -62, y: 140}
+        - {x: -59, y: 139}
+        - {x: 35, y: 103}
+        - {x: 104, y: 62}
+        - {x: 105, y: 61}
+        - {x: 125, y: -103}
+        - {x: 125, y: -109}
+        - {x: 122, y: -138}
+        - {x: 121, y: -139}
+        - {x: 115, y: -140}
+        - {x: 92, y: -140}
+        - {x: -122, y: -138}
+        - {x: -124, y: -137}
+        - {x: -125, y: -133}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f451161872464a34bb02183e03ea4d2d
+      internalID: 2904467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas06
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 465
+        width: 324
+        height: 251
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0.01992032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -160, y: -92.5}
+        - {x: -159, y: -90.5}
+        - {x: -73, y: 59.5}
+        - {x: -72, y: 60.5}
+        - {x: 43, y: 122.5}
+        - {x: 58, y: 123.5}
+        - {x: 61, y: 123.5}
+        - {x: 73, y: 121.5}
+        - {x: 77, y: 119.5}
+        - {x: 128, y: 87.5}
+        - {x: 160, y: 21.5}
+        - {x: 160, y: 17.5}
+        - {x: 118, y: -119.5}
+        - {x: 116, y: -121.5}
+        - {x: 103, y: -122.5}
+        - {x: -115, y: -123.5}
+        - {x: -119, y: -123.5}
+        - {x: -157, y: -102.5}
+        - {x: -160, y: -99.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc28ed1372db4184194474f3c448865f
+      internalID: 2066032201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas07
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 460
+        width: 378
+        height: 164
+      alignment: 9
+      pivot: {x: 0.49470899, y: 0.024390243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -187, y: -63}
+        - {x: -176, y: -50}
+        - {x: -97, y: 39}
+        - {x: -60, y: 79}
+        - {x: -59, y: 80}
+        - {x: -56, y: 80}
+        - {x: 32, y: 57}
+        - {x: 38, y: 55}
+        - {x: 143, y: -23}
+        - {x: 147, y: -26}
+        - {x: 187, y: -60}
+        - {x: 187, y: -63}
+        - {x: 186, y: -64}
+        - {x: 125, y: -80}
+        - {x: 119, y: -80}
+        - {x: -99, y: -74}
+        - {x: -166, y: -72}
+        - {x: -187, y: -68}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1046819463f61943b6b47208d773af6
+      internalID: 792387226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas08
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 54
+        width: 282
+        height: 390
+      alignment: 9
+      pivot: {x: 0.4503546, y: 0.01025642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -139, y: 144}
+        - {x: -127, y: 164}
+        - {x: -108, y: 182}
+        - {x: -2, y: 193}
+        - {x: 2, y: 193}
+        - {x: 7, y: 190}
+        - {x: 15, y: 185}
+        - {x: 90, y: 127}
+        - {x: 91, y: 126}
+        - {x: 118, y: 41}
+        - {x: 135, y: -23}
+        - {x: 139, y: -187}
+        - {x: 139, y: -191}
+        - {x: 102, y: -192}
+        - {x: 13, y: -193}
+        - {x: -9, y: -193}
+        - {x: -78, y: -192}
+        - {x: -95, y: -191}
+        - {x: -96, y: -190}
+        - {x: -134, y: -118}
+        - {x: -136, y: -114}
+        - {x: -137, y: -110}
+        - {x: -138, y: -105}
+        - {x: -139, y: 141}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e48e0e7e15250d4d8d74e6dcc731ea0
+      internalID: 1310488670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas09
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 53
+        width: 341
+        height: 388
+      alignment: 9
+      pivot: {x: 0.51466274, y: 0.012886608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -168.5, y: -32}
+        - {x: -167.5, y: -29}
+        - {x: -111.5, y: 128}
+        - {x: -96.5, y: 168}
+        - {x: -95.5, y: 169}
+        - {x: -80.5, y: 180}
+        - {x: 70.5, y: 192}
+        - {x: 81.5, y: 192}
+        - {x: 82.5, y: 191}
+        - {x: 87.5, y: 183}
+        - {x: 128.5, y: 102}
+        - {x: 167.5, y: 24}
+        - {x: 168.5, y: 19}
+        - {x: 168.5, y: 13}
+        - {x: 167.5, y: -186}
+        - {x: 149.5, y: -188}
+        - {x: 85.5, y: -192}
+        - {x: 82.5, y: -192}
+        - {x: -16.5, y: -191}
+        - {x: -75.5, y: -189}
+        - {x: -92.5, y: -184}
+        - {x: -166.5, y: -54}
+        - {x: -168.5, y: -48}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acec991a91d2e2144b76eed030675e57
+      internalID: 938098476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas10
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 53
+        width: 404
+        height: 373
+      alignment: 9
+      pivot: {x: 0.5457921, y: 0.013404836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -200, y: -118.5}
+        - {x: -199, y: -114.5}
+        - {x: -197, y: -109.5}
+        - {x: -12, y: 182.5}
+        - {x: -10, y: 184.5}
+        - {x: -4, y: 184.5}
+        - {x: 9, y: 182.5}
+        - {x: 107, y: 161.5}
+        - {x: 115, y: 158.5}
+        - {x: 128, y: 147.5}
+        - {x: 172, y: 104.5}
+        - {x: 173, y: 103.5}
+        - {x: 193, y: 81.5}
+        - {x: 200, y: 72.5}
+        - {x: 200, y: 62.5}
+        - {x: 174, y: -176.5}
+        - {x: 143, y: -183.5}
+        - {x: 136, y: -184.5}
+        - {x: 132, y: -184.5}
+        - {x: 51, y: -183.5}
+        - {x: -51, y: -181.5}
+        - {x: -77, y: -180.5}
+        - {x: -192, y: -169.5}
+        - {x: -199, y: -136.5}
+        - {x: -200, y: -130.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 049cd2cc065f01b458acca85036968f5
+      internalID: -888438959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossAtlas11
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 48
+        width: 381
+        height: 282
+      alignment: 9
+      pivot: {x: 0.5695538, y: 0.014184397}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -188.5, y: -112}
+        - {x: -132.5, y: 123}
+        - {x: -131.5, y: 124}
+        - {x: -103.5, y: 139}
+        - {x: -96.5, y: 139}
+        - {x: 19.5, y: 118}
+        - {x: 47.5, y: 112}
+        - {x: 75.5, y: 100}
+        - {x: 136.5, y: 63}
+        - {x: 140.5, y: 59}
+        - {x: 147.5, y: 47}
+        - {x: 148.5, y: 45}
+        - {x: 169.5, y: -5}
+        - {x: 170.5, y: -8}
+        - {x: 190.5, y: -109}
+        - {x: 190.5, y: -113}
+        - {x: 190.5, y: -114}
+        - {x: 171.5, y: -122}
+        - {x: 168.5, y: -123}
+        - {x: 92.5, y: -138}
+        - {x: 86.5, y: -139}
+        - {x: 74.5, y: -139}
+        - {x: -147.5, y: -130}
+        - {x: -152.5, y: -129}
+        - {x: -188.5, y: -117}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3974a0de1f7188b468bcf696b0295748
+      internalID: 1418450211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      BossAtlas00: 1695625728
+      BossAtlas01: -1956368766
+      BossAtlas02: -598074246
+      BossAtlas03: 46822923
+      BossAtlas04: -230122659
+      BossAtlas05: 2904467
+      BossAtlas06: 2066032201
+      BossAtlas07: 792387226
+      BossAtlas08: 1310488670
+      BossAtlas09: 938098476
+      BossAtlas10: -888438959
+      BossAtlas11: 1418450211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

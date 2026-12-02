@@ -1,0 +1,512 @@
+fileFormatVersion: 2
+guid: d0451ba0b38c8e74893423f720851445
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AbbotMotion00
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 497
+        width: 222
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5405405, y: 0.016025642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -109, y: 108}
+        - {x: -106, y: 114}
+        - {x: -98, y: 128}
+        - {x: -88, y: 138}
+        - {x: -84, y: 141}
+        - {x: -8, y: 154}
+        - {x: 3, y: 154}
+        - {x: 9, y: 152}
+        - {x: 11, y: 151}
+        - {x: 59, y: 110}
+        - {x: 60, y: 109}
+        - {x: 65, y: 103}
+        - {x: 68, y: 97}
+        - {x: 70, y: 92}
+        - {x: 75, y: 76}
+        - {x: 97, y: -3}
+        - {x: 102, y: -26}
+        - {x: 103, y: -31}
+        - {x: 109, y: -143}
+        - {x: 109, y: -148}
+        - {x: 105, y: -150}
+        - {x: 74, y: -153}
+        - {x: 17, y: -154}
+        - {x: 13, y: -154}
+        - {x: -63, y: -150}
+        - {x: -67, y: -149}
+        - {x: -70, y: -148}
+        - {x: -71, y: -147}
+        - {x: -97, y: -96}
+        - {x: -99, y: -90}
+        - {x: -109, y: 102}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43dbe7b9891bc404d94e509b1601718c
+      internalID: -56537668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbbotMotion01
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 498
+        width: 251
+        height: 312
+      alignment: 9
+      pivot: {x: 0.48007968, y: 0.012820513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -123.5, y: 110}
+        - {x: -118.5, y: 121}
+        - {x: -113.5, y: 128}
+        - {x: -103.5, y: 139}
+        - {x: -98.5, y: 144}
+        - {x: 4.5, y: 154}
+        - {x: 13.5, y: 154}
+        - {x: 17.5, y: 153}
+        - {x: 20.5, y: 152}
+        - {x: 24.5, y: 150}
+        - {x: 27.5, y: 147}
+        - {x: 30.5, y: 142}
+        - {x: 62.5, y: 87}
+        - {x: 108.5, y: 3}
+        - {x: 109.5, y: 1}
+        - {x: 123.5, y: -29}
+        - {x: 123.5, y: -32}
+        - {x: 118.5, y: -139}
+        - {x: 101.5, y: -149}
+        - {x: 93.5, y: -151}
+        - {x: 86.5, y: -152}
+        - {x: 45.5, y: -154}
+        - {x: -37.5, y: -154}
+        - {x: -73.5, y: -151}
+        - {x: -83.5, y: -149}
+        - {x: -111.5, y: -92}
+        - {x: -112.5, y: -89}
+        - {x: -113.5, y: -85}
+        - {x: -123.5, y: 105}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e5e206b986c65438f586e52e77829e
+      internalID: -818011705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbbotMotion02
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 498
+        width: 252
+        height: 299
+      alignment: 9
+      pivot: {x: 0.4702381, y: 0.013377926}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -124, y: 110.5}
+        - {x: -115, y: 127.5}
+        - {x: -105, y: 140.5}
+        - {x: -100, y: 144.5}
+        - {x: -32, y: 147.5}
+        - {x: -28, y: 147.5}
+        - {x: -22, y: 146.5}
+        - {x: -20, y: 145.5}
+        - {x: 35, y: 112.5}
+        - {x: 41, y: 108.5}
+        - {x: 42, y: 107.5}
+        - {x: 45, y: 103.5}
+        - {x: 100, y: 14.5}
+        - {x: 101, y: 12.5}
+        - {x: 103, y: 5.5}
+        - {x: 123, y: -73.5}
+        - {x: 124, y: -77.5}
+        - {x: 124, y: -84.5}
+        - {x: 119, y: -131.5}
+        - {x: 116, y: -132.5}
+        - {x: 100, y: -136.5}
+        - {x: 42, y: -147.5}
+        - {x: -81, y: -147.5}
+        - {x: -84, y: -146.5}
+        - {x: -85, y: -145.5}
+        - {x: -87, y: -142.5}
+        - {x: -112, y: -89.5}
+        - {x: -113, y: -86.5}
+        - {x: -114, y: -81.5}
+        - {x: -124, y: 103.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db2014c74b71f734eaecac10df03f811
+      internalID: -22460218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbbotMotion03
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 498
+        width: 269
+        height: 303
+      alignment: 9
+      pivot: {x: 0.4684015, y: 0.013201321}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -132.5, y: 115.5}
+        - {x: -120.5, y: 135.5}
+        - {x: -106.5, y: 149.5}
+        - {x: -23.5, y: 149.5}
+        - {x: 35.5, y: 117.5}
+        - {x: 42.5, y: 111.5}
+        - {x: 44.5, y: 109.5}
+        - {x: 115.5, y: 16.5}
+        - {x: 116.5, y: 14.5}
+        - {x: 117.5, y: 9.5}
+        - {x: 132.5, y: -98.5}
+        - {x: 132.5, y: -136.5}
+        - {x: 130.5, y: -137.5}
+        - {x: 77.5, y: -149.5}
+        - {x: -54.5, y: -149.5}
+        - {x: -58.5, y: -148.5}
+        - {x: -61.5, y: -147.5}
+        - {x: -64.5, y: -145.5}
+        - {x: -75.5, y: -137.5}
+        - {x: -98.5, y: -120.5}
+        - {x: -101.5, y: -117.5}
+        - {x: -119.5, y: -85.5}
+        - {x: -121.5, y: -81.5}
+        - {x: -122.5, y: -78.5}
+        - {x: -132.5, y: 112.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfc455d47a149ba4a873656ce7420a4a
+      internalID: -1684725793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbbotMotion04
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 53
+        width: 232
+        height: 332
+      alignment: 9
+      pivot: {x: 0.37931034, y: 0.012048192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -114, y: 133}
+        - {x: -103, y: 150}
+        - {x: -92, y: 161}
+        - {x: -88, y: 164}
+        - {x: -84, y: 164}
+        - {x: -24, y: 136}
+        - {x: -22, y: 135}
+        - {x: 30, y: 101}
+        - {x: 36, y: 97}
+        - {x: 42, y: 91}
+        - {x: 72, y: 33}
+        - {x: 73, y: 31}
+        - {x: 107, y: -62}
+        - {x: 109, y: -68}
+        - {x: 112, y: -93}
+        - {x: 114, y: -155}
+        - {x: 114, y: -159}
+        - {x: 63, y: -164}
+        - {x: -46, y: -164}
+        - {x: -89, y: -158}
+        - {x: -114, y: 128}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b0dbc8ede4255d41b57c69e87f6e1b6
+      internalID: -201022854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbbotMotion05
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 53
+        width: 332
+        height: 304
+      alignment: 9
+      pivot: {x: 0.5075301, y: 0.013157895}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -164, y: -86}
+        - {x: -159, y: -57}
+        - {x: -158, y: -53}
+        - {x: -157, y: -50}
+        - {x: -156, y: -48}
+        - {x: -44, y: 136}
+        - {x: -36, y: 144}
+        - {x: -32, y: 147}
+        - {x: -30, y: 148}
+        - {x: -27, y: 149}
+        - {x: -21, y: 150}
+        - {x: -12, y: 150}
+        - {x: 52, y: 126}
+        - {x: 54, y: 125}
+        - {x: 129, y: 56}
+        - {x: 133, y: 52}
+        - {x: 158, y: 26}
+        - {x: 162, y: 21}
+        - {x: 163, y: 19}
+        - {x: 164, y: 16}
+        - {x: 164, y: 9}
+        - {x: 143, y: -144}
+        - {x: 116, y: -147}
+        - {x: 77, y: -150}
+        - {x: 66, y: -150}
+        - {x: 2, y: -149}
+        - {x: -82, y: -142}
+        - {x: -164, y: -95}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 905e88901a639f64d824bef2882079eb
+      internalID: 2011352381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbbotMotion06
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 52
+        width: 306
+        height: 346
+      alignment: 9
+      pivot: {x: 0.49509802, y: 0.014450867}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -151, y: -21}
+        - {x: -134, y: 139}
+        - {x: -126, y: 156}
+        - {x: -117, y: 167}
+        - {x: -113, y: 171}
+        - {x: -109, y: 171}
+        - {x: 38, y: 136}
+        - {x: 41, y: 135}
+        - {x: 132, y: 95}
+        - {x: 134, y: 94}
+        - {x: 135, y: 93}
+        - {x: 138, y: 89}
+        - {x: 151, y: -69}
+        - {x: 151, y: -82}
+        - {x: 145, y: -165}
+        - {x: 81, y: -171}
+        - {x: -46, y: -171}
+        - {x: -57, y: -170}
+        - {x: -113, y: -162}
+        - {x: -143, y: -70}
+        - {x: -151, y: -30}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ae6933d627a1d40803f05a768ce1c4
+      internalID: -845735705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbbotMotion07
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 57
+        width: 361
+        height: 200
+      alignment: 9
+      pivot: {x: 0.4930748, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -178.5, y: -79}
+        - {x: -170.5, y: -42}
+        - {x: -168.5, y: -35}
+        - {x: -107.5, y: 85}
+        - {x: -103.5, y: 90}
+        - {x: -101.5, y: 92}
+        - {x: -99.5, y: 93}
+        - {x: -84.5, y: 98}
+        - {x: -73.5, y: 98}
+        - {x: 26.5, y: 86}
+        - {x: 30.5, y: 85}
+        - {x: 57.5, y: 71}
+        - {x: 106.5, y: 36}
+        - {x: 107.5, y: 35}
+        - {x: 178.5, y: -59}
+        - {x: 178.5, y: -63}
+        - {x: 163.5, y: -78}
+        - {x: 86.5, y: -98}
+        - {x: 75.5, y: -98}
+        - {x: -103.5, y: -93}
+        - {x: -169.5, y: -88}
+        - {x: -173.5, y: -87}
+        - {x: -177.5, y: -85}
+        - {x: -178.5, y: -84}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd26c3550103fe442bf0447974dbd1ad
+      internalID: -1560483140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      AbbotMotion00: -56537668
+      AbbotMotion01: -818011705
+      AbbotMotion02: -22460218
+      AbbotMotion03: -1684725793
+      AbbotMotion04: -201022854
+      AbbotMotion05: 2011352381
+      AbbotMotion06: -845735705
+      AbbotMotion07: -1560483140
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

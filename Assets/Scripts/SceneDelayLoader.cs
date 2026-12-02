@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -7,10 +7,9 @@ public class SceneDelayLoader : MonoBehaviour
 {
     [Header("Loading UI")]
     [SerializeField] private TextMeshProUGUI timerText;
-    [SerializeField] private string textPrefix = "Загрузка уровня через: ";
 
     [Header("Loading settings")]
-    [SerializeField] private float delayBeforeLoad = 10f;
+    [SerializeField] private float delayBeforeLoad = 0.35f;
 
     [Header("Если уровень не выбран — вернуть сюда")]
     [SerializeField] private string fallbackSceneName = "Map"; // ← впиши имя своей сцены выбора уровня
@@ -34,6 +33,14 @@ public class SceneDelayLoader : MonoBehaviour
         SceneManager.LoadScene(LoadingSceneName);
     }
 
+    private string displayKey = "loading.countdown";
+    private int countdownValue;
+    private void OnEnable() { GameSettings.LanguageChanged += RefreshLanguage; }
+    private void OnDisable() { GameSettings.LanguageChanged -= RefreshLanguage; }
+    private void RefreshLanguage(GameLanguage language)
+    {
+        if (timerText) timerText.text = displayKey == "loading.countdown" ? AternaLocalization.Format(displayKey, countdownValue) : AternaLocalization.Get(displayKey);
+    }
     private void Start()
     {
         // Уровень не выбран — значит, мы попали сюда не с кнопки
@@ -57,23 +64,25 @@ public class SceneDelayLoader : MonoBehaviour
         while (timeRemaining > 0f)
         {
             if (timerText != null)
-                timerText.text = textPrefix + Mathf.CeilToInt(timeRemaining);
+            { countdownValue = Mathf.CeilToInt(timeRemaining); RefreshLanguage(GameSettings.RuntimeLanguage); }
 
-            yield return new WaitForSecondsRealtime(1f);
-            timeRemaining -= 1f;
+            float interval = Mathf.Min(1f,timeRemaining);
+            yield return new WaitForSecondsRealtime(interval);
+            timeRemaining -= interval;
         }
 
         if (timerText != null)
-            timerText.text = "Загрузка...";
+        { displayKey = "loading.wait"; RefreshLanguage(GameSettings.RuntimeLanguage); }
 
         if (!Application.CanStreamedLevelBeLoaded(target))
         {
             Debug.LogError($"SceneDelayLoader: сцена '{target}' не найдена или не добавлена в Build Settings.");
             if (timerText != null)
-                timerText.text = "Ошибка загрузки уровня";
+            { displayKey = "loading.error"; RefreshLanguage(GameSettings.RuntimeLanguage); }
             yield break;
         }
 
-        SceneManager.LoadScene(target);
+        var loading = SceneManager.LoadSceneAsync(target);
+        while (!loading.isDone) yield return null;
     }
 }
