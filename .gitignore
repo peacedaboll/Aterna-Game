@@ -118,3 +118,6 @@ InitTestScene*.unity*
 
 # Local one-shot audit trigger (not a project source file)
 /run
+
+# Deliberately archived verification logs are part of development history.
+!/docs/**/*.log

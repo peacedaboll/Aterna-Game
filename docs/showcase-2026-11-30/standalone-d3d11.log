@@ -1,0 +1,20 @@
+Mono path[0] = 'C:/MyGameAterna/Gam For Unity/Builds/Showcase-2026-11-30/Aterna_Data/Managed'
+Mono config path = 'C:/MyGameAterna/Gam For Unity/Builds/Showcase-2026-11-30/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+Initialize engine version: 2022.3.62f1 (4af31df58517)
+[Subsystems] Discovering subsystems at path C:/MyGameAterna/Gam For Unity/Builds/Showcase-2026-11-30/Aterna_Data/UnitySubsystems
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon RX550/550 Series (ID=0x699f)
+    Vendor:   ATI
+    VRAM:     4075 MB
+    Driver:   31.0.12027.9001
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.176 seconds
+- Finished resetting the current domain, in  0.002 seconds
+D3D11 device created for Microsoft Media Foundation video decoding.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 1.939600 ms
